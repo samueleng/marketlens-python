@@ -198,8 +198,13 @@ def collect_trades(client: PublicClient, db: sqlite3.Connection, ticker: str,
 
 
 def collect_sample(client: PublicClient, db: sqlite3.Connection, series: str, year: int,
-                   selection: str, lookback_days: int, period: int, max_trade_pages: int = 0) -> dict:
+                   selection: str, lookback_days: int, period: int, max_trade_pages: int = 0,
+                   skip_trades: bool = False, event_ticker: str | None = None) -> dict:
     selected = choose_markets(db, series, year, selection)
+    if event_ticker is not None:
+        selected = [m for m in selected if m["event_ticker"] == event_ticker]
+        if not selected:
+            raise ValueError(f"no settled {series} markets in {year} for {event_ticker}")
     errors = 0
     for i, market in enumerate(selected, 1):
         ticker = market["ticker"]
@@ -210,12 +215,13 @@ def collect_sample(client: PublicClient, db: sqlite3.Connection, series: str, ye
             complete = collect_candles(client, db, market, period, lookback_days)
             db.execute("UPDATE sample_scope SET candles_complete=? WHERE ticker=?", (int(complete), ticker))
             db.commit()
-            # Market and trade handoffs are independent: query both trade tiers.
-            historical = collect_trades(client, db, ticker, "historical", max_pages=max_trade_pages)
-            live = collect_trades(client, db, ticker, "live", max_pages=max_trade_pages)
-            db.execute("UPDATE sample_scope SET trades_complete=? WHERE ticker=?",
-                       (int(historical and live), ticker))
-            db.commit()
+            if not skip_trades:
+                # Market and trade handoffs are independent: query both trade tiers.
+                historical = collect_trades(client, db, ticker, "historical", max_pages=max_trade_pages)
+                live = collect_trades(client, db, ticker, "live", max_pages=max_trade_pages)
+                db.execute("UPDATE sample_scope SET trades_complete=? WHERE ticker=?",
+                           (int(historical and live), ticker))
+                db.commit()
         except (APIError, ValueError, KeyError) as exc:
             errors += 1
             if not isinstance(exc, APIError):

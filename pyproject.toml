@@ -20,6 +20,7 @@ dependencies = [
 [project.optional-dependencies]
 progress = ["rich>=13.0"]
 mcp = ["mcp>=1.2,<2"]
+research = ["openpyxl>=3.1"]
 dev = [
     "pytest>=7.0",
     "pytest-asyncio>=0.21",

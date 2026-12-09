@@ -65,7 +65,8 @@ def _prior_outcomes(db: sqlite3.Connection, market: dict, decision_ts: int) -> t
 
 def evaluate_cpi(db: sqlite3.Connection, year: int, *, window_seconds: int = 3600,
                  preclose_buffer_seconds: int = 300, min_training_events: int = 8,
-                 order_sizes: tuple[int, ...] = (1, 10, 100)) -> dict:
+                 order_sizes: tuple[int, ...] = (1, 10, 50, 100),
+                 capital_levels: tuple[int, ...] = (1000, 10000)) -> dict:
     """Predefined rules; do not tune on the reported year."""
     markets = db.execute("SELECT * FROM markets WHERE series_ticker='KXCPI' AND substr(settlement_ts,1,4)=? AND result IN ('yes','no') ORDER BY settlement_ts,ticker", (str(year),)).fetchall()
     scores = []
@@ -132,9 +133,15 @@ def evaluate_cpi(db: sqlite3.Connection, year: int, *, window_seconds: int = 360
                                                         side, base_p, lower, upper, size,
                                                         "exact-strike-expanding-base-rate"))
     scenario_reports = {}
-    for size in order_sizes:
-        scenario_reports[str(size)] = [run_scenario(signals_by_size[size], quote_map, market_map, scenario)
-                                       for scenario in DEFAULT_SCENARIOS]
+    capital_reports = {}
+    for capital in capital_levels:
+        reports = {}
+        for size in order_sizes:
+            reports[str(size)] = [run_scenario(signals_by_size[size], quote_map, market_map,
+                scenario, starting_cash=capital, max_event_collateral=capital*.1)
+                for scenario in DEFAULT_SCENARIOS]
+        capital_reports[str(capital)] = reports
+    scenario_reports = capital_reports.get("1000", {})
     report = {
         "year": year, "model_fixed_specification": {
             "first_valid_quote_window_seconds_before_close": window_seconds,
@@ -144,6 +151,8 @@ def evaluate_cpi(db: sqlite3.Connection, year: int, *, window_seconds: int = 360
             "uncertainty": "Wilson 95% interval; conservative lower bound must exceed executable ask and assumed fee",
             "fee_assumption": "0.07*C*P*(1-P), rounded up to cent; historical series exceptions unverified",
             "no_external_economic_revisions": True,
+            "capital_levels": capital_levels,
+            "order_sizes": order_sizes,
         },
         "scored_contracts": len(scores),
         "independent_scored_events": len({r["event_ticker"] for r in scores}),
@@ -161,6 +170,7 @@ def evaluate_cpi(db: sqlite3.Connection, year: int, *, window_seconds: int = 360
             "maker_pnl_certified": False,
         },
         "scenarios_by_size": scenario_reports,
+        "scenarios_by_capital_size": capital_reports,
         "prediction_status": "point-in-time exact-strike baseline study, current historical rule versions unverified",
         "trading_status": "execution scenarios only; minute candles lack depth and queue; no fill proven",
         "independent_external_forecast_status": "not evaluated: no verified historical publication-time forecast feed",
@@ -188,6 +198,18 @@ def write_evaluation(directory: str | Path, result: dict) -> None:
                     writer = csv.DictWriter(file, fieldnames=fields)
                     writer.writeheader()
                     writer.writerows(rows)
+    for capital, by_size in result["report"]["scenarios_by_capital_size"].items():
+        if capital == "1000":
+            continue
+        for size, scenarios in by_size.items():
+            for scenario in scenarios:
+                rows = scenario["rows"]
+                with (directory/f"{scenario['scenario']}-{capital}-{size}-ledger.csv").open("w", newline="", encoding="utf-8") as file:
+                    if rows:
+                        fields = sorted(set().union(*(r.keys() for r in rows)))
+                        writer = csv.DictWriter(file, fieldnames=fields)
+                        writer.writeheader()
+                        writer.writerows(rows)
 
 
 def screen_thresholds(db: sqlite3.Connection, series: str, year: int) -> dict:

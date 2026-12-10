@@ -18,6 +18,8 @@ The fee-free geopolitics slice produced no positive complete-set basket. More di
 
 The [Hormuz historical-coverage audit](HORMUZ_HISTORY_COVERAGE.md) confirms that Polymarket's newer point-in-time price API supplies a recently observed pre-event price for **63/74** resolved binary markets at seven days and **58/74** at one day. A complete indicative benchmark exists for 10 and eight events respectively. This is a better starting point for a contract-matched forecast comparison, but the price API gives no historical ask/depth, the 2026 rules changed, and PortWatch publication vintages remain unverified. There is still no executable Hormuz edge.
 
+A separate [Kalshi–Polymarket normalization probe](HORMUZ_CROSS_VENUE_NORMALIZATION.md) tested the same PortWatch underlying across four matching calendar deadlines. The closest displayed five-share conditional hedge still cost **$1.01 per $1 payoff floor**, before fees, and the venues' threshold and timing rules were not proved equivalent. This is another NO TRADE, not a new profitable algorithm.
+
 ## Rank by economic mechanism and testability
 
 | Research lead | Why it could work | Evidence and main obstacle | Next falsifiable test |

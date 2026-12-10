@@ -10,6 +10,8 @@ The [KLGA-area ECMWF archived-forecast test](NYC_FORECAST_PRICE_TEST.md) also fa
 
 One [prospective KLGA threshold check](NYC_METAR_THRESHOLD_SPOTCHECK.md) on 10 December 2026 found two already-exceeded low brackets but no displayed five-share NO ask or YES bid. It is an explicit NO TRADE observation. A corrected official report could also change the apparent threshold, so this mechanism is not a guaranteed arbitrage even if a future quote appears.
 
+A [read-only January 2027 Fed cross-venue screen](FED_CROSS_VENUE_PARITY.md) compared 14 Kalshi–Polymarket and within-venue payoff baskets at five- and ten-share depth. No positive gross margin appeared; the closest cross-venue basket cost $1.003 per $1 ordinary-state terminal floor before fees. The fixed Kalshi 4.25% threshold is not strictly equivalent to Polymarket's pre-meeting rate-change brackets if an unscheduled rate move occurs, and the venues have different no-statement terms. A future positive quote cannot be promoted to an arbitrage without resolving those rule states and verifying simultaneous execution.
+
 ## Rank by economic mechanism and testability
 
 | Research lead | Why it could work | Evidence and main obstacle | Next falsifiable test |

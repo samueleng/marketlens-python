@@ -12,6 +12,8 @@ A subsequent [NYC archived-forecast and price comparison](NYC_FORECAST_PRICE_TES
 
 A [live KLGA METAR threshold spot check](NYC_METAR_THRESHOLD_SPOTCHECK.md) at 07:13 UTC found two brackets already below the observed 44°F daily maximum, but neither had a displayed five-share NO ask or YES bid. It supplies one prospective NO TRADE observation, not a general conclusion about threshold latency.
 
+A [January 2027 Fed cross-venue payoff screen](FED_CROSS_VENUE_PARITY.md) mapped Kalshi's upper-bound threshold to Polymarket's five decision brackets and walked live five- and ten-share asks. The cheapest conditional cross-venue hedge cost **$1.003 for a $1 terminal floor before fees**. None of 14 screened baskets had positive gross margin; differing emergency-rate and no-statement contingencies prevent an unconditional equivalence claim.
+
 ## SGX venue status changes the experiment
 
 The [SGX Titan portal](https://www.sgx.com/titan-dt-dc-portal) lists a password-required **Real Economic Outcome (REO) Contracts** newsletter dated 6 October 2026. [Trading Technologies' exchange-support notice](https://tradingtechnologies.com/support-updates/eex-support-for-fok-orders-hkex-data-center-failover-test-2026-and-more/) says a Q1 2027 launch is subject to regulatory approval; the contracts are fully collateralized binary premium-paid options and, **at launch, can only be registered as Negotiated Large Trades through Titan OTC**. It says screen trading is intended later. Exact public event definitions, settlement rules, minimum negotiated size, fees, firm quotes and accessible trade history were not found. This is a vendor description, not a final public SGX rulebook.

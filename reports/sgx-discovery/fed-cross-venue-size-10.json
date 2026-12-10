@@ -1,0 +1,151 @@
+{
+  "size_per_leg": "10",
+  "kalshi_yes_plus_poly_nonhike": {
+    "legs": {
+      "kalshi_yes": "7.0000",
+      "50+ bps decrease": "0.080",
+      "25 bps decrease": "0.090",
+      "No change": "3.20"
+    },
+    "gross_cost_per_1_payoff": "1.0370",
+    "gross_margin_per_1_payoff": "-0.0370",
+    "all_legs_at_size": true
+  },
+  "kalshi_no_plus_poly_hike": {
+    "legs": {
+      "kalshi_no": "3.2000",
+      "25 bps increase": "6.70",
+      "50+ bps increase": "0.130"
+    },
+    "gross_cost_per_1_payoff": "1.0030",
+    "gross_margin_per_1_payoff": "-0.0030",
+    "all_legs_at_size": true
+  },
+  "polymarket_complete_set": {
+    "legs": {
+      "50+ bps decrease": "0.080",
+      "25 bps decrease": "0.090",
+      "No change": "3.20",
+      "25 bps increase": "6.70",
+      "50+ bps increase": "0.130"
+    },
+    "gross_cost_per_1_payoff": "1.020",
+    "gross_margin_per_1_payoff": "-0.020",
+    "all_legs_at_size": true
+  },
+  "kalshi_yes_no_pair": {
+    "legs": {
+      "kalshi_yes": "7.0000",
+      "kalshi_no": "3.2000"
+    },
+    "gross_cost_per_1_payoff": "1.0200",
+    "gross_margin_per_1_payoff": "-0.0200",
+    "all_legs_at_size": true
+  },
+  "polymarket_yes_no_pairs": {
+    "50+ bps decrease": {
+      "legs": {
+        "poly_yes": "0.080",
+        "poly_no": "9.930"
+      },
+      "gross_cost_per_1_payoff": "1.001",
+      "gross_margin_per_1_payoff": "-0.001",
+      "all_legs_at_size": true
+    },
+    "25 bps decrease": {
+      "legs": {
+        "poly_yes": "0.090",
+        "poly_no": "9.920"
+      },
+      "gross_cost_per_1_payoff": "1.001",
+      "gross_margin_per_1_payoff": "-0.001",
+      "all_legs_at_size": true
+    },
+    "No change": {
+      "legs": {
+        "poly_yes": "3.20",
+        "poly_no": "6.90"
+      },
+      "gross_cost_per_1_payoff": "1.01",
+      "gross_margin_per_1_payoff": "-0.01",
+      "all_legs_at_size": true
+    },
+    "25 bps increase": {
+      "legs": {
+        "poly_yes": "6.70",
+        "poly_no": "3.40"
+      },
+      "gross_cost_per_1_payoff": "1.01",
+      "gross_margin_per_1_payoff": "-0.01",
+      "all_legs_at_size": true
+    },
+    "50+ bps increase": {
+      "legs": {
+        "poly_yes": "0.130",
+        "poly_no": "9.880"
+      },
+      "gross_cost_per_1_payoff": "1.001",
+      "gross_margin_per_1_payoff": "-0.001",
+      "all_legs_at_size": true
+    }
+  },
+  "kalshi_yes_plus_poly_no_on_one_hike": {
+    "25 bps increase": {
+      "legs": {
+        "kalshi_yes": "7.0000",
+        "poly_no": "3.40"
+      },
+      "gross_cost_per_1_payoff": "1.0400",
+      "gross_margin_per_1_payoff": "-0.0400",
+      "all_legs_at_size": true
+    },
+    "50+ bps increase": {
+      "legs": {
+        "kalshi_yes": "7.0000",
+        "poly_no": "9.880"
+      },
+      "gross_cost_per_1_payoff": "1.6880",
+      "gross_margin_per_1_payoff": "-0.6880",
+      "all_legs_at_size": true
+    }
+  },
+  "kalshi_no_plus_poly_no_on_one_nonhike": {
+    "50+ bps decrease": {
+      "legs": {
+        "kalshi_no": "3.2000",
+        "poly_no": "9.930"
+      },
+      "gross_cost_per_1_payoff": "1.3130",
+      "gross_margin_per_1_payoff": "-0.3130",
+      "all_legs_at_size": true
+    },
+    "25 bps decrease": {
+      "legs": {
+        "kalshi_no": "3.2000",
+        "poly_no": "9.920"
+      },
+      "gross_cost_per_1_payoff": "1.3120",
+      "gross_margin_per_1_payoff": "-0.3120",
+      "all_legs_at_size": true
+    },
+    "No change": {
+      "legs": {
+        "kalshi_no": "3.2000",
+        "poly_no": "6.90"
+      },
+      "gross_cost_per_1_payoff": "1.0100",
+      "gross_margin_per_1_payoff": "-0.0100",
+      "all_legs_at_size": true
+    }
+  },
+  "market_rules_equivalent_under_all_contingencies": false,
+  "fees_and_slippage_included": false,
+  "orders_sent": 0,
+  "executable_profit_verified": false,
+  "kalshi_market_received_at": "2026-12-10T07:21:49.804712Z",
+  "kalshi_book_received_at": "2026-12-10T07:21:50.086539Z",
+  "poly_event_received_at": "2026-12-10T07:21:50.644823+00:00",
+  "poly_books_received_at": "2026-12-10T07:21:50.989563+00:00",
+  "raw_snapshot_path": "output\\sgx-discovery\\fed-cross-venue\\january-2027-fed-20261210T072150989563Z-raw.json",
+  "raw_snapshot_sha256": "e874d8669f8744a2da4168cba741093b0405885bb0e4b36667a47decdeebab05"
+}

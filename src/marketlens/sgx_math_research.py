@@ -45,6 +45,32 @@ def lower_net_edge(probability: float, price: float, quantity: int) -> float:
     return expected_sum([probability, -price, -taker_fee(price, quantity)/quantity])
 
 
+def signal_time_order(model: dict, quote: Quote) -> dict:
+    """Freeze direction and inclusive limit from information at the signal.
+
+    The later quote may only satisfy or fail this order. It cannot create a
+    signal, change sides, or raise the limit after the fact.
+    """
+    if not quote.valid:
+        raise ValueError("valid signal quote required")
+    options = []
+    for side, p_lower, ask in (("yes", model["p05_yes"], quote.yes_ask),
+                               ("no", 1-model["p95_yes"], 1-quote.yes_bid)):
+        intended_price = math.ceil((ask+SLIPPAGE-1e-9)*100)/100
+        if intended_price >= 1:
+            continue
+        edge = lower_net_edge(p_lower, intended_price, CONTRACTS)
+        if edge > 0 and CONTRACTS*(intended_price+taker_fee(intended_price, CONTRACTS)/CONTRACTS) <= 100:
+            options.append((edge, side, intended_price))
+    if not options:
+        return {"decision": "NO TRADE", "side": None,
+                "max_acceptable_price": None, "signal_lower_edge_per_contract": None}
+    edge, side, limit = max(options, key=lambda item: (item[0], item[1]))
+    return {"decision": "BUY YES" if side == "yes" else "BUY NO",
+            "side": side, "max_acceptable_price": limit,
+            "signal_lower_edge_per_contract": round(edge, 6)}
+
+
 def fed_rates(path: Path) -> dict[dt.date, float]:
     with path.open(newline="", encoding="utf-8") as handle:
         rows = csv.DictReader(handle)
@@ -176,7 +202,10 @@ def scan(db: sqlite3.Connection, rates: dict[dt.date, float]) -> tuple[list[dict
                    "entry_ts": None, "entry_ask": None, "p_yes": None,
                    "p05_yes": None, "p95_yes": None, "training_events": None,
                    "matching_pairs": None, "training_last_settlement_ts": None,
-                   "side": None, "decision": "NO TRADE", "lower_edge_per_contract": None,
+                   "side": None, "decision": "NO TRADE",
+                   "max_acceptable_price": None, "signal_lower_edge_per_contract": None,
+                   "lower_edge_per_contract": None,
+                   "portfolio_selection": None,
                    "conditional_net_pnl_10": None, "status": "missing_signal_quote"}
             if q is None:
                 candidates.append(row)
@@ -194,7 +223,7 @@ def scan(db: sqlite3.Connection, rates: dict[dt.date, float]) -> tuple[list[dict
                 if not history:
                     row["status"] = "fed_no_prior_settled_event"
                 else:
-                    # The rate known the calendar day before the event is the
+                    # The rate known two calendar days before the event is the
                     # fixed information-set rate; after_upper is label-only.
                     model = fed_probability(history, known["prior_upper_pct"],
                                             float(strike), history[-1]["change_pct_points"] < 0)
@@ -204,34 +233,27 @@ def scan(db: sqlite3.Connection, rates: dict[dt.date, float]) -> tuple[list[dict
                         row.update(model)
                         if model["training_last_settlement_ts"] >= q.end_ts:
                             raise AssertionError("future Fed transition in forecast")
-                        next_q = next((v for v in quotes if q.end_ts+ENTRY_DELAY <= v.end_ts
-                                       <= q.end_ts+ENTRY_DELAY+MAX_ENTRY_GAP), None)
-                        if next_q is None:
-                            row["status"] = "missing_independent_entry_quote"
+                        row.update(signal_time_order(model, q))
+                        if row["decision"] == "NO TRADE":
+                            row["status"] = "no_signal_time_edge"
                         else:
-                            row["entry_ts"] = next_q.end_ts
-                            edges = {}
-                            for side, lower_p, ask in (("yes", model["p05_yes"], next_q.yes_ask),
-                                                       ("no", 1-model["p95_yes"], 1-next_q.yes_bid)):
-                                price = math.ceil((ask+SLIPPAGE-1e-9)*100)/100
-                                if price >= 1:
-                                    continue
-                                fee = taker_fee(price, CONTRACTS)/CONTRACTS
-                                edges[side] = (lower_net_edge(lower_p, price, CONTRACTS), price, fee)
-                            if edges:
-                                side = max(edges, key=lambda k: edges[k][0])
-                                edge, price, fee = edges[side]
-                                row.update(side=side, lower_edge_per_contract=round(edge, 6),
-                                           entry_ask=price)
-                                if edge > 0 and CONTRACTS*(price+fee) <= 100:
-                                    row["status"] = "positive_lower_bound_conditional_quote"
-                                    row["decision"] = "BUY YES" if side == "yes" else "BUY NO"
-                                    row["conditional_net_pnl_10"] = round(
-                                        binary_net_pnl(m["result"], side, price, CONTRACTS), 4)
-                                else:
-                                    row["status"] = "no_conservative_edge"
+                            next_q = next((v for v in quotes if q.end_ts+ENTRY_DELAY <= v.end_ts
+                                           <= q.end_ts+ENTRY_DELAY+MAX_ENTRY_GAP), None)
+                            if next_q is None:
+                                row["status"] = "missing_independent_entry_quote"
                             else:
-                                row["status"] = "entry_price_at_or_above_one"
+                                row["entry_ts"] = next_q.end_ts
+                                price = math.ceil((next_q.ask(row["side"])+SLIPPAGE-1e-9)*100)/100
+                                row["entry_ask"] = price
+                                if price >= 1 or price > row["max_acceptable_price"]:
+                                    row["status"] = "entry_above_frozen_limit"
+                                else:
+                                    lower_p = model["p05_yes"] if row["side"] == "yes" else 1-model["p95_yes"]
+                                    row["lower_edge_per_contract"] = round(
+                                        lower_net_edge(lower_p, price, CONTRACTS), 6)
+                                    row["status"] = "conditional_quote_within_limit"
+                                    row["conditional_net_pnl_10"] = round(
+                                        binary_net_pnl(m["result"], row["side"], price, CONTRACTS), 4)
             candidates.append(row)
     if label_mismatches:
         raise ValueError(f"Fed rate source disagrees with {len(label_mismatches)} settlements: {label_mismatches[:5]}")
@@ -242,22 +264,31 @@ def scan(db: sqlite3.Connection, rates: dict[dt.date, float]) -> tuple[list[dict
     used = set()
     cash = 1000.0
     active = []
-    positive = sorted((r for r in candidates if r["status"] == "positive_lower_bound_conditional_quote"),
-                      key=lambda r: (r["signal_ts"], -r["lower_edge_per_contract"], r["ticker"]))
-    for row in positive:
+    planned = sorted((r for r in candidates if r["decision"] in ("BUY YES", "BUY NO")),
+                     key=lambda r: (r["signal_ts"], -r["signal_lower_edge_per_contract"], r["ticker"]))
+    for row in planned:
         if row["event"] in used:
+            row["portfolio_selection"] = "later_signal_not_selected"
             continue
-        due = [a for a in active if a[0] <= row["entry_ts"]]
+        used.add(row["event"])
+        row["portfolio_selection"] = "first_signal_for_event"
+        due = [a for a in active if a[0] <= row["signal_ts"]]
         for _, collateral, pnl in due:
             cash += collateral+pnl
-        active = [a for a in active if a[0] > row["entry_ts"]]
+        active = [a for a in active if a[0] > row["signal_ts"]]
+        signal_reserve = (CONTRACTS*row["max_acceptable_price"]+
+                          taker_fee(row["max_acceptable_price"], CONTRACTS))
+        if cash+1e-9 < signal_reserve:
+            row["status"] = "portfolio_cash_limit_at_signal"
+            continue
+        if row["status"] != "conditional_quote_within_limit":
+            continue
         fee = taker_fee(row["entry_ask"], CONTRACTS)
         collateral = CONTRACTS*row["entry_ask"]+fee
         if cash+1e-9 < collateral:
             continue
         cash -= collateral
         active.append((row["settlement_ts"], collateral, row["conditional_net_pnl_10"]))
-        used.add(row["event"])
         decision_ask = row["yes_ask"] if row["side"] == "yes" else 1-row["yes_bid"]
         trades.append({**row, "size": CONTRACTS, "capital_committed": round(collateral, 4),
                        "fee_assumption": fee, "fill_proven": False,
@@ -337,7 +368,7 @@ def stress_costs(db: sqlite3.Connection, trades: list[dict]) -> list[dict]:
                         continue
                     ask = q.ask(r["side"])
                     price = math.ceil((ask+slip-1e-9)*100)/100
-                    if price >= 1:
+                    if price >= 1 or price > r["max_acceptable_price"]:
                         continue
                     available += 1
                     pnl += binary_net_pnl(r["result"], r["side"], price, size)
@@ -360,6 +391,9 @@ def run(db_path: Path, rate_path: Path, output: Path) -> dict:
     finally:
         db.close()
     _write_csv(output/"event-time-scan.csv", scan_rows, list(scan_rows[0]))
+    first_plans = [r for r in scan_rows if r["portfolio_selection"] == "first_signal_for_event"]
+    _write_csv(output/"math-event-decisions.csv", first_plans,
+               list(scan_rows[0]))
     _write_csv(output/"math-conditional-trades.csv", trades,
                list(trades[0]) if trades else list(scan_rows[0])+["size", "capital_committed", "fee_assumption", "fill_proven"])
     counts = defaultdict(int)
@@ -384,9 +418,14 @@ def run(db_path: Path, rate_path: Path, output: Path) -> dict:
                                 "slippage_usd_per_contract": SLIPPAGE,
                                 "max_signal_spread": MAX_SPREAD,
                                 "size": CONTRACTS, "starting_cash_usd": 1000,
-                                "one_funded_position_per_event": True},
+                                "one_funded_position_per_event": True,
+                                "signal_time_decision": "freeze side and inclusive maximum entry price from the completed signal quote and model; later quote can only satisfy or fail the limit",
+                                "event_selection": "first qualifying signal in chronological order, even if its later entry quote is missing or over limit; no same-event retry"},
               "status_counts": coverage, "scan_rows": len(scan_rows),
               "conditional_trades": len(trades),
+              "first_planned_event_decisions": len(first_plans),
+              "first_plan_status_counts": dict(sorted((status, sum(r["status"] == status for r in first_plans))
+                                                       for status in {r["status"] for r in first_plans})),
               "conditional_pnl_usd": round(sum(r["conditional_net_pnl_10"] for r in trades), 4),
               "independent_traded_events": len({r["event"] for r in trades}),
               "forecast_benchmarks": forecast_benchmarks(scan_rows),

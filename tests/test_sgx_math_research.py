@@ -7,7 +7,9 @@ import pytest
 pytest.importorskip("qtmath")
 
 from marketlens.sgx_math_research import (binary_net_pnl, fed_probability,
-                                          lower_net_edge, rate_events, scan)
+                                          lower_net_edge, rate_events, scan,
+                                          signal_time_order)
+from marketlens.kalshi_research.execution import Quote
 from marketlens.kalshi_research.collect import epoch
 
 
@@ -99,3 +101,63 @@ def test_scanner_excludes_future_settled_transition(monkeypatch):
     assert len(quoted) == 1
     assert quoted[0]["training_events"] == 12
     assert quoted[0]["training_last_settlement_ts"] < quoted[0]["signal_ts"]
+
+
+def _future_quote_case(monkeypatch, future_bid, future_ask, *, lower=.8, upper=.9):
+    db = sqlite3.connect(":memory:")
+    db.row_factory = sqlite3.Row
+    db.execute("CREATE TABLE markets(ticker TEXT,event_ticker TEXT,series_ticker TEXT,"
+               "close_time TEXT,settlement_ts TEXT,result TEXT,raw_json TEXT)")
+    db.execute("CREATE TABLE candles(ticker TEXT,period_minutes INTEGER,end_ts INTEGER,"
+               "yes_bid REAL,yes_ask REAL)")
+    close = epoch("2025-01-29T18:00:00Z")
+    signal = close-86400
+    db.execute("INSERT INTO markets VALUES(?,?,?,?,?,?,?)",
+               ("FED-25JAN-T4.00", "FED-25JAN", "KXFED",
+                "2025-01-29T18:00:00Z", "2025-01-29T20:00:00Z", "yes",
+                json.dumps({"floor_strike": 4.0})))
+    db.executemany("INSERT INTO candles VALUES(?,?,?,?,?)",
+                   [("FED-25JAN-T4.00", 1, signal, .40, .45),
+                    ("FED-25JAN-T4.00", 1, signal+60, future_bid, future_ask)])
+    old = [{**_event(i, 0), "settlement_ts": signal-100000+i*1000}
+           for i in range(1, 13)]
+    current = {"event": "FED-25JAN", "settlement_ts": close+7200,
+               "prior_upper_pct": 4.25, "after_upper_pct": 4.25,
+               "change_pct_points": 0}
+    monkeypatch.setattr("marketlens.sgx_math_research.rate_events",
+                        lambda _db, _rates: old+[current])
+    monkeypatch.setattr("marketlens.sgx_math_research.fed_probability",
+                        lambda *_: {"p_yes": (lower+upper)/2,
+                                    "p05_yes": lower, "p95_yes": upper,
+                                    "training_events": 12, "matching_pairs": 12,
+                                    "training_last_settlement_ts": old[-1]["settlement_ts"]})
+    rows, trades = scan(db, {})
+    return next(r for r in rows if r["signal_ts"] is not None), trades
+
+
+def test_future_quote_cannot_change_frozen_side_or_limit(monkeypatch):
+    first, first_trades = _future_quote_case(monkeypatch, .40, .45)
+    worse, worse_trades = _future_quote_case(monkeypatch, .85, .90)
+    assert first["decision"] == worse["decision"] == "BUY YES"
+    assert first["max_acceptable_price"] == worse["max_acceptable_price"] == .46
+    assert first["signal_lower_edge_per_contract"] == worse["signal_lower_edge_per_contract"]
+    assert first["status"] == "conditional_quote_within_limit"
+    assert worse["status"] == "entry_above_frozen_limit"
+    assert len(first_trades) == 1
+    assert worse_trades == []
+
+
+def test_favorable_future_price_cannot_retroactively_create_signal(monkeypatch):
+    before, trades = _future_quote_case(monkeypatch, .01, .02, lower=.4, upper=.6)
+    assert before["decision"] == "NO TRADE"
+    assert before["status"] == "no_signal_time_edge"
+    assert before["entry_ask"] is None
+    assert trades == []
+
+
+def test_signal_limit_is_set_from_signal_quote_only():
+    model = {"p05_yes": .8, "p95_yes": .9}
+    result = signal_time_order(model, Quote("T", 100, .4, .45))
+    assert result["decision"] == "BUY YES"
+    assert result["max_acceptable_price"] == .46
+    assert result["signal_lower_edge_per_contract"] > 0

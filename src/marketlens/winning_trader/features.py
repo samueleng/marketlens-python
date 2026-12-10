@@ -196,6 +196,30 @@ def build_sharded_day(source: Path, target: Path, *, fill_modulus: int,
             temp.unlink()
 
 
+def verify_derived_cache(root: str | Path, output: str | Path) -> None:
+    """Reject stale or missing feature outputs before reading research results."""
+    root, output = Path(root), Path(output)
+    for relative in planned_trade_paths(root):
+        source = root / relative
+        year = int(Path(relative).parts[1].split("=")[1])
+        fill_modulus = 8 if year == 2026 else 1
+        is_sharded = year == 2026 and source.stat().st_size >= 120_000_000
+        target = output / "fills" / relative
+        if year == 2026:
+            target = target.with_name("data-eighth.parquet")
+        expected = _cache_expected(
+            source, fill_modulus=fill_modulus,
+            shard_modulus=8 if is_sharded else 1,
+            shard_index=-1 if is_sharded else 0,
+            kind="merged" if is_sharded else "day",
+        )
+        if not _cached(target, expected):
+            raise ValueError(
+                f"missing/stale derived features: {target}; "
+                "rerun 'python -m marketlens.winning_trader features'"
+            )
+
+
 def build_all(root: str | Path, output: str | Path) -> dict:
     root, output = Path(root), Path(output)
     paths = planned_trade_paths(root)

@@ -4,6 +4,8 @@ Research snapshot: 10 December 2026 (Asia/Singapore). **No historically profitab
 
 This report supersedes the interpretation in the [earlier exploratory report](BASELINE_REPORT.md); its original ledgers and findings remain available. The 504 earlier configurations were size, delay and cost variations on a few rules, not independent strategies or evidence of repeatable profit.
 
+A new [niche weather-market probe](NICHE_WEATHER_PROBE.md) tests repeated New York and London daily temperature brackets as a methodology proxy. Its first pre-event `NO` trade-price rule showed +$0.85 across six 2025 city-days, then −$1.96 across 19 city-days in 2026 Q1 after a 1¢ adverse-price sensitivity and before fees. Historical trade prints do not prove executable quotes. **No weather edge was validated, and weather is not a published SGX contract.**
+
 ## Decision by category
 
 | Category | Best research candidate and exact formula | Evidence and market comparison | Trading, execution and decision |

@@ -14,9 +14,9 @@ from marketlens.winning_trader.validation import (
 
 
 def _key(year: int, event: str, selected: bool, *,
-         category: str = "Finance", side: int = 1,
+         category: str = "Finance", token: str = "t1", side: int = 1,
          band: str = "50-90c", expiry: str = "1h-1d") -> tuple:
-    return (year, category, event, side, band, expiry, selected)
+    return (year, category, event, token, side, band, expiry, selected)
 
 
 def _stats(n: int, observed: int, mark_sum: float,
@@ -58,6 +58,7 @@ def test_unmatched_events_or_market_conditions_never_count_as_mates():
         _key(2025, "e1", True): _stats(10, 10, 1, 1),
         _key(2025, "e2", False): _stats(10, 10, -1, -1),
         _key(2025, "e1", False, side=-1): _stats(10, 10, -1, -1),
+        _key(2025, "e1", False, token="different-token"): _stats(10, 10, -1, -1),
         _key(2025, "e1", False, band="00-10c"): _stats(10, 10, -1, -1),
         _key(2025, "e1", False, expiry="<1h"): _stats(10, 10, -1, -1),
     }

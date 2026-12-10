@@ -10,6 +10,8 @@ A [read-only live complete-set screen](WEATHER_COMPLETE_SET.md) covered 79 activ
 
 A subsequent [NYC archived-forecast and price comparison](NYC_FORECAST_PRICE_TEST.md) trained a KLGA-area ECMWF temperature-bracket model on 340 settled 2025 city-days, then compared it with pre-event indicative prices on 74 matched 2026 Q1 city-days. Its mean multiclass Brier was **0.886 versus the market's 0.648**; the model was worse in each holdout month. No executable price advantage or profit was established.
 
+A [live KLGA METAR threshold spot check](NYC_METAR_THRESHOLD_SPOTCHECK.md) at 07:13 UTC found two brackets already below the observed 44°F daily maximum, but neither had a displayed five-share NO ask or YES bid. It supplies one prospective NO TRADE observation, not a general conclusion about threshold latency.
+
 ## SGX venue status changes the experiment
 
 The [SGX Titan portal](https://www.sgx.com/titan-dt-dc-portal) lists a password-required **Real Economic Outcome (REO) Contracts** newsletter dated 6 October 2026. [Trading Technologies' exchange-support notice](https://tradingtechnologies.com/support-updates/eex-support-for-fok-orders-hkex-data-center-failover-test-2026-and-more/) says a Q1 2027 launch is subject to regulatory approval; the contracts are fully collateralized binary premium-paid options and, **at launch, can only be registered as Negotiated Large Trades through Titan OTC**. It says screen trading is intended later. Exact public event definitions, settlement rules, minimum negotiated size, fees, firm quotes and accessible trade history were not found. This is a vendor description, not a final public SGX rulebook.

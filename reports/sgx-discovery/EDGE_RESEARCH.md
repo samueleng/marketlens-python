@@ -8,6 +8,8 @@ The [live weather complete-set screen](WEATHER_COMPLETE_SET.md) tested a differe
 
 The [KLGA-area ECMWF archived-forecast test](NYC_FORECAST_PRICE_TEST.md) also failed: on 74 matched 2026 Q1 NYC event-days, the frozen model's mean multiclass Brier was **0.886**, compared with **0.648** for normalized pre-event market price history. January, February and March all favored the market. These historical prices lack executable asks and depth, but the model is already worse before trading costs. Any new weather signal must be prospectively tested against the rule version in force; December 2026 uses routine KLGA METAR temperature remarks, while the examined March 2026 market named Weather Underground.
 
+One [prospective KLGA threshold check](NYC_METAR_THRESHOLD_SPOTCHECK.md) on 10 December 2026 found two already-exceeded low brackets but no displayed five-share NO ask or YES bid. It is an explicit NO TRADE observation. A corrected official report could also change the apparent threshold, so this mechanism is not a guaranteed arbitrage even if a future quote appears.
+
 ## Rank by economic mechanism and testability
 
 | Research lead | Why it could work | Evidence and main obstacle | Next falsifiable test |

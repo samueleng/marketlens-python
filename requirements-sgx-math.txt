@@ -1,0 +1,2 @@
+# Verified upstream commit; used only for the SGX research modules.
+quant-trading-math @ git+https://github.com/51bodila/quant-trading-math.git@d8cea8b1e101533b5ced1e467e85b45cd3213a06

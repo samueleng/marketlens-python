@@ -66,38 +66,38 @@ fills within the same event, category, maker buy/sell direction, 0–10/10–50/
 descriptive event-level confidence intervals only when both groups exist.
 
 The reviewer uses the **unchanged coefficients and frozen threshold** from
-\`output/winning-trader-study/report.json\`; it never trains on the holdout.
+`output/winning-trader-study/report.json`; it never trains on the holdout.
 Historical market close times are used for retrospective matching, not as
 features available to the original fill-selection rule. They are not
 independently verified as original historical market-rule vintages.
 
 From the writable checkout on Windows PowerShell:
 
-\`\`\`powershell
+```powershell
 py -3 -m pip install -e ".[research,dev]"
 py -3 -m marketlens.winning_trader collect
 py -3 -m marketlens.winning_trader features
 py -3 -m marketlens.winning_trader study
 py -3 -m marketlens.winning_trader validate
 py -3 -m pytest -q tests/test_winning_trader.py tests/test_winning_trader_validation.py
-\`\`\`
+```
 
-If the pinned 4.25 GB source sample already exists locally, \`collect\` verifies
+If the pinned 4.25 GB source sample already exists locally, `collect` verifies
 and reuses it; it need not be redownloaded. After this change, existing derived
-feature Parquet files without validated \`.meta.json\` sidecars are deliberately
+feature Parquet files without validated `.meta.json` sidecars are deliberately
 regenerated. Feature outputs are reused only if the input SHA-256, transformation
 source fingerprint, sampling parameters, output size and output SHA-256 match.
-The \`study\` and \`validate\` commands refuse stale features; **run \`features\`
+The `study` and `validate` commands refuse stale features; **run `features`
 first after updating the branch**.
 
-Inspect \`output/winning-trader-study/validation-report.json\`, especially:
+Inspect `output/winning-trader-study/validation-report.json`, especially:
 
 - The selected versus rejected **unconditional** standalone settlement payoff
   (gross; excludes fees, inventory and any unrealized quote that never filled).
 - How many of *all* fills received a valid one-hour markout in each category/year.
 - The same-event / same-side / same-price-band / same-time-to-close matched
   comparison, plus the number of usable independent event groups.
-- The \`Finance\` row, whose automatically classified markets are not a verified
+- The `Finance` row, whose automatically classified markets are not a verified
   proxy for SGX's actual future contract specification.
 
 No PR or model result establishes positive executable returns unless genuine

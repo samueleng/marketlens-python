@@ -21,7 +21,7 @@ from .kalshi_research.research import wilson
 
 SERIES = {"KXFED": "rates", "KXWTI": "oil", "KXWTIW": "oil"}
 REFERENCE_SERIES = ("KXCPI", "KXCPIYOY", "KXGDP")
-RULES = ("favorite", "momentum_5c", "reversal_5c")
+RULES = ("favorite", "momentum_5c", "reversal_5c", "policy_persistence")
 SIZES = (1, 10, 50, 100)
 DELAYS = (60, 180)
 SLIPPAGES = (0.0, 0.01, 0.03)
@@ -51,7 +51,8 @@ def _valid_quotes(db: sqlite3.Connection, ticker: str, close: int) -> list[Quote
     return out
 
 
-def _signals_for_event(markets: list[dict], quotes: dict[str, list[Quote]], rule: str) -> list[dict]:
+def _signals_for_event(markets: list[dict], quotes: dict[str, list[Quote]], rule: str,
+                       rate_history: dict[float, list[tuple[int, str, str]]] | None = None) -> list[dict]:
     """Use only quotes known when each market first appears in the fixed window."""
     candidates = []
     for market in markets:
@@ -61,8 +62,19 @@ def _signals_for_event(markets: list[dict], quotes: dict[str, list[Quote]], rule
         if observed is None:
             continue
         mid = (observed.yes_bid + observed.yes_ask) / 2
+        prior_event = None
         if rule == "favorite":
             side = "yes" if mid >= 0.5 else "no"
+            prior = None
+        elif rule == "policy_persistence":
+            if market["category"] != "rates" or market.get("strike") is None:
+                continue
+            history = (rate_history or {}).get(market["strike"], [])
+            earlier = [item for item in history
+                       if item[0] < observed.end_ts and item[1] != market["event"]]
+            if not earlier:
+                continue
+            _, prior_event, side = max(earlier, key=lambda item: item[0])
             prior = None
         else:
             prior = next((q for q in reversed(quotes[market["ticker"]])
@@ -76,7 +88,7 @@ def _signals_for_event(markets: list[dict], quotes: dict[str, list[Quote]], rule
             if rule == "reversal_5c":
                 side = "no" if side == "yes" else "yes"
         candidates.append({"market": market, "quote": observed, "prior": prior,
-                           "side": side, "mid": mid})
+                           "prior_event": prior_event, "side": side, "mid": mid})
     # One contract per independent event. Choice is made at the first available
     # signal time; ties use only the same observed candle's price and spread.
     return sorted(candidates, key=lambda x: (x["quote"].end_ts,
@@ -102,6 +114,7 @@ def _conditional_trade(signal: dict, quotes: dict[str, list[Quote]], *, size: in
            "historical_rules_verified": market["historical_rules_verified"],
            "settlement_source": market["settlement_source"],
            "signal_ts": observed.end_ts, "entry_ts": None,
+           "prior_settled_event": signal.get("prior_event"),
            "settlement_ts": market["settlement_ts"], "side": side,
            "result": market["result"], "size": size, "delay_s": delay,
            "slippage": slippage, "signal_mid": round(signal["mid"], 4),
@@ -310,6 +323,34 @@ def polymarket_relevant_audit(out: Path, *,
         row["settlement_coverage"] = row["settled"]/row["fills"]
         row["one_hour_coverage"] = row["one_hour_labels"]/row["fills"]
     _save_csv(out/"polymarket-relevant-fill-ledger.csv", groups, list(groups[0]))
+    prior_files = [str(path).replace("\\", "/") for year in (2023, 2024)
+                   for path in file_by_year[year]]
+    con.execute("""CREATE TEMP TABLE prior_specialists AS
+        SELECT f.maker_address,r.market_family,count(*) prior_relevant_fills,
+               count(DISTINCT r.event_id) prior_relevant_events
+        FROM read_parquet(?,hive_partitioning=false) f
+        JOIN relevant_market r ON f.market_id=r.market_id
+        WHERE f.timestamp < TIMESTAMPTZ '2025-01-01 00:00:00+00:00'
+        GROUP BY 1,2 HAVING count(*)>=10 AND count(DISTINCT r.event_id)>=3""",
+        [prior_files])
+    specialists = con.execute("""SELECT f.sample_year,f.market_family,
+        p.maker_address IS NOT NULL prior_relevant_specialist,
+        count(*) fills,count(DISTINCT f.event_id) events,
+        count(DISTINCT f.maker_address) makers,count(f.payoff) settled,
+        avg(f.payoff)*100 gross_settlement_cents,
+        sum(f.payoff*f.quantity)/nullif(sum(CASE WHEN f.payoff IS NOT NULL THEN f.quantity ELSE 0 END),0)*100
+            quantity_weighted_gross_cents
+        FROM relevant_fills f LEFT JOIN prior_specialists p
+          ON f.maker_address=p.maker_address AND f.market_family=p.market_family
+        GROUP BY 1,2,3 ORDER BY 1,2,3""").fetchall()
+    specialist_fields = ("year", "category", "prior_relevant_specialist", "fills",
+                         "events", "makers", "settled", "gross_settlement_cents",
+                         "quantity_weighted_gross_cents")
+    specialist_rows = [dict(zip(specialist_fields, row)) for row in specialists]
+    for row in specialist_rows:
+        row["settlement_coverage"] = row["settled"]/row["fills"]
+    _save_csv(out/"polymarket-wallet-specialization.csv", specialist_rows,
+              list(specialist_rows[0]) if specialist_rows else list(specialist_fields))
     per_market = con.execute("""SELECT r.market_id,r.event_id,r.question,
         r.market_family,r.outcome_yes,r.close_time,
         count(f.market_id) sampled_fills,count(f.markout_1h) one_hour_labels,
@@ -328,6 +369,8 @@ def polymarket_relevant_audit(out: Path, *,
             "candidate_market_counts": candidate_counts,
             "freight_metric_text_candidates": freight_candidates,
             "fill_groups": groups,
+            "prior_specialist_definition": "maker wallet had >=10 relevant sampled fills across >=3 distinct events before 2025-01-01 UTC; fixed for both holdout years",
+            "prior_specialist_groups": specialist_rows,
             "settlement_rules_archived": False,
             "model": "frozen 2023-2024 ridge scorer, no retraining",
             "execution_validated": False}
@@ -337,13 +380,20 @@ def evaluate(db: sqlite3.Connection, out: Path) -> dict:
     inventory, coverage = kalshi_inventory(db, out)
     markets_by_event = defaultdict(list)
     quotes = {}
+    rate_history: dict[float, list[tuple[int, str, str]]] = defaultdict(list)
+    for prior in db.execute("SELECT event_ticker,settlement_ts,result,raw_json "
+                            "FROM markets WHERE series_ticker='KXFED' AND result IN ('yes','no')"):
+        strike = json.loads(prior["raw_json"]).get("floor_strike")
+        settled_at = epoch(prior["settlement_ts"])
+        if strike is not None and settled_at is not None:
+            rate_history[float(strike)].append((settled_at, prior["event_ticker"], prior["result"]))
     for record in inventory:
         if record["series"] not in SERIES or record["year"] not in ("2024", "2025", "2026"):
             continue
         if record["result"] not in ("yes", "no") or not record["candles_complete_in_scope"]:
             continue
         close = epoch(record["event_date"])
-        m = db.execute("SELECT settlement_ts FROM markets WHERE ticker=?", (record["ticker"],)).fetchone()
+        m = db.execute("SELECT settlement_ts,raw_json FROM markets WHERE ticker=?", (record["ticker"],)).fetchone()
         settled = epoch(m[0]) if m else None
         if close is None or settled is None or settled < close:
             continue
@@ -355,6 +405,7 @@ def evaluate(db: sqlite3.Connection, out: Path) -> dict:
                 "settlement_source": record["settlement_source"],
                 "historical_rules_verified": record["historical_rules_verified"],
                 "close_ts": close, "settlement_ts": settled, "result": record["result"],
+                "strike": float(raw_strike) if (raw_strike := json.loads(m[1]).get("floor_strike")) is not None else None,
                 "trades_complete": record["trades_complete_in_scope"]}
         quotes[item["ticker"]] = _valid_quotes(db, item["ticker"], close)
         markets_by_event[(item["category"], item["year"], item["event"])].append(item)
@@ -364,8 +415,9 @@ def evaluate(db: sqlite3.Connection, out: Path) -> dict:
     for category in ("rates", "oil"):
         for year in ("2024", "2025", "2026"):
             event_groups = [ms for (cat, y, _), ms in markets_by_event.items() if cat == category and y == year]
-            for rule in RULES:
-                signals = [s[0] for ms in event_groups if (s := _signals_for_event(ms, quotes, rule))]
+            for rule in (RULES if category == "rates" else RULES[:-1]):
+                signals = [s[0] for ms in event_groups
+                           if (s := _signals_for_event(ms, quotes, rule, rate_history))]
                 if rule == "favorite":
                     for signal in signals:
                         market = signal["market"]
@@ -426,7 +478,8 @@ def evaluate(db: sqlite3.Connection, out: Path) -> dict:
                "rule_definitions": {
                    "favorite": "Buy YES when first observed mid >= 50c, otherwise NO; market-following reference",
                    "momentum_5c": "Buy in direction of >=5c midpoint move since a quote 5m-6h earlier",
-                   "reversal_5c": "Buy opposite direction after a >=5c midpoint move"},
+                   "reversal_5c": "Buy opposite direction after a >=5c midpoint move",
+                   "policy_persistence": "Buy the prior settled Fed event's result at the same threshold; only earlier settlement timestamps qualify"},
                "minimum_minutes_before_close": PRE_CLOSE//60, "quote_gap_max_seconds": MAX_QUOTE_GAP,
                "sizes": SIZES, "delays_seconds": DELAYS, "slippage_dollars_per_contract": SLIPPAGES,
                "fee_assumption": "Kalshi 7% * contracts * price * (1-price), rounded up to cent; historical series fee not verified",

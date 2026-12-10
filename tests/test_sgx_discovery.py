@@ -25,6 +25,17 @@ def test_event_selection_uses_first_observed_quote_not_later_better_price():
     assert selected[0]["side"] == "no"
 
 
+def test_policy_persistence_uses_only_earlier_settled_event():
+    market = {**_market("T"), "strike": 4.0}
+    quotes = {"T": [Quote("T", 50000, .4, .6)]}
+    history = {4.0: [(40000, "OLD", "yes"), (70000, "FUTURE", "no")]}
+    selected = _signals_for_event([market], quotes, "policy_persistence", history)
+    assert selected[0]["side"] == "yes"
+    assert selected[0]["prior_event"] == "OLD"
+    assert _signals_for_event([market], quotes, "policy_persistence",
+                              {4.0: [(70000, "FUTURE", "no")]}) == []
+
+
 def test_next_quote_respects_delay_and_freshness():
     quotes = [Quote("T", 50000, .4, .6), Quote("T", 50060, .45, .55),
               Quote("T", 51000, .49, .51)]

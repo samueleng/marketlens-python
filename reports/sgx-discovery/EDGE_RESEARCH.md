@@ -6,6 +6,8 @@ Online research reviewed 10 December 2026 (Asia/Singapore). **This is a research
 
 The [live weather complete-set screen](WEATHER_COMPLETE_SET.md) tested a different venue and contract type on 10 December 2026: 79 multi-outcome Polymarket events, five-share depth on each leg, zero gross-positive funded buy or sell baskets. This one cross-section does not prove structural mispricing never occurs, but it gives no reason to promote complete-set arbitrage to a profitable algorithm.
 
+The [KLGA-area ECMWF archived-forecast test](NYC_FORECAST_PRICE_TEST.md) also failed: on 74 matched 2026 Q1 NYC event-days, the frozen model's mean multiclass Brier was **0.886**, compared with **0.648** for normalized pre-event market price history. January, February and March all favored the market. These historical prices lack executable asks and depth, but the model is already worse before trading costs. Any new weather signal must be prospectively tested against the rule version in force; December 2026 uses routine KLGA METAR temperature remarks, while the examined March 2026 market named Weather Underground.
+
 ## Rank by economic mechanism and testability
 
 | Research lead | Why it could work | Evidence and main obstacle | Next falsifiable test |

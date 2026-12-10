@@ -8,6 +8,8 @@ A new [niche weather-market probe](NICHE_WEATHER_PROBE.md) tests repeated New Yo
 
 A [read-only live complete-set screen](WEATHER_COMPLETE_SET.md) covered 79 active daily-temperature events and 869 YES order books at five shares per bracket on 10 December 2026. **Zero** events had a gross-positive buy or funded sell basket; the best displayed buy cost was $1.053 for a $1 payoff. This cross-section adds price-depth evidence, not historical profitability or executable multi-leg fills.
 
+A subsequent [NYC archived-forecast and price comparison](NYC_FORECAST_PRICE_TEST.md) trained a KLGA-area ECMWF temperature-bracket model on 340 settled 2025 city-days, then compared it with pre-event indicative prices on 74 matched 2026 Q1 city-days. Its mean multiclass Brier was **0.886 versus the market's 0.648**; the model was worse in each holdout month. No executable price advantage or profit was established.
+
 ## SGX venue status changes the experiment
 
 The [SGX Titan portal](https://www.sgx.com/titan-dt-dc-portal) lists a password-required **Real Economic Outcome (REO) Contracts** newsletter dated 6 October 2026. [Trading Technologies' exchange-support notice](https://tradingtechnologies.com/support-updates/eex-support-for-fok-orders-hkex-data-center-failover-test-2026-and-more/) says a Q1 2027 launch is subject to regulatory approval; the contracts are fully collateralized binary premium-paid options and, **at launch, can only be registered as Negotiated Large Trades through Titan OTC**. It says screen trading is intended later. Exact public event definitions, settlement rules, minimum negotiated size, fees, firm quotes and accessible trade history were not found. This is a vendor description, not a final public SGX rulebook.

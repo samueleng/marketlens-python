@@ -12,6 +12,10 @@ One [prospective KLGA threshold check](NYC_METAR_THRESHOLD_SPOTCHECK.md) on 10 D
 
 A [read-only January 2027 Fed cross-venue screen](FED_CROSS_VENUE_PARITY.md) compared 14 Kalshi–Polymarket and within-venue payoff baskets at five- and ten-share depth. No positive gross margin appeared; the closest cross-venue basket cost $1.003 per $1 ordinary-state terminal floor before fees. The fixed Kalshi 4.25% threshold is not strictly equivalent to Polymarket's pre-meeting rate-change brackets if an unscheduled rate move occurs, and the venues have different no-statement terms. A future positive quote cannot be promoted to an arbitrage without resolving those rule states and verifying simultaneous execution.
 
+The [wider niche complete-set sweep](NICHE_COMPLETE_SET_SWEEP.md) demonstrates the next gate: one of 50 selected active events displayed a gross-positive five-share funded sell basket, but the 1¢ margin was smaller than its 3.2695¢ sports taker fees per share. Even the maximum published 60% taker rebate leaves the conditional margin negative. This defeats that particular live quote as an immediate-taker algorithm; maker orders would need actual fill and adverse-selection evidence.
+
+The fee-free geopolitics slice produced no positive complete-set basket. More directly relevant to the user's SGX theme, an [active 31 January 2027 Hormuz PortWatch threshold event](HORMUZ_THRESHOLD_PARITY.md) has six nested thresholds and 12 earlier settled series events. A live five-share screen found no positive YES-lower/NO-higher hedge in 15 pairs; the best gross margin was −28¢. The next mathematical model should target **Hormuz 7-day transit calls**, not Malacca daily counts, while respecting the PortWatch chart's rounding, publication and revision rules. The exact SGX contract and firm negotiated quotes remain unverified.
+
 ## Rank by economic mechanism and testability
 
 | Research lead | Why it could work | Evidence and main obstacle | Next falsifiable test |

@@ -1,0 +1,37 @@
+{
+  "slug": "lal-dep-bil-2026-12-13",
+  "size": "5",
+  "sports_taker_fee_rate_assumed": "0.05",
+  "max_published_taker_rebate_sensitivity": "60% of fees",
+  "captures": [
+    {
+      "received_at": "2026-12-10T07:30:58.729020+00:00",
+      "gross_sell_proceeds_per_share": "1.01",
+      "gross_margin_per_share": "0.01",
+      "estimated_taker_fee_per_share": "0.032695",
+      "estimated_net_margin_per_share_before_conversion": "-0.022695",
+      "net_margin_with_60pct_fee_rebate_before_conversion": "-0.00307800",
+      "min_book_timestamp_ms": 1796887727953,
+      "max_book_timestamp_ms": 1796887750384,
+      "book_timestamp_span_seconds": 22.431
+    },
+    {
+      "received_at": "2026-12-10T07:31:00.952157+00:00",
+      "gross_sell_proceeds_per_share": "1.01",
+      "gross_margin_per_share": "0.01",
+      "estimated_taker_fee_per_share": "0.032695",
+      "estimated_net_margin_per_share_before_conversion": "-0.022695",
+      "net_margin_with_60pct_fee_rebate_before_conversion": "-0.00307800",
+      "min_book_timestamp_ms": 1796887727953,
+      "max_book_timestamp_ms": 1796887750384,
+      "book_timestamp_span_seconds": 22.431
+    }
+  ],
+  "rules_complete_partition_manually_verified": false,
+  "conversion_cost_included": false,
+  "fills_proven": false,
+  "orders_sent": 0,
+  "executable_profit_verified": false,
+  "raw_snapshot_path": "output\\sgx-discovery\\niche-complete-set\\lal-dep-bil-2026-12-13-20261210T073100952157Z.json",
+  "raw_snapshot_sha256": "c5757fa2d0c3b803b76df7ad49e0b7dda029a31ecb368f7cfed24c40012007b2"
+}

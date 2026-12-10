@@ -1,0 +1,158 @@
+{
+  "slug": "7-day-average-ship-traffic-through-the-strait-of-hormuz-on-january-31",
+  "size": "5",
+  "thresholds": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "pairs_screened": 15,
+  "pairs": [
+    {
+      "lower_yes_threshold": 2,
+      "higher_no_threshold": 3,
+      "direct_yes_no_cost_per_1_payoff": "1.90",
+      "direct_gross_margin_per_1_payoff": "-0.90",
+      "funded_sell_high_yes_cost_per_1_payoff": "1.90",
+      "funded_gross_margin_per_1_payoff": "-0.90",
+      "book_timestamp_span_seconds": 35974.328
+    },
+    {
+      "lower_yes_threshold": 2,
+      "higher_no_threshold": 4,
+      "direct_yes_no_cost_per_1_payoff": "1.92",
+      "direct_gross_margin_per_1_payoff": "-0.92",
+      "funded_sell_high_yes_cost_per_1_payoff": "1.92",
+      "funded_gross_margin_per_1_payoff": "-0.92",
+      "book_timestamp_span_seconds": 35975.605
+    },
+    {
+      "lower_yes_threshold": 2,
+      "higher_no_threshold": 5,
+      "direct_yes_no_cost_per_1_payoff": "1.92",
+      "direct_gross_margin_per_1_payoff": "-0.92",
+      "funded_sell_high_yes_cost_per_1_payoff": "1.92",
+      "funded_gross_margin_per_1_payoff": "-0.92",
+      "book_timestamp_span_seconds": 36261.68
+    },
+    {
+      "lower_yes_threshold": 2,
+      "higher_no_threshold": 6,
+      "direct_yes_no_cost_per_1_payoff": "1.91",
+      "direct_gross_margin_per_1_payoff": "-0.91",
+      "funded_sell_high_yes_cost_per_1_payoff": "1.91",
+      "funded_gross_margin_per_1_payoff": "-0.91",
+      "book_timestamp_span_seconds": 7917.838
+    },
+    {
+      "lower_yes_threshold": 2,
+      "higher_no_threshold": 7,
+      "direct_yes_no_cost_per_1_payoff": "1.91",
+      "direct_gross_margin_per_1_payoff": "-0.91",
+      "funded_sell_high_yes_cost_per_1_payoff": "1.91",
+      "funded_gross_margin_per_1_payoff": "-0.91",
+      "book_timestamp_span_seconds": 33441.931
+    },
+    {
+      "lower_yes_threshold": 3,
+      "higher_no_threshold": 4,
+      "direct_yes_no_cost_per_1_payoff": "1.92",
+      "direct_gross_margin_per_1_payoff": "-0.92",
+      "funded_sell_high_yes_cost_per_1_payoff": "1.92",
+      "funded_gross_margin_per_1_payoff": "-0.92",
+      "book_timestamp_span_seconds": 1.277
+    },
+    {
+      "lower_yes_threshold": 3,
+      "higher_no_threshold": 5,
+      "direct_yes_no_cost_per_1_payoff": "1.92",
+      "direct_gross_margin_per_1_payoff": "-0.92",
+      "funded_sell_high_yes_cost_per_1_payoff": "1.92",
+      "funded_gross_margin_per_1_payoff": "-0.92",
+      "book_timestamp_span_seconds": 287.352
+    },
+    {
+      "lower_yes_threshold": 3,
+      "higher_no_threshold": 6,
+      "direct_yes_no_cost_per_1_payoff": "1.91",
+      "direct_gross_margin_per_1_payoff": "-0.91",
+      "funded_sell_high_yes_cost_per_1_payoff": "1.91",
+      "funded_gross_margin_per_1_payoff": "-0.91",
+      "book_timestamp_span_seconds": 28056.49
+    },
+    {
+      "lower_yes_threshold": 3,
+      "higher_no_threshold": 7,
+      "direct_yes_no_cost_per_1_payoff": "1.91",
+      "direct_gross_margin_per_1_payoff": "-0.91",
+      "funded_sell_high_yes_cost_per_1_payoff": "1.91",
+      "funded_gross_margin_per_1_payoff": "-0.91",
+      "book_timestamp_span_seconds": 2532.397
+    },
+    {
+      "lower_yes_threshold": 4,
+      "higher_no_threshold": 5,
+      "direct_yes_no_cost_per_1_payoff": "1.79",
+      "direct_gross_margin_per_1_payoff": "-0.79",
+      "funded_sell_high_yes_cost_per_1_payoff": "1.79",
+      "funded_gross_margin_per_1_payoff": "-0.79",
+      "book_timestamp_span_seconds": 286.075
+    },
+    {
+      "lower_yes_threshold": 4,
+      "higher_no_threshold": 6,
+      "direct_yes_no_cost_per_1_payoff": "1.78",
+      "direct_gross_margin_per_1_payoff": "-0.78",
+      "funded_sell_high_yes_cost_per_1_payoff": "1.78",
+      "funded_gross_margin_per_1_payoff": "-0.78",
+      "book_timestamp_span_seconds": 28057.767
+    },
+    {
+      "lower_yes_threshold": 4,
+      "higher_no_threshold": 7,
+      "direct_yes_no_cost_per_1_payoff": "1.78",
+      "direct_gross_margin_per_1_payoff": "-0.78",
+      "funded_sell_high_yes_cost_per_1_payoff": "1.78",
+      "funded_gross_margin_per_1_payoff": "-0.78",
+      "book_timestamp_span_seconds": 2533.674
+    },
+    {
+      "lower_yes_threshold": 5,
+      "higher_no_threshold": 6,
+      "direct_yes_no_cost_per_1_payoff": "1.58",
+      "direct_gross_margin_per_1_payoff": "-0.58",
+      "funded_sell_high_yes_cost_per_1_payoff": "1.58",
+      "funded_gross_margin_per_1_payoff": "-0.58",
+      "book_timestamp_span_seconds": 28343.842
+    },
+    {
+      "lower_yes_threshold": 5,
+      "higher_no_threshold": 7,
+      "direct_yes_no_cost_per_1_payoff": "1.58",
+      "direct_gross_margin_per_1_payoff": "-0.58",
+      "funded_sell_high_yes_cost_per_1_payoff": "1.58",
+      "funded_gross_margin_per_1_payoff": "-0.58",
+      "book_timestamp_span_seconds": 2819.749
+    },
+    {
+      "lower_yes_threshold": 6,
+      "higher_no_threshold": 7,
+      "direct_yes_no_cost_per_1_payoff": "1.28",
+      "direct_gross_margin_per_1_payoff": "-0.28",
+      "funded_sell_high_yes_cost_per_1_payoff": "1.28",
+      "funded_gross_margin_per_1_payoff": "-0.28",
+      "book_timestamp_span_seconds": 25524.093
+    }
+  ],
+  "gross_positive_paths": 0,
+  "best_gross_margin_per_1_payoff": "-0.28",
+  "fees_included": false,
+  "simultaneous_fills_proven": false,
+  "executable_profit_verified": false,
+  "books_received_at": "2026-12-10T07:37:25.856787+00:00",
+  "raw_snapshot_path": "output\\sgx-discovery\\hormuz-threshold\\hormuz-20261210T073725857309Z.json",
+  "raw_snapshot_sha256": "6b46ffb265fe179c2b428a73452a1e36074734b296bc9027d5f66724886f1fba"
+}

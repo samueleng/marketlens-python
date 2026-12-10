@@ -1,0 +1,20 @@
+{
+  "selection": "first 100 active open events by ascending volume in each of four bands: 100-1k, 1k-10k, 10k-100k, 100k-1m",
+  "tag_slug": "geopolitics",
+  "sampled_event_rows": 298,
+  "unique_sampled_events": 298,
+  "selected_event_groups": 6,
+  "selected_yes_tokens": 46,
+  "books_received": 46,
+  "books_received_at": "2026-12-10T07:35:22.798665+00:00",
+  "screened_size_per_leg": "5",
+  "rows_with_complete_buy_depth": 6,
+  "rows_with_complete_sell_depth": 5,
+  "gross_positive_rows": 0,
+  "positive_candidates": [],
+  "snapshot_path": "output\\sgx-discovery\\niche-complete-set\\geopolitics\\niche-sweep-20261210T073522798665Z.json.gz",
+  "snapshot_sha256": "a66cd00c77e206f4ae65610096c0dfaf5051dd956e94eb69b1b9de25017f48cf",
+  "fees_included": false,
+  "payoff_completeness_verified": false,
+  "executable_profit_verified": false
+}

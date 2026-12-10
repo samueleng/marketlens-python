@@ -1,0 +1,31 @@
+{
+  "selection": "first 100 active open events by ascending volume in each of four bands: 100-1k, 1k-10k, 10k-100k, 100k-1m",
+  "sampled_event_rows": 400,
+  "unique_sampled_events": 400,
+  "selected_event_groups": 50,
+  "selected_yes_tokens": 341,
+  "books_received": 341,
+  "books_received_at": "2026-12-10T07:29:08.602701+00:00",
+  "screened_size_per_leg": "5",
+  "rows_with_complete_buy_depth": 50,
+  "rows_with_complete_sell_depth": 32,
+  "gross_positive_rows": 1,
+  "positive_candidates": [
+    {
+      "slug": "lal-dep-bil-2026-12-13",
+      "title": "RC Deportivo A Coru\u00f1a vs. Athletic Club",
+      "outcomes": 3,
+      "volume": 1150.062452,
+      "negRiskAugmented": true,
+      "cost_per_share": "1.04",
+      "gross_margin_per_share": "-0.04",
+      "sell_proceeds_per_share": "1.01",
+      "sell_gross_margin_per_share": "0.01"
+    }
+  ],
+  "snapshot_path": "output\\sgx-discovery\\niche-complete-set\\niche-sweep-20261210T072908606279Z.json.gz",
+  "snapshot_sha256": "8cf289ea6ed531dc378c01dc5fc28ab4e6826284e7b5686e39306e588dab7b6b",
+  "fees_included": false,
+  "payoff_completeness_verified": false,
+  "executable_profit_verified": false
+}

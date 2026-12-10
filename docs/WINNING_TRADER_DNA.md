@@ -53,3 +53,54 @@ One- and three-cent worse prices subtract $0.01 and $0.03 from the one-hour per-
 The v1.1 phantom-settlement P&L correction is included by the pinned v1.2 source. The v1.2 maker/taker P&L summary columns were removed because they did not reconcile for mixed-role traders, so this study does not reconstruct or claim role-specific realized P&L from those columns. The source flags but does not filter suspected wash trading. We compute a **prior sampled** counterparty HHI and separately report wallets with HHI ≥0.5 and at least 100 sampled fills; this is only a sensitivity check, not the authors' full-history wash flag. The Finance category is produced by a text classifier trained on Kalshi labels. A deterministic question sample includes Google and Meta weekly closing-price ranges, Japan GDP growth, and a Wells Fargo earnings-call phrase. The archive lacks contemporaneous settlement rule text. Finance-to-SGX transfer is blocked until actual terms and liquidity are reviewed. The full 12-question check is in the JSON report.
 
 The monthly P&L panel is reconciled against the terminal summary in the JSON report. Any mismatch is shown rather than repaired using future information. Reconciliation, sampling, right-boundary dates, and absence of order-book data limit the conclusion even if a fill markout appears positive.
+
+
+## Reviewer revalidation: unconditional, within-event comparisons
+
+The one-hour markout improvement is conditional on a later observed trade; it
+must not be used as a standalone trading-profit estimate. The extra reviewer
+command evaluates **every recorded sampled fill with a known settlement**, even
+if there is no later one-hour trade, and compares *selected* against *rejected*
+fills within the same event, category, maker buy/sell direction, 0–10/10–50/
+50–90/90–100¢ executed price band and time-to-close band. It reports
+descriptive event-level confidence intervals only when both groups exist.
+
+The reviewer uses the **unchanged coefficients and frozen threshold** from
+\`output/winning-trader-study/report.json\`; it never trains on the holdout.
+Historical market close times are used for retrospective matching, not as
+features available to the original fill-selection rule. They are not
+independently verified as original historical market-rule vintages.
+
+From the writable checkout on Windows PowerShell:
+
+\`\`\`powershell
+py -3 -m pip install -e ".[research,dev]"
+py -3 -m marketlens.winning_trader collect
+py -3 -m marketlens.winning_trader features
+py -3 -m marketlens.winning_trader study
+py -3 -m marketlens.winning_trader validate
+py -3 -m pytest -q tests/test_winning_trader.py tests/test_winning_trader_validation.py
+\`\`\`
+
+If the pinned 4.25 GB source sample already exists locally, \`collect\` verifies
+and reuses it; it need not be redownloaded. After this change, existing derived
+feature Parquet files without validated \`.meta.json\` sidecars are deliberately
+regenerated. Feature outputs are reused only if the input SHA-256, transformation
+source fingerprint, sampling parameters, output size and output SHA-256 match.
+The \`study\` and \`validate\` commands refuse stale features; **run \`features\`
+first after updating the branch**.
+
+Inspect \`output/winning-trader-study/validation-report.json\`, especially:
+
+- The selected versus rejected **unconditional** standalone settlement payoff
+  (gross; excludes fees, inventory and any unrealized quote that never filled).
+- How many of *all* fills received a valid one-hour markout in each category/year.
+- The same-event / same-side / same-price-band / same-time-to-close matched
+  comparison, plus the number of usable independent event groups.
+- The \`Finance\` row, whose automatically classified markets are not a verified
+  proxy for SGX's actual future contract specification.
+
+No PR or model result establishes positive executable returns unless genuine
+quote placement, unfilled orders, queue evidence, fees and inventory handling
+are also accounted for. This reviewer step is a **post-fill historical validity
+check**, not an exchange trading simulator or a promise of profitability.

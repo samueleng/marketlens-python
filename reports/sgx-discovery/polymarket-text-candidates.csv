@@ -1,0 +1,612 @@
+market_id,event_id,question,category,outcome_yes,close_time,sampled_fills,one_hour_labels,settlement_labels,settlement_rule_verified,historical_quote_depth_available
+241484,3814,"Will the price of a barrel of crude oil be $100 or more on March 1, 2022?",oil,,2022-03-03 01:25:17+08:00,0,0,0,False,False
+241830,4553,"Will the price of a barrel of crude oil be $115 or more on March 15, 2022?",oil,,2022-03-16 19:14:35+08:00,0,0,0,False,False
+241979,4465,"Will the price of a barrel of crude oil reach $150 by March 25, 2022?",oil,,2022-03-27 00:21:03+08:00,0,0,0,False,False
+242406,4160,"Will the price of a barrel of crude oil be $105 or more on April 15, 2022?",oil,,2022-04-21 01:00:48+08:00,0,0,0,False,False
+243227,4448,"Will the price of a barrel of crude oil be $100 or more on April 25, 2022?",oil,,2022-04-26 22:30:50+08:00,0,0,0,False,False
+244676,3697,"Will the price of a barrel of crude oil be $105 or more on May 26, 2022?",oil,,2022-05-27 16:09:17+08:00,0,0,0,False,False
+245254,4166,"Will the price of a barrel of crude oil be $110 or more on June 3, 2022?",oil,,2022-06-04 15:15:44+08:00,0,0,0,False,False
+246152,3462,"Will the price of a barrel of crude oil be $120 or more on June 9, 2022?",oil,,2022-06-10 15:00:40+08:00,0,0,0,False,False
+246524,3493,"Will the price of a barrel of crude oil be $120 or more on June 17, 2022?",oil,,2022-06-18 14:45:35+08:00,0,0,0,False,False
+246560,3281,"Will the price of a barrel of crude oil be $115 or more on June 24, 2022?",oil,,2022-06-25 14:45:33+08:00,0,0,0,False,False
+246595,3865,"Will the price of a barrel of crude oil be $105 or more on June 30, 2022?",oil,,2022-06-30 08:00:00+08:00,0,0,0,False,False
+246641,3883,"Will the price of a barrel of crude oil be $110 or more on July 11, 2022?",oil,,2022-07-13 02:45:33+08:00,0,0,0,False,False
+246678,3714,"Will the price of a barrel of crude oil be $100 or more on July 18, 2022?",oil,,2022-07-19 15:00:53+08:00,0,0,0,False,False
+246744,3653,"Will the price of a barrel of crude oil be $100 or more on July 22, 2022?",oil,,2022-07-23 14:30:40+08:00,0,0,0,False,False
+246793,3935,"Will the price of a barrel of crude oil be $100 or more on August 1, 2022?",oil,,2022-08-03 01:01:04+08:00,0,0,0,False,False
+246876,5900,"Will the price of a barrel of crude oil be $100 or more on August 8, 2022?",oil,,2022-08-10 02:00:49+08:00,0,0,0,False,False
+246922,5938,"Will the price of a barrel of crude oil be $90 or more on August 15, 2022?",oil,,2022-08-16 14:30:36+08:00,0,0,0,False,False
+246983,5993,"Will the price of a barrel of crude oil be $92.50 or more on August 22, 2022? (OCT 2022 future)",oil,,2022-08-23 17:00:51+08:00,0,0,0,False,False
+247075,6138,"Will the price of a barrel of crude oil be $90 or more on August 29, 2022? (OCT 2022 Future)",oil,,2022-08-30 14:31:04+08:00,0,0,0,False,False
+247179,235970,"Will the price of a barrel of crude oil be $90 or more on September 12, 2022? (OCT 2022 Future)",oil,,2022-09-13 12:15:44+08:00,0,0,0,False,False
+247253,572399,"Will the price of a barrel of crude oil be $87.50 or more on September 19, 2022? (OCT 2022 Future)",oil,,2022-09-20 18:00:44+08:00,0,0,0,False,False
+247308,834618,"Will the price of a barrel of crude oil be $85.00 or more on September 26, 2022? (NOV 2022 Future)",oil,,2022-09-27 16:15:42+08:00,0,0,0,False,False
+247360,834658,"Will the price of a barrel of crude oil be $80 or more on October 3, 2022? (NOV 2022 Future)",oil,,2022-10-04 14:31:20+08:00,0,0,0,False,False
+247423,834680,"Will the price of a barrel of crude oil be $80 or more on October 10, 2022? (NOV 2022 Future)",oil,,2022-10-11 14:30:47+08:00,0,0,0,False,False
+247457,834707,"Will the price of a barrel of crude oil be $90 or more on October 17, 2022? (NOV 2022 Future)",oil,,2022-10-18 14:45:57+08:00,0,0,0,False,False
+247668,834750,"Will the price of a barrel of crude oil be $87.50 or more on October 24, 2022? (DEC 2022 Future)",oil,,2022-10-26 00:58:31+08:00,0,0,0,False,False
+648221,64709,NYMEX Crude Oil Futures (WTI) (CL=F) Up or Down on October 27?,oil,,2025-10-28 20:58:37+08:00,6,0,6,False,False
+651341,66084,NYMEX Crude Oil Futures (WTI) (CL=F) Up or Down on October 28?,oil,,2025-10-29 17:09:53+08:00,0,0,0,False,False
+653611,66986,NYMEX Crude Oil Futures (WTI) (CL=F) Up or Down on October 29?,oil,,2025-10-30 14:58:01+08:00,0,0,0,False,False
+654994,67666,NYMEX Crude Oil Futures (WTI) (CL=F) Up or Down on October 30?,oil,,2025-10-31 15:03:10+08:00,3,0,3,False,False
+656682,68843,NYMEX Crude Oil Futures (WTI) (CL=F) Up or Down on October 31?,oil,,2025-11-02 18:52:31+08:00,7,0,7,False,False
+660841,71167,NYMEX Crude Oil Futures (WTI) (CL=F) Up or Down on November 3?,oil,,2025-11-04 17:30:59+08:00,81,3,81,False,False
+661557,71615,NYMEX Crude Oil Futures (WTI) (CL=F) Up or Down on November 4?,oil,,2025-11-06 13:40:27+08:00,6,0,6,False,False
+664669,72794,NYMEX Crude Oil Futures (WTI) (CL=F) Up or Down on November 5?,oil,,2025-11-08 05:11:07+08:00,10,0,10,False,False
+666095,73561,NYMEX Crude Oil Futures (WTI) (CL=F) Up or Down on November 6?,oil,,2025-11-07 16:29:13+08:00,0,0,0,False,False
+896509,100169,Crude Oil (CL) Up or Down on December 9?,oil,,2025-12-10 23:46:08+08:00,29,0,29,False,False
+901609,100880,Crude Oil (CL) Up or Down on December 10?,oil,,2025-12-12 17:01:58+08:00,2,0,2,False,False
+906132,101551,Crude Oil (CL) Up or Down on December 11?,oil,,2025-12-12 17:30:04+08:00,0,0,0,False,False
+913310,102325,Crude Oil (CL) Up or Down on December 12?,oil,,2025-12-13 16:30:48+08:00,0,0,0,False,False
+919513,103182,Crude Oil (CL) Up or Down on December 15?,oil,,2025-12-16 17:04:55+08:00,3,0,3,False,False
+940099,105618,Crude Oil (CL) Up or Down on December 16?,oil,,2025-12-17 19:11:42+08:00,13,2,13,False,False
+947810,106579,Crude Oil (CL) Up or Down on December 17?,oil,,2025-12-18 16:44:46+08:00,19,0,19,False,False
+954363,107389,Crude Oil (CL) Up or Down on December 18?,oil,,2025-12-19 17:53:12+08:00,0,0,0,False,False
+963095,109687,Crude Oil (CL) Up or Down on December 19?,oil,,2025-12-20 16:44:56+08:00,0,0,0,False,False
+993964,117175,Crude Oil (CL) Up or Down on December 23?,oil,,2025-12-24 17:38:47+08:00,5,0,5,False,False
+1002827,119139,Crude Oil (CL) Up or Down on December 24?,oil,,2025-12-25 16:53:19+08:00,2,0,2,False,False
+1010953,121138,Crude Oil (CL) Up or Down on December 26?,oil,,2025-12-27 17:59:19+08:00,0,0,0,False,False
+1027482,124878,Crude Oil (CL) Up or Down on December 29?,oil,,2025-12-30 17:17:37+08:00,0,0,0,False,False
+1032361,125873,Will Crude Oil (CL) settle at <$45 in January?,oil,False,2026-01-31 18:19:10+08:00,13,4,13,False,False
+1032362,125873,Will Crude Oil (CL) settle at $45-$50 in January?,oil,False,2026-01-31 18:19:08+08:00,3,0,3,False,False
+1032363,125873,Will Crude Oil (CL) settle at $50-$55 in January?,oil,False,2026-01-31 18:18:12+08:00,5,3,5,False,False
+1032364,125873,Will Crude Oil (CL) settle at $55-$60 in January?,oil,False,2026-01-31 18:18:12+08:00,11,0,11,False,False
+1032365,125873,Will Crude Oil (CL) settle at $60-$65 in January?,oil,False,2026-01-31 18:17:06+08:00,2,0,2,False,False
+1032366,125873,Will Crude Oil (CL) settle at $65-$70 in January?,oil,True,2026-01-31 18:16:08+08:00,12,0,12,False,False
+1032367,125873,Will Crude Oil (CL) settle at $70-$75 in January?,oil,False,2026-01-31 18:20:10+08:00,6,1,6,False,False
+1032368,125873,Will Crude Oil (CL) settle at >$75 in January?,oil,False,2026-01-31 18:20:08+08:00,4,1,4,False,False
+1032381,125875,Will Crude Oil (CL) settle over $80 on the final trading day of January 2026?,oil,False,2026-01-31 17:38:38+08:00,5,0,5,False,False
+1032382,125875,Will Crude Oil (CL) settle over $75 on the final trading day of January 2026?,oil,False,2026-01-31 17:38:40+08:00,0,0,0,False,False
+1032383,125875,Will Crude Oil (CL) settle over $70 on the final trading day of January 2026?,oil,False,2026-01-31 17:37:42+08:00,2,0,2,False,False
+1032384,125875,Will Crude Oil (CL) settle over $65 on the final trading day of January 2026?,oil,True,2026-01-31 19:41:58+08:00,0,0,0,False,False
+1032385,125875,Will Crude Oil (CL) settle over $62 on the final trading day of January 2026?,oil,True,2026-01-31 17:39:36+08:00,2,0,2,False,False
+1032386,125875,Will Crude Oil (CL) settle over $60 on the final trading day of January 2026?,oil,True,2026-01-31 17:39:36+08:00,3,0,3,False,False
+1032387,125875,Will Crude Oil (CL) settle over $58 on the final trading day of January 2026?,oil,True,2026-01-31 17:39:34+08:00,3,1,3,False,False
+1032388,125875,Will Crude Oil (CL) settle over $55 on the final trading day of January 2026?,oil,True,2026-01-31 17:38:38+08:00,3,3,3,False,False
+1032389,125875,Will Crude Oil (CL) settle over $52 on the final trading day of January 2026?,oil,True,2026-01-31 17:39:34+08:00,0,0,0,False,False
+1032390,125875,Will Crude Oil (CL) settle over $50 on the final trading day of January 2026?,oil,True,2026-01-31 17:38:38+08:00,3,0,3,False,False
+1032391,125875,Will Crude Oil (CL) settle over $47 on the final trading day of January 2026?,oil,True,2026-01-31 17:37:44+08:00,3,0,3,False,False
+1032392,125875,Will Crude Oil (CL) settle over $42 on the final trading day of January 2026?,oil,True,2026-01-31 17:38:40+08:00,4,0,4,False,False
+1032393,125876,Will Crude Oil (CL) settle at <$42 in June?,oil,,2026-07-01 02:30:00+08:00,2,0,0,False,False
+1032394,125876,Will Crude Oil (CL) settle at $42-$49 in June?,oil,,2026-07-01 02:30:00+08:00,3,0,0,False,False
+1032395,125876,Will Crude Oil (CL) settle at $49-$56 in June?,oil,,2026-07-01 02:30:00+08:00,2,0,0,False,False
+1032396,125876,Will Crude Oil (CL) settle at $56-$63 in June?,oil,,2026-07-01 02:30:00+08:00,2,0,0,False,False
+1032397,125876,Will Crude Oil (CL) settle at $63-$70 in June?,oil,,2026-07-01 02:30:00+08:00,2,0,0,False,False
+1032398,125876,Will Crude Oil (CL) settle at $70-$77 in June?,oil,,2026-07-01 02:30:00+08:00,3,0,0,False,False
+1032399,125876,Will Crude Oil (CL) settle at $77-$84 in June?,oil,,2026-07-01 02:30:00+08:00,3,0,0,False,False
+1032400,125876,Will Crude Oil (CL) settle at >$84 in June?,oil,,2026-07-01 02:30:00+08:00,8,1,0,False,False
+1032415,125878,Will Crude Oil (CL) settle over $90 on the final trading day of June 2026?,oil,,2026-07-01 02:30:00+08:00,3,0,0,False,False
+1032416,125878,Will Crude Oil (CL) settle over $85 on the final trading day of June 2026?,oil,,2026-07-01 02:30:00+08:00,0,0,0,False,False
+1032417,125878,Will Crude Oil (CL) settle over $80 on the final trading day of June 2026?,oil,,2026-07-01 02:30:00+08:00,0,0,0,False,False
+1032418,125878,Will Crude Oil (CL) settle over $75 on the final trading day of June 2026?,oil,,2026-07-01 02:30:00+08:00,0,0,0,False,False
+1032419,125878,Will Crude Oil (CL) settle over $70 on the final trading day of June 2026?,oil,,2026-07-01 02:30:00+08:00,0,0,0,False,False
+1032420,125878,Will Crude Oil (CL) settle over $65 on the final trading day of June 2026?,oil,,2026-07-01 02:30:00+08:00,0,0,0,False,False
+1032421,125878,Will Crude Oil (CL) settle over $63 on the final trading day of June 2026?,oil,,2026-07-01 02:30:00+08:00,1,0,0,False,False
+1032422,125878,Will Crude Oil (CL) settle over $60 on the final trading day of June 2026?,oil,,2026-07-01 02:30:00+08:00,1,0,0,False,False
+1032423,125878,Will Crude Oil (CL) settle over $56 on the final trading day of June 2026?,oil,,2026-07-01 02:30:00+08:00,0,0,0,False,False
+1032424,125878,Will Crude Oil (CL) settle over $55 on the final trading day of June 2026?,oil,,2026-07-01 02:30:00+08:00,1,0,0,False,False
+1032425,125878,Will Crude Oil (CL) settle over $52 on the final trading day of June 2026?,oil,,2026-07-01 02:30:00+08:00,3,0,0,False,False
+1032426,125878,Will Crude Oil (CL) settle over $50 on the final trading day of June 2026?,oil,,2026-07-01 02:30:00+08:00,0,0,0,False,False
+1057051,130881,Crude Oil (CL) Up or Down on December 30?,oil,,2025-12-31 17:54:51+08:00,0,0,0,False,False
+1065445,132989,Crude Oil (CL) Up or Down on December 31?,oil,,2026-01-03 04:33:07+08:00,0,0,0,False,False
+1073483,134873,Crude Oil (CL) Up or Down on January 2?,oil,,2026-01-03 17:08:19+08:00,0,0,0,False,False
+1086770,138625,Crude Oil (CL) Up or Down on January 5?,oil,,2026-01-06 16:33:23+08:00,7,0,7,False,False
+1113758,144994,Crude Oil (CL) Up or Down on January 6?,oil,,2026-01-07 16:27:23+08:00,0,0,0,False,False
+1121365,146787,Crude Oil (CL) Up or Down on January 7?,oil,,2026-01-08 16:36:05+08:00,0,0,0,False,False
+1128757,149116,Crude Oil (CL) Up or Down on January 8?,oil,,2026-01-09 16:12:18+08:00,0,0,0,False,False
+1135903,151027,Crude Oil (CL) Up or Down on January 9?,oil,,2026-01-10 16:32:22+08:00,1,0,1,False,False
+1143144,153132,Crude Oil (CL) Up or Down on January 12?,oil,,2026-01-13 16:17:57+08:00,6,0,6,False,False
+1167077,159599,Crude Oil (CL) Up or Down on January 13?,oil,,2026-01-14 16:52:40+08:00,0,0,0,False,False
+1174462,161436,Crude Oil (CL) Up or Down on January 14?,oil,,2026-01-15 16:50:04+08:00,0,0,0,False,False
+1182359,163713,Crude Oil (CL) Up or Down on January 15?,oil,,2026-01-16 16:33:22+08:00,0,0,0,False,False
+1189835,165778,Crude Oil (CL) Up or Down on January 16?,oil,,2026-01-17 16:33:38+08:00,0,0,0,False,False
+1198020,167946,Crude Oil (CL) Up or Down on January 20?,oil,,2026-01-21 16:22:30+08:00,0,0,0,False,False
+1227183,176667,Crude Oil (CL) Up or Down on January 21?,oil,,2026-01-22 16:40:04+08:00,0,0,0,False,False
+1234210,178866,Crude Oil (CL) Up or Down on January 22?,oil,,2026-01-23 16:31:00+08:00,0,0,0,False,False
+1241383,180989,Crude Oil (CL) Up or Down on January 23?,oil,,2026-01-24 16:37:18+08:00,12,6,12,False,False
+1248794,183071,Crude Oil (CL) Up or Down on January 26?,oil,,2026-01-27 16:18:15+08:00,0,0,0,False,False
+1270982,189324,Crude Oil (CL) Up or Down on January 27?,oil,,2026-01-28 16:33:43+08:00,0,0,0,False,False
+1276987,190281,Crude Oil (CL) Up or Down on January 28?,oil,,2026-01-29 18:21:20+08:00,0,0,0,False,False
+1282294,191205,Crude Oil (CL) Up or Down on January 29?,oil,,2026-01-30 16:45:00+08:00,0,0,0,False,False
+1292389,192437,Crude Oil (CL) Up or Down on January 30?,oil,,2026-01-31 16:36:52+08:00,1,0,1,False,False
+1298672,193354,Crude Oil (CL) Up or Down on February 2?,oil,,2026-02-03 16:43:26+08:00,0,0,0,False,False
+1319067,196563,Crude Oil (CL) Up or Down on February 3?,oil,,2026-02-04 16:43:18+08:00,0,0,0,False,False
+1325829,197459,Crude Oil (CL) Up or Down on February 4?,oil,,2026-02-05 16:21:15+08:00,4,0,4,False,False
+1333031,198355,Crude Oil (CL) Up or Down on February 5?,oil,,2026-02-06 16:14:39+08:00,0,0,0,False,False
+1335506,198704,Will Crude Oil (CL) settle at <$50 in February?,oil,False,2026-02-28 17:35:35+08:00,3,1,3,False,False
+1335507,198704,Will Crude Oil (CL) settle at $50-$55 in February?,oil,False,2026-02-28 17:35:39+08:00,3,0,3,False,False
+1335508,198704,Will Crude Oil (CL) settle at $55-$60 in February?,oil,False,2026-02-28 17:36:37+08:00,2,0,2,False,False
+1335509,198704,Will Crude Oil (CL) settle at $60-$65 in February?,oil,False,2026-02-28 17:36:35+08:00,0,0,0,False,False
+1335510,198704,Will Crude Oil (CL) settle at $65-$70 in February?,oil,True,2026-02-28 17:35:37+08:00,1,0,1,False,False
+1335511,198704,Will Crude Oil (CL) settle at $70-$75 in February?,oil,False,2026-02-28 17:37:33+08:00,1,0,1,False,False
+1335512,198704,Will Crude Oil (CL) settle at $75-$80 in February?,oil,False,2026-02-28 17:37:37+08:00,2,0,2,False,False
+1335513,198704,Will Crude Oil (CL) settle at $80+ in February?,oil,False,2026-02-28 17:37:35+08:00,2,1,2,False,False
+1335779,198727,Will Crude Oil (CL) settle over $80 on the final trading day of February 2026?,oil,False,2026-02-28 16:32:43+08:00,0,0,0,False,False
+1335780,198727,Will Crude Oil (CL) settle over $76 on the final trading day of February 2026?,oil,False,2026-02-28 16:32:45+08:00,2,0,2,False,False
+1335781,198727,Will Crude Oil (CL) settle over $72 on the final trading day of February 2026?,oil,False,2026-02-28 16:32:43+08:00,1,0,1,False,False
+1335782,198727,Will Crude Oil (CL) settle over $68 on the final trading day of February 2026?,oil,False,2026-02-28 17:15:59+08:00,2,0,2,False,False
+1335783,198727,Will Crude Oil (CL) settle over $64 on the final trading day of February 2026?,oil,True,2026-02-28 16:32:47+08:00,0,0,0,False,False
+1335784,198727,Will Crude Oil (CL) settle over $60 on the final trading day of February 2026?,oil,True,2026-02-28 16:31:41+08:00,1,0,1,False,False
+1335785,198727,Will Crude Oil (CL) settle over $56 on the final trading day of February 2026?,oil,True,2026-02-28 16:31:41+08:00,0,0,0,False,False
+1335786,198727,Will Crude Oil (CL) settle over $52 on the final trading day of February 2026?,oil,True,2026-02-28 16:31:43+08:00,1,0,1,False,False
+1335787,198727,Will Crude Oil (CL) settle over $48 on the final trading day of February 2026?,oil,True,2026-02-28 17:04:57+08:00,1,0,1,False,False
+1335788,198727,Will Crude Oil (CL) settle over $44 on the final trading day of February 2026?,oil,True,2026-02-28 17:04:57+08:00,0,0,0,False,False
+1339402,199230,Crude Oil (CL) Up or Down on February 6?,oil,,2026-02-07 16:27:11+08:00,0,0,0,False,False
+1345063,200181,Crude Oil (CL) Up or Down on February 9?,oil,,2026-02-10 16:27:35+08:00,0,0,0,False,False
+1359308,203305,Crude Oil (CL) Up or Down on February 10?,oil,,2026-02-11 17:42:57+08:00,0,0,0,False,False
+1362709,204185,Crude Oil (CL) Up or Down on February 11?,oil,,2026-02-12 17:07:39+08:00,2,0,2,False,False
+1365943,204993,Crude Oil (CL) Up or Down on February 12?,oil,,2026-02-13 16:17:37+08:00,0,0,0,False,False
+1369231,206265,Crude Oil (CL) Up or Down on February 13?,oil,,2026-02-14 16:28:31+08:00,0,0,0,False,False
+1372446,207542,Crude Oil (CL) Up or Down on February 17?,oil,,2026-02-18 16:14:44+08:00,0,0,0,False,False
+1388545,212803,Crude Oil (CL) Up or Down on February 18?,oil,,2026-02-19 17:06:50+08:00,2,0,2,False,False
+1392182,214060,Crude Oil (CL) Up or Down on February 19?,oil,,2026-02-20 16:34:04+08:00,0,0,0,False,False
+1397367,216765,Crude Oil (CL) Up or Down on February 20?,oil,,2026-02-21 16:58:16+08:00,2,0,2,False,False
+1402012,218940,Crude Oil (CL) Up or Down on February 23?,oil,,2026-02-24 16:21:20+08:00,0,0,0,False,False
+1426002,227653,Crude Oil (CL) Up or Down on February 25?,oil,,2026-02-26 17:26:14+08:00,0,0,0,False,False
+1434746,229907,Crude Oil (CL) Up or Down on February 26?,oil,,2026-02-27 16:47:55+08:00,0,0,0,False,False
+1445138,232162,Crude Oil (CL) Up or Down on February 27?,oil,,2026-02-28 17:19:01+08:00,7,2,7,False,False
+1454043,234356,Crude Oil (CL) Up or Down on March 2?,oil,,2026-03-03 16:25:57+08:00,0,0,0,False,False
+1482966,241383,Crude Oil (CL) Up or Down on March 3?,oil,,2026-03-04 16:37:13+08:00,0,0,0,False,False
+1487350,242350,Will Crude Oil (CL) settle at <$60 in March?,oil,,2026-03-31 08:00:00+08:00,15,3,0,False,False
+1487351,242350,Will Crude Oil (CL) settle at $60-$65 in March?,oil,,2026-03-31 08:00:00+08:00,8,1,0,False,False
+1487352,242350,Will Crude Oil (CL) settle at $65-$70 in March?,oil,,2026-03-31 08:00:00+08:00,12,3,0,False,False
+1487353,242350,Will Crude Oil (CL) settle at $70-$75 in March?,oil,,2026-03-31 08:00:00+08:00,4,0,0,False,False
+1487354,242350,Will Crude Oil (CL) settle at $75-$80 in March?,oil,,2026-03-31 08:00:00+08:00,9,1,0,False,False
+1487355,242350,Will Crude Oil (CL) settle at $80-$85 in March?,oil,,2026-03-31 08:00:00+08:00,9,2,0,False,False
+1487356,242350,Will Crude Oil (CL) settle at $85-$90 in March?,oil,,2026-03-31 08:00:00+08:00,12,5,0,False,False
+1487357,242350,Will Crude Oil (CL) settle at $90+ in March?,oil,,2026-03-31 08:00:00+08:00,14,0,0,False,False
+1487450,242389,Will Crude Oil (CL) settle over $84 on the final trading day of March 2026?,oil,,2026-03-31 08:00:00+08:00,2,0,0,False,False
+1487451,242389,Will Crude Oil (CL) settle over $80 on the final trading day of March 2026?,oil,,2026-03-31 08:00:00+08:00,2,0,0,False,False
+1487452,242389,Will Crude Oil (CL) settle over $76 on the final trading day of March 2026?,oil,,2026-03-31 08:00:00+08:00,0,0,0,False,False
+1487453,242389,Will Crude Oil (CL) settle over $72 on the final trading day of March 2026?,oil,,2026-03-31 08:00:00+08:00,0,0,0,False,False
+1487454,242389,Will Crude Oil (CL) settle over $68 on the final trading day of March 2026?,oil,,2026-03-31 08:00:00+08:00,0,0,0,False,False
+1487455,242389,Will Crude Oil (CL) settle over $64 on the final trading day of March 2026?,oil,,2026-03-31 08:00:00+08:00,0,0,0,False,False
+1487456,242389,Will Crude Oil (CL) settle over $60 on the final trading day of March 2026?,oil,,2026-03-31 08:00:00+08:00,0,0,0,False,False
+1487457,242389,Will Crude Oil (CL) settle over $56 on the final trading day of March 2026?,oil,,2026-03-31 08:00:00+08:00,0,0,0,False,False
+1487458,242389,Will Crude Oil (CL) settle over $52 on the final trading day of March 2026?,oil,,2026-03-31 08:00:00+08:00,0,0,0,False,False
+1487459,242389,Will Crude Oil (CL) settle over $48 on the final trading day of March 2026?,oil,,2026-03-31 08:00:00+08:00,1,0,0,False,False
+1491765,243535,Crude Oil (CL) Up or Down on March 4?,oil,,2026-03-05 16:33:27+08:00,0,0,0,False,False
+1498898,245661,Crude Oil (CL) Up or Down on March 5?,oil,,2026-03-06 16:40:17+08:00,0,0,0,False,False
+1506934,247727,Crude Oil (CL) Up or Down on March 6?,oil,,2026-03-07 16:56:53+08:00,0,0,0,False,False
+1514756,249795,Crude Oil (CL) Up or Down on March 9?,oil,,2026-03-10 15:42:23+08:00,0,0,0,False,False
+1537256,255943,Crude Oil (CL) Up or Down on March 10?,oil,,2026-03-11 15:37:15+08:00,0,0,0,False,False
+1550779,258691,Crude Oil (CL) Up or Down on March 11?,oil,,2026-03-12 15:47:23+08:00,0,0,0,False,False
+1558599,260909,Crude Oil (CL) Up or Down on March 12?,oil,,2026-03-13 15:32:45+08:00,0,0,0,False,False
+1566905,262965,Crude Oil (CL) Up or Down on March 13?,oil,,2026-03-14 16:20:47+08:00,0,0,0,False,False
+1575311,265160,Crude Oil (CL) Up or Down on March 16?,oil,,2026-03-17 15:34:01+08:00,0,0,0,False,False
+1606293,275917,Crude Oil (CL) Up or Down on March 17?,oil,,2026-03-18 15:41:43+08:00,0,0,0,False,False
+1626835,279444,Crude Oil (CL) Up or Down on March 18?,oil,,2026-03-19 15:43:45+08:00,52,41,52,False,False
+1638944,282825,Crude Oil (CL) Up or Down on March 19?,oil,,2026-03-20 15:56:49+08:00,1,0,1,False,False
+1650002,286037,Crude Oil (CL) Up or Down on March 20?,oil,,2026-03-21 15:51:17+08:00,0,0,0,False,False
+1661464,289468,Crude Oil (CL) Up or Down on March 23?,oil,,2026-03-24 15:53:21+08:00,0,0,0,False,False
+1690865,299706,Crude Oil (CL) Up or Down on March 24?,oil,,2026-03-25 15:52:07+08:00,0,0,0,False,False
+1703165,303103,Crude Oil (CL) Up or Down on March 25?,oil,,2026-03-26 16:00:45+08:00,0,0,0,False,False
+1703218,303139,WTI Crude Oil (WTI) Up or Down on March 25?,oil,,2026-03-26 16:06:39+08:00,0,0,0,False,False
+1715873,306648,WTI Crude Oil (WTI) Up or Down on March 26?,oil,,2026-03-27 15:55:57+08:00,0,0,0,False,False
+1728908,309985,WTI Crude Oil (WTI) Up or Down on March 27?,oil,,2026-03-28 14:21:21+08:00,0,0,0,False,False
+1741924,313659,WTI Crude Oil (WTI) Up or Down on March 30?,oil,,2026-03-31 05:00:00+08:00,0,0,0,False,False
+1790541,325194,WTI Crude Oil (WTI) Up or Down on March 31?,oil,,2026-04-01 05:00:00+08:00,0,0,0,False,False
+241503,901499,Will the FED set interest rates above 0.5% following their scheduled March meeting?,rates,,2022-03-17 06:00:30+08:00,0,0,0,False,False
+242085,901488,Will the Fed set interest rates above 1% after their scheduled June meeting?,rates,,2022-06-16 05:30:35+08:00,0,0,0,False,False
+242086,901487,Will the Fed set interest rates above 0.75% after their scheduled May meeting?,rates,,2022-05-06 15:23:48+08:00,0,0,0,False,False
+244023,901488,Will the Fed set interest rates above 1.50% after their scheduled June meeting?,rates,,2022-06-16 05:15:41+08:00,0,0,0,False,False
+246528,901489,Will the Fed set interest rates above 2.00% (50 bps or more) after their scheduled July meeting?,rates,,2022-07-28 07:15:39+08:00,0,0,0,False,False
+246546,901489,Will the Fed set interest rates above 2.25% (75 bps or more) after their scheduled July meeting?,rates,,2022-07-28 08:15:45+08:00,0,0,0,False,False
+246550,901489,Will the Fed set interest rates above 2.50% (100 bps or more) after their scheduled July meeting?,rates,,2022-07-28 08:16:01+08:00,0,0,0,False,False
+246849,901490,Will the Fed increase interest rates by 75 bps after their September meeting?,rates,,2022-09-22 04:31:36+08:00,0,0,0,False,False
+246850,901490,Will the Fed increase interest rates by 50 bps after their September meeting?,rates,,2022-09-22 04:31:20+08:00,0,0,0,False,False
+246851,901490,Will the Fed increase interest rates by 100 bps after their September meeting?,rates,,2022-09-22 04:30:48+08:00,0,0,0,False,False
+246853,901490,Will the Fed increase interest rates by 25 bps after their September meeting?,rates,,2022-09-22 04:31:04+08:00,0,0,0,False,False
+247286,901491,Will the Fed increase interest rates by 25 bps after its November meeting?,rates,,2022-11-03 14:15:32+08:00,0,0,0,False,False
+247287,901491,Will the Fed increase interest rates by 50 bps after its November meeting?,rates,,2022-11-03 14:15:50+08:00,0,0,0,False,False
+247288,901491,Will the Fed increase interest rates by 75 bps after its November meeting?,rates,,2022-11-03 14:16:04+08:00,0,0,0,False,False
+247289,901491,Will the Fed increase interest rates by 100 bps after its November meeting?,rates,,2022-11-03 14:16:18+08:00,0,0,0,False,False
+247564,901492,Will the Fed increase interest rates by 25 bps after its December meeting?,rates,,2022-12-15 08:32:07+08:00,0,0,0,False,False
+247565,901492,Will the Fed increase interest rates by 50 bps after its December meeting?,rates,,2022-12-15 08:31:47+08:00,0,0,0,False,False
+247577,901492,Will the Fed increase interest rates by 75 bps after its December meeting?,rates,,2022-12-15 08:31:31+08:00,0,0,0,False,False
+247578,901492,Will the Fed increase interest rates by 100 bps after its December meeting?,rates,,2022-12-15 08:31:15+08:00,0,0,0,False,False
+248206,901493,Will the Fed increase interest rates by 0 bps after its February meeting?,rates,,2023-02-02 05:01:30+08:00,0,0,0,False,False
+248207,901493,Will the Fed increase interest rates by 25 bps after its February meeting?,rates,,2023-02-02 05:02:06+08:00,0,0,0,False,False
+248208,901493,Will the Fed increase interest rates by 50 bps after its February meeting?,rates,,2023-02-02 05:16:40+08:00,0,0,0,False,False
+248209,901493,Will the Fed increase interest rates by 75 bps after its February meeting?,rates,,2023-02-02 05:15:58+08:00,0,0,0,False,False
+248563,901498,Will the Fed decrease interest rates by 25 bps after its March meeting?,rates,False,2023-03-23 04:06:18+08:00,0,0,0,False,False
+248564,901498,Will the Fed increase interest rates by 0 bps after its March meeting?,rates,False,2023-03-23 04:34:06+08:00,0,0,0,False,False
+248565,901498,Will the Fed increase interest rates by 50 bps after its March meeting?,rates,False,2023-03-23 04:34:20+08:00,0,0,0,False,False
+248566,901498,Will the Fed increase interest rates by 25 bps after its March meeting?,rates,True,2023-03-23 04:34:40+08:00,0,0,0,False,False
+248836,901317,Will the Fed cut rates in 2023?,rates,False,2024-01-01 15:20:07+08:00,0,0,0,False,False
+249163,901410,Will the Fed cut rates in March?,rates,False,2023-04-01 15:50:20+08:00,0,0,0,False,False
+249495,901497,Will the Fed decrease interest rates by 25 bps after its May meeting?,rates,False,2023-05-04 04:04:49+08:00,0,0,0,False,False
+249497,901497,Will the Fed increase interest rates by 0 bps after its May meeting?,rates,False,2023-05-04 04:05:03+08:00,0,0,0,False,False
+249498,901497,Will the Fed increase interest rates by 25 bps after its May meeting?,rates,True,2023-05-04 04:06:25+08:00,0,0,0,False,False
+249499,901497,Will the Fed increase interest rates by 50 bps after its May meeting?,rates,False,2023-05-04 04:04:19+08:00,0,0,0,False,False
+250699,901796,Will the Fed decrease interest rates by 25 bps after its June meeting?,rates,False,2023-06-15 04:03:53+08:00,0,0,0,False,False
+250703,901796,Will the Fed increase interest rates by 0 bps after its June meeting?,rates,True,2023-06-15 04:03:31+08:00,0,0,0,False,False
+250704,901796,Will the Fed increase interest rates by 25 bps after its June meeting?,rates,False,2023-06-15 04:16:50+08:00,0,0,0,False,False
+250705,901796,Will the Fed increase interest rates by 50 bps after its June meeting?,rates,False,2023-06-15 04:02:05+08:00,0,0,0,False,False
+251448,902049,Will the Fed decrease interest rates by 25 bps after its July meeting?,rates,False,2023-07-27 04:18:02+08:00,0,0,0,False,False
+251449,902049,Will the Fed raise interest rates by 0 bps after its July meeting?,rates,False,2023-07-27 04:17:54+08:00,0,0,0,False,False
+251450,902049,Will the Fed raise interest rates by 25 bps after its July meeting?,rates,True,2023-07-27 04:16:11+08:00,0,0,0,False,False
+251824,902233,Will the Fed raise interest rates by 0 bps after its September meeting?,rates,True,2023-09-21 04:20:01+08:00,0,0,0,False,False
+251825,902233,Will the Fed raise interest rates by 25 bps after its September meeting?,rates,False,2023-09-21 04:19:21+08:00,0,0,0,False,False
+252172,902442,Will the Fed raise rates again in 2023?,rates,False,2024-01-01 15:24:12+08:00,0,0,0,False,False
+252289,902512,Will the Fed raise interest rates by 0 bps after its November meeting?,rates,True,2023-11-02 04:07:58+08:00,0,0,0,False,False
+252290,902512,Will the Fed raise interest rates by 25 bps after its November meeting?,rates,False,2023-11-02 04:05:20+08:00,0,0,0,False,False
+252729,902721,Will the Fed raise interest rates by 0 bps after its December meeting?,rates,True,2023-12-14 05:06:24+08:00,0,0,0,False,False
+252730,902721,Will the Fed raise interest rates by 25 bps after its December meeting?,rates,False,2023-12-14 05:04:44+08:00,0,0,0,False,False
+253299,903089,Fed rate cut by May 1?,rates,False,2024-05-02 14:01:04+08:00,0,0,0,False,False
+253361,903022,Will the Fed raise interest rates by 0 bps after its January meeting?,rates,True,2024-02-01 05:03:24+08:00,0,0,0,False,False
+253363,903022,Will the Fed raise interest rates by 25 bps after its January meeting?,rates,False,2024-02-01 05:15:18+08:00,0,0,0,False,False
+253364,903022,Will the Fed decrease interest rates by 25 bps after its January meeting?,rates,False,2024-02-01 05:01:24+08:00,0,0,0,False,False
+253453,903089,Fed rate cut by March 20?,rates,False,2024-03-21 14:05:05+08:00,0,0,0,False,False
+253492,903089,Fed rate cut by January 31?,rates,False,2024-02-01 15:00:53+08:00,0,0,0,False,False
+254243,903377,Will the Fed decrease interest rates by 50+ bps after its March 2024 meeting?,rates,False,2024-03-21 05:14:39+08:00,0,0,0,False,False
+254244,903377,No change in Fed raise interest rates after its 2024 March meeting?,rates,True,2024-03-21 11:18:05+08:00,0,0,0,False,False
+254245,903377,Will the Fed decrease interest rates by 25 bps after its 2024 March meeting?,rates,False,2024-03-21 11:03:25+08:00,0,0,0,False,False
+254246,903377,Will the Fed raise interest rates by 25+ bps after its 2024 March meeting?,rates,False,2024-03-21 05:14:43+08:00,0,0,0,False,False
+254247,903089,Fed rate cut by June 12?,rates,False,2024-06-13 14:09:57+08:00,0,0,0,False,False
+254443,903089,Fed rate cut by July 31?,rates,False,2024-08-01 14:13:34+08:00,0,0,0,False,False
+254572,903508,Will Fed cut interest rates 0 times in 2024?,rates,False,2024-09-19 06:15:00+08:00,0,0,0,False,False
+254573,903508,Will Fed cut interest rates 1 time in 2024?,rates,False,2024-09-19 05:25:08+08:00,0,0,0,False,False
+254576,903508,Will Fed cut interest rates 2 times in 2024?,rates,False,2024-11-08 10:43:42+08:00,0,0,0,False,False
+254577,903508,Will Fed cut interest rates 3 times in 2024?,rates,False,2024-12-19 06:30:02+08:00,0,0,0,False,False
+254578,903508,Will Fed cut interest rates 4 times in 2024?,rates,True,2024-12-19 06:29:52+08:00,0,0,0,False,False
+254579,903508,Will Fed cut interest rates 5 times in 2024?,rates,False,2024-12-19 06:09:10+08:00,0,0,0,False,False
+254580,903508,Will Fed cut interest rates 6+ times in 2024?,rates,False,2024-12-19 06:09:14+08:00,0,0,0,False,False
+255335,903089,Fed rate cut by September 18?,rates,True,2024-09-19 04:17:10+08:00,0,0,0,False,False
+255336,903089,Fed rate cut by November 7?,rates,True,2024-09-19 04:22:02+08:00,0,0,0,False,False
+255337,903089,Fed rate cut by December 18?,rates,True,2024-09-19 04:21:56+08:00,0,0,0,False,False
+500357,10098,Fed raises interest rates by 25+ bps after 2024 May meeting?,rates,False,2024-05-02 05:09:00+08:00,0,0,0,False,False
+500358,10098,No change in Fed interest rates after 2024 May meeting?,rates,True,2024-05-02 05:14:06+08:00,0,0,0,False,False
+500359,10098,Fed decreases interest rates by 25 bps after 2024 May meeting?,rates,False,2024-05-02 05:09:02+08:00,0,0,0,False,False
+500360,10098,Fed decreases interest rates by 50+ bps after May 2024 meeting?,rates,False,2024-05-02 05:09:06+08:00,0,0,0,False,False
+501190,10483,Fed rate hike in 2024?,rates,False,2024-12-19 05:29:38+08:00,0,0,0,False,False
+501304,10535,Fed decreases interest rates by 50+ bps after June 2024 meeting?,rates,False,2024-06-13 05:17:06+08:00,0,0,0,False,False
+501305,10535,Fed decreases interest rates by 25 bps after June 2024 meeting?,rates,False,2024-06-13 05:22:25+08:00,0,0,0,False,False
+501306,10535,No change in Fed interest rates after 2024 June meeting?,rates,True,2024-06-13 05:11:56+08:00,0,0,0,False,False
+501307,10535,Fed increases interest rates by 25+ bps after June 2024 meeting?,rates,False,2024-06-13 05:17:10+08:00,0,0,0,False,False
+502385,11074,Fed decreases interest rates by 50+ bps after July 2024 meeting?,rates,False,2024-08-01 05:10:20+08:00,0,0,0,False,False
+502386,11074,Fed decreases interest rates by 25 bps after July 2024 meeting?,rates,False,2024-08-01 05:10:30+08:00,0,0,0,False,False
+502387,11074,No change in Fed interest rates after 2024 July meeting?,rates,True,2024-08-01 05:10:28+08:00,0,0,0,False,False
+502388,11074,Fed increases interest rates by 25+ bps after July 2024 meeting?,rates,False,2024-08-01 05:15:10+08:00,0,0,0,False,False
+504069,11696,Fed decreases interest rates by 50+ bps after September 2024 meeting?,rates,True,2024-09-19 05:09:08+08:00,0,0,0,False,False
+504070,11696,Fed decreases interest rates by 25 bps after September 2024 meeting?,rates,False,2024-09-19 05:24:56+08:00,0,0,0,False,False
+504071,11696,No change in Fed interest rates after 2024 September meeting?,rates,False,2024-09-19 05:14:22+08:00,0,0,0,False,False
+504072,11696,Fed increases interest rates by 25+ bps after September 2024 meeting?,rates,False,2024-09-19 05:25:00+08:00,0,0,0,False,False
+504465,11821,Fed emergency rate cut in 2024?,rates,False,2025-01-01 15:47:34+08:00,0,0,0,False,False
+504490,11827,Fed decreases interest rates by 75+ bps after November 2024 meeting?,rates,False,2024-11-08 06:49:58+08:00,0,0,0,False,False
+504491,11827,Fed decreases interest rates by 50 bps after November 2024 meeting?,rates,False,2024-11-08 06:54:46+08:00,0,0,0,False,False
+504492,11827,Fed decreases interest rates by 25 bps after November 2024 meeting?,rates,True,2024-11-08 07:00:02+08:00,0,0,0,False,False
+504493,11827,No change in Fed interest rates after 2024 November meeting?,rates,False,2024-11-08 06:49:52+08:00,0,0,0,False,False
+504494,11827,Fed increases interest rates by 25+ bps after November 2024 meeting?,rates,False,2024-11-08 06:44:32+08:00,0,0,0,False,False
+504553,11851,Bank of Japan emergency rate cut in August?,rates,False,2024-09-01 14:14:39+08:00,0,0,0,False,False
+504561,11862,Fed cuts rates by 75 basis points in Sept meeting?,rates,False,2024-09-19 04:07:18+08:00,0,0,0,False,False
+504563,11864,Fed emergency rate cut in August?,rates,False,2024-09-01 14:14:43+08:00,0,0,0,False,False
+504584,11878,Fed decreases interest rates by 75+ bps after December 2024 meeting?,rates,False,2024-12-19 06:24:42+08:00,0,0,0,False,False
+504585,11878,Fed decreases interest rates by 50 bps after December 2024 meeting?,rates,False,2024-12-19 06:24:36+08:00,0,0,0,False,False
+504586,11878,Fed decreases interest rates by 25 bps after December 2024 meeting?,rates,True,2024-12-19 06:29:48+08:00,0,0,0,False,False
+504587,11878,No change in Fed interest rates after December 2024 meeting?,rates,False,2024-12-19 06:34:40+08:00,0,0,0,False,False
+504588,11878,Fed increases interest rates by 25+ bps after December 2024 meeting?,rates,False,2024-12-19 06:34:46+08:00,0,0,0,False,False
+507277,12642,Bank of England rate cut in September meeting?,rates,False,2024-09-19 21:03:59+08:00,0,0,0,False,False
+507418,11827,Will the FED change rates to another level after Nov meeting?,rates,False,2024-11-08 06:54:40+08:00,0,0,0,False,False
+507419,11878,Will the FED change rates to another level after December meeting?,rates,False,2024-12-19 06:29:58+08:00,0,0,0,False,False
+510729,13715,No change in ECB interest rates after 2024 December meeting?,rates,False,2024-12-13 00:28:16+08:00,0,0,0,False,False
+510730,13715,1-25 bps decrease in ECB interest rates after 2024 December meeting?,rates,True,2024-12-13 00:38:35+08:00,0,0,0,False,False
+510731,13715,26-50 bps decrease in ECB interest rates after 2024 December meeting?,rates,False,2024-12-13 00:43:33+08:00,0,0,0,False,False
+510732,13715,>50 bps decrease in ECB interest rates after 2024 December meeting?,rates,False,2024-12-13 00:38:25+08:00,0,0,0,False,False
+511464,13715,Increase in ECB interest rates after 2024 December meeting?,rates,False,2024-12-13 00:38:29+08:00,0,0,0,False,False
+512320,14220,Fed decreases interest rates by 75+ bps after January 2025 meeting?,rates,False,2025-01-30 06:53:06+08:00,162,92,162,False,False
+512321,14220,Fed decreases interest rates by 50 bps after January 2025 meeting?,rates,False,2025-01-30 06:57:56+08:00,594,524,594,False,False
+512323,14220,Fed decreases interest rates by 25 bps after January 2025 meeting?,rates,False,2025-01-30 07:03:10+08:00,570,376,570,False,False
+512324,14220,No change in Fed interest rates after January 2025 meeting?,rates,True,2025-01-30 07:03:08+08:00,789,606,789,False,False
+512325,14220,Fed increases interest rates by 25+ bps after January 2025 meeting?,rates,False,2025-01-30 06:53:00+08:00,1155,1087,1155,False,False
+516008,15665,Fed decreases interest rates by 50+ bps after March 2025 meeting?,rates,False,2025-03-20 05:31:55+08:00,1344,696,1344,False,False
+516009,15665,Fed decreases interest rates by 25 bps after March 2025 meeting?,rates,False,2025-03-20 05:36:45+08:00,904,295,904,False,False
+516010,15665,No change in Fed interest rates after March 2025 meeting?,rates,True,2025-03-20 05:31:51+08:00,1628,876,1628,False,False
+516011,15665,Fed increases interest rates by 25+ bps after March 2025 meeting?,rates,False,2025-03-20 05:31:45+08:00,997,431,997,False,False
+516706,16084,Fed rate hike in 2025?,rates,False,2025-12-11 05:10:00+08:00,1324,432,1324,False,False
+516711,16093,Fed emergency rate cut in 2025?,rates,False,2026-01-01 15:16:21+08:00,1600,201,1600,False,False
+516723,16085,Will no Fed rate cuts happen in 2025?,rates,False,2025-09-18 05:39:36+08:00,1433,245,1433,False,False
+516724,16085,Will 1 Fed rate cut happen in 2025?,rates,False,2025-10-30 05:18:07+08:00,2349,599,2349,False,False
+516725,16085,Will 2 Fed rate cuts happen in 2025?,rates,False,2025-12-11 06:18:50+08:00,3668,1142,3668,False,False
+516726,16085,Will 3 Fed rate cuts happen in 2025?,rates,True,2025-12-11 06:16:50+08:00,2931,794,2931,False,False
+516727,16085,Will 4 Fed rate cuts happen in 2025?,rates,False,2025-12-11 06:16:48+08:00,4416,907,4416,False,False
+516728,16085,Will 5 Fed rate cuts happen in 2025?,rates,False,2025-12-11 06:20:58+08:00,3821,814,3821,False,False
+516729,16085,Will 8+ Fed rate cuts happen in 2025?,rates,False,2025-12-11 06:17:52+08:00,2250,324,2250,False,False
+516730,16085,Will 7 Fed rate cuts happen in 2025?,rates,False,2025-12-11 06:18:50+08:00,2071,418,2071,False,False
+516731,16085,Will 6 Fed rate cuts happen in 2025?,rates,False,2025-12-11 06:18:50+08:00,2287,360,2287,False,False
+517222,16257,Will ECB raise interest rates in January 2025?,rates,False,2025-01-31 00:53:27+08:00,109,50,109,False,False
+517223,16257,Will ECB make no change in interest rates in January 2025?,rates,False,2025-01-31 00:53:11+08:00,34,1,34,False,False
+517224,16257,Will ECB lower interest rates by 25bps in January 2025?,rates,True,2025-01-31 00:53:07+08:00,48,8,48,False,False
+517225,16257,Will ECB lower interest rates by 50bps in January 2025?,rates,False,2025-01-31 00:53:23+08:00,14,0,14,False,False
+517226,16257,Will ECB lower interest rates by more than 50bps in January 2025?,rates,False,2025-01-31 00:53:19+08:00,110,23,110,False,False
+519776,17140,Fed decreases interest rates by 50+ bps after May 2025 meeting?,rates,False,2025-05-08 06:33:12+08:00,893,302,893,False,False
+519777,17140,Fed decreases interest rates by 25 bps after May 2025 meeting?,rates,False,2025-05-08 06:33:14+08:00,1115,543,1115,False,False
+519778,17140,No change in Fed interest rates after May 2025 meeting?,rates,True,2025-05-08 05:17:32+08:00,1155,445,1155,False,False
+519784,17140,Fed increases interest rates by 25+ bps after May 2025 meeting?,rates,False,2025-05-08 06:33:14+08:00,843,454,843,False,False
+521037,17533,ECB increases interest rates after March 2025 meeting?,rates,False,2025-03-07 00:33:33+08:00,26,2,26,False,False
+521038,17533,No change in ECB interest rates after March 2025 meeting?,rates,False,2025-03-07 00:33:41+08:00,38,0,38,False,False
+521039,17533,25 bps decrease in ECB interest rates after March 2025 meeting?,rates,True,2025-03-07 00:33:39+08:00,61,2,61,False,False
+521040,17533,50 or more bps decrease in ECB interest rates after March 2025 meeting?,rates,False,2025-03-07 00:33:27+08:00,146,64,146,False,False
+521834,17792,Fed decreases interest rates by 50+ bps after June 2025 meeting?,rates,False,2025-06-19 05:09:10+08:00,2242,1117,2242,False,False
+521835,17792,Fed decreases interest rates by 25 bps after June 2025 meeting?,rates,False,2025-06-19 05:18:42+08:00,2450,983,2450,False,False
+521836,17792,No change in Fed interest rates after June 2025 meeting?,rates,True,2025-06-19 05:18:38+08:00,2069,667,2069,False,False
+521837,17792,Fed increases interest rates by 25+ bps after June 2025 meeting?,rates,False,2025-06-19 05:09:10+08:00,2037,1120,2037,False,False
+522050,17853,Bank of England rate cut in March meeting?,rates,False,2025-03-20 22:27:20+08:00,51,2,51,False,False
+526911,20377,Fed rate cut in 2025?,rates,True,2025-09-18 04:21:04+08:00,588,72,588,False,False
+527082,20464,Will the ECB announce a 50+ bps decrease?,rates,False,2025-04-18 00:15:14+08:00,409,171,409,False,False
+527083,20464,Will the ECB announce a 25 bps decrease?,rates,True,2025-04-18 00:15:18+08:00,318,44,318,False,False
+528972,21255,Fed decreases interest rates by 50+ bps after July 2025 meeting?,rates,False,2025-07-31 05:08:11+08:00,5138,3430,5138,False,False
+528973,21255,Fed decreases interest rates by 25 bps after July 2025 meeting?,rates,False,2025-07-31 05:07:17+08:00,4378,2583,4378,False,False
+528974,21255,No change in Fed interest rates after July 2025 meeting?,rates,True,2025-07-31 05:10:09+08:00,4591,2667,4591,False,False
+528975,21255,Fed increases interest rates by 25+ bps after July 2025 meeting?,rates,False,2025-07-31 05:09:13+08:00,3663,2219,3663,False,False
+530846,21625,Bank of England rate cut in May meeting?,rates,True,2025-05-08 22:31:47+08:00,8,0,8,False,False
+535014,22449,Fed rate cut by June meeting?,rates,False,2025-06-19 04:28:56+08:00,142,3,142,False,False
+537883,22977,Will the ECB announce a 50+ bps decrease at the June meeting?,rates,False,2025-06-05 23:31:02+08:00,274,33,274,False,False
+537884,22977,Will the ECB announce a 25 bps decrease at the June meeting?,rates,True,2025-06-05 23:25:50+08:00,454,75,454,False,False
+542537,24087,Fed decreases interest rates by 50+ bps after September 2025 meeting?,rates,False,2025-09-18 05:27:38+08:00,9679,6984,9679,False,False
+542538,24087,Fed decreases interest rates by 25 bps after September 2025 meeting?,rates,True,2025-09-18 05:08:44+08:00,5888,3773,5888,False,False
+542539,24087,No change in Fed interest rates after September 2025 meeting?,rates,False,2025-09-18 05:27:42+08:00,5778,3896,5778,False,False
+542540,24087,Fed increases interest rates by 25+ bps after September 2025 meeting?,rates,False,2025-09-18 05:26:38+08:00,5328,3688,5328,False,False
+551117,26500,Will the ECB announce a 50+ bps decrease at the July meeting?,rates,False,2025-07-24 23:21:46+08:00,86,3,86,False,False
+551118,26500,Will the ECB announce a 25 bps decrease at the July meeting?,rates,False,2025-07-24 23:22:48+08:00,452,184,452,False,False
+553032,27385,Will the Bank of Canada announce a 50+ bps decrease at the July meeting?,rates,False,2025-07-31 03:09:47+08:00,37,0,37,False,False
+553033,27385,Will the Bank of Canada announce a 25 bps decrease at the July meeting?,rates,False,2025-07-31 03:11:55+08:00,50,0,50,False,False
+553810,27824,Fed decreases interest rates by 50+ bps after October 2025 meeting?,rates,False,2025-10-30 05:16:17+08:00,9502,7364,9502,False,False
+553811,27824,Fed decreases interest rates by 25 bps after October 2025 meeting?,rates,True,2025-10-30 05:15:21+08:00,10963,8710,10963,False,False
+553812,27824,No change in Fed interest rates after October 2025 meeting?,rates,False,2025-10-30 05:19:07+08:00,5079,3699,5079,False,False
+553813,27824,Fed increases interest rates by 25+ bps after October 2025 meeting?,rates,False,2025-10-31 11:33:31+08:00,10676,9364,10676,False,False
+561168,31535,Bank of England decreases interest rates by 50+ bps after September 2025 meeting?,rates,False,2025-09-18 22:17:24+08:00,27,0,27,False,False
+561169,31535,Bank of England decreases interest rates by 25 bps after September 2025 meeting?,rates,False,2025-09-18 22:19:24+08:00,60,18,60,False,False
+561170,31535,No change in Bank of England's interest rates after September 2025 meeting?,rates,True,2025-09-18 22:19:22+08:00,78,12,78,False,False
+561171,31535,Bank of England increases interest rates by 25+ bps after September 2025 meeting?,rates,False,2025-09-18 22:17:26+08:00,24,0,24,False,False
+563712,32584,Fed rate cut by July meeting?,rates,False,2025-07-31 04:02:07+08:00,25,1,25,False,False
+563713,32584,Fed rate cut by September meeting?,rates,True,2025-09-18 04:03:24+08:00,293,32,293,False,False
+563714,32584,Fed rate cut by October meeting?,rates,True,2025-09-18 04:28:12+08:00,37,2,37,False,False
+563715,32584,Fed rate cut by December meeting?,rates,True,2025-09-18 04:21:00+08:00,55,0,55,False,False
+567499,34015,Will the ECB announce a 50+ bps decrease at the September meeting?,rates,False,2025-09-11 23:25:07+08:00,389,93,389,False,False
+567500,34015,Will the ECB announce a 25 bps decrease at the September meeting?,rates,False,2025-09-11 23:25:05+08:00,537,116,537,False,False
+570360,35090,Fed decreases interest rates by 50+ bps after December 2025 meeting?,rates,False,2025-12-11 06:17:52+08:00,34240,29778,34240,False,False
+570361,35090,Fed decreases interest rates by 25 bps after December 2025 meeting?,rates,True,2025-12-11 06:16:48+08:00,28526,24384,28526,False,False
+570362,35090,No change in Fed interest rates after December 2025 meeting?,rates,False,2025-12-11 06:17:52+08:00,15695,12132,15695,False,False
+570363,35090,Fed increases interest rates by 25+ bps after December 2025 meeting?,rates,False,2025-12-11 06:18:48+08:00,23011,21467,23011,False,False
+579052,38729,Will the ECB announce a 50+ bps decrease at the October meeting?,rates,False,2025-10-31 00:27:17+08:00,590,243,590,False,False
+579053,38729,Will the ECB announce a 25 bps decrease at the October meeting?,rates,False,2025-10-31 00:28:13+08:00,204,21,204,False,False
+579056,38730,ECB rate cut in 2025?,rates,False,2026-01-01 17:02:53+08:00,298,17,298,False,False
+579057,38731,Bank of England rate cut in 2025?,rates,True,2025-12-20 04:41:33+08:00,377,48,377,False,False
+587216,41647,Will the Fed cut-cut-cut in 2025?,rates,True,2025-12-11 06:17:50+08:00,1057,182,1057,False,False
+587217,41647,Will the Fed cut-pause-cut in 2025,rates,False,2025-10-30 05:19:07+08:00,145,13,145,False,False
+587218,41647,Will the Fed cut-pause-pause in 2025?,rates,False,2025-10-30 05:16:17+08:00,239,28,239,False,False
+588001,41647,Will the Fed Pause–Cut–Cut in 2025?,rates,False,2025-09-18 05:39:38+08:00,45,2,45,False,False
+588002,41647,Will the Fed Pause–Cut–Pause in 2025?,rates,False,2025-09-18 05:43:34+08:00,42,2,42,False,False
+588003,41647,Will the Fed Cut–Cut–Pause in 2025?,rates,False,2025-12-11 06:16:50+08:00,752,51,752,False,False
+592664,43025,Will the Bank of Canada announce a 50+ bps decrease at the October meeting?,rates,False,2025-10-30 01:55:37+08:00,116,23,116,False,False
+592665,43025,Will the Bank of Canada announce a 25 bps decrease at the October meeting?,rates,True,2025-10-30 01:50:49+08:00,305,153,305,False,False
+592668,43026,Bank of Japan decreases interest rates after October 2025 meeting?,rates,False,2025-10-30 14:24:01+08:00,123,12,123,False,False
+592669,43026,No change in Bank of Japan's interest rates after October 2025 meeting?,rates,True,2025-10-30 14:26:01+08:00,135,12,135,False,False
+592670,43026,Bank of Japan increases interest rates by 25 bps after October 2025 meeting?,rates,False,2025-10-30 14:26:01+08:00,110,6,110,False,False
+592671,43026,Bank of Japan increases interest rates by 50+ bps after October 2025 meeting?,rates,False,2025-10-30 14:26:01+08:00,115,18,115,False,False
+601697,45883,Fed decreases interest rates by 50+ bps after January 2026 meeting?,rates,False,2026-01-29 06:53:04+08:00,9392,6741,9392,False,False
+601698,45883,Fed decreases interest rates by 25 bps after January 2026 meeting?,rates,False,2026-01-29 06:54:06+08:00,8943,6875,8943,False,False
+601699,45883,No change in Fed interest rates after January 2026 meeting?,rates,True,2026-01-29 06:52:08+08:00,9401,6994,9401,False,False
+601700,45883,Fed increases interest rates by 25+ bps after January 2026 meeting?,rates,False,2026-01-29 07:04:04+08:00,4254,2921,4254,False,False
+601710,45887,Fed rate cut by October 2025 meeting?,rates,True,2025-10-30 04:01:01+08:00,255,34,255,False,False
+601711,45887,Fed rate cut by December 2025 meeting?,rates,True,2025-10-30 04:12:27+08:00,109,2,109,False,False
+601712,45887,Fed rate cut by January 2026 meeting?,rates,True,2025-10-30 04:13:29+08:00,109,8,109,False,False
+616902,51456,Will no Fed rate cuts happen in 2026?,rates,,2026-12-31 08:00:00+08:00,2036,1276,0,False,False
+616903,51456,Will 1 Fed rate cut happen in 2026?,rates,,2026-12-31 08:00:00+08:00,457,58,0,False,False
+616904,51456,Will 2 Fed rate cuts happen in 2026?,rates,,2026-12-31 08:00:00+08:00,535,75,0,False,False
+616905,51456,Will 3 Fed rate cuts happen in 2026?,rates,,2026-12-31 08:00:00+08:00,442,61,0,False,False
+616906,51456,Will 4 Fed rate cuts happen in 2026?,rates,,2026-12-31 08:00:00+08:00,432,72,0,False,False
+616907,51456,Will 5 Fed rate cuts happen in 2026?,rates,,2026-12-31 08:00:00+08:00,473,41,0,False,False
+616908,51456,Will 6 Fed rate cuts happen in 2026?,rates,,2026-12-31 08:00:00+08:00,1699,885,0,False,False
+616909,51456,Will 7 Fed rate cuts happen in 2026?,rates,,2026-12-31 08:00:00+08:00,405,64,0,False,False
+616910,51456,Will 8 Fed rate cuts happen in 2026?,rates,,2026-12-31 08:00:00+08:00,483,75,0,False,False
+616911,51456,Will 9 Fed rate cuts happen in 2026?,rates,,2026-12-31 08:00:00+08:00,371,58,0,False,False
+616912,51456,Will 10 Fed rate cuts happen in 2026?,rates,,2026-12-31 08:00:00+08:00,420,58,0,False,False
+616913,51456,Will 11 Fed rate cuts happen in 2026?,rates,,2026-12-31 08:00:00+08:00,319,36,0,False,False
+616914,51456,Will 12 or more Fed rate cuts happen in 2026?,rates,,2026-12-31 08:00:00+08:00,956,436,0,False,False
+618071,52059,Will the Fed Cut–Cut–Pause in the next three decisions (Oct–Dec–Jan)?,rates,True,2026-01-29 07:02:06+08:00,372,33,372,False,False
+618072,52059,Will the Fed Cut–Cut–Cut in the next three decisions (Oct–Dec–Jan)?,rates,False,2026-01-29 07:02:04+08:00,381,19,381,False,False
+618073,52059,Will the Fed Cut–Pause–Pause in the next three decisions (Oct–Dec–Jan)?,rates,False,2025-12-11 06:20:58+08:00,193,1,193,False,False
+618074,52059,Will the Fed Cut–Pause–Cut in the next three decisions (Oct–Dec–Jan)?,rates,False,2025-12-11 06:28:02+08:00,159,2,159,False,False
+618075,52059,Will the Fed Pause–Cut–Pause in the next three decisions (Oct–Dec–Jan)?,rates,False,2025-10-30 05:19:07+08:00,49,5,49,False,False
+618076,52059,Will the Fed Pause–Cut–Cut in the next three decisions (Oct–Dec–Jan)?,rates,False,2025-10-30 05:18:05+08:00,22,0,22,False,False
+654412,67284,Will the Fed decrease interest rates by 50+ bps after the March 2026 meeting?,rates,False,2026-03-19 05:18:09+08:00,4220,2307,4220,False,False
+654413,67284,Will the Fed decrease interest rates by 25 bps after the March 2026 meeting?,rates,False,2026-03-19 05:18:07+08:00,2084,1374,2084,False,False
+654414,67284,Will there be no change in Fed interest rates after the March 2026 meeting?,rates,True,2026-03-19 05:07:13+08:00,2507,1802,2507,False,False
+654415,67284,Will the Fed increase interest rates by 25+ bps after the March 2026 meeting?,rates,False,2026-03-19 05:19:03+08:00,1798,1144,1798,False,False
+655630,67934,Bank of England decreases interest rates by 50+ bps after November 2025 meeting?,rates,False,2025-11-06 23:59:23+08:00,426,118,426,False,False
+655631,67934,Bank of England decreases interest rates by 25 bps after November 2025 meeting?,rates,False,2025-11-06 23:54:35+08:00,215,75,215,False,False
+655632,67934,No change in Bank of England's interest rates after November 2025 meeting?,rates,True,2025-11-06 23:56:01+08:00,208,60,208,False,False
+655633,67934,Bank of England increases interest rates by 25+ bps after November 2025 meeting?,rates,False,2025-11-07 00:00:27+08:00,611,454,611,False,False
+655647,67944,Will the ECB announce a 50+ bps decrease at the December meeting?,rates,False,2025-12-19 00:40:08+08:00,464,50,464,False,False
+655648,67944,Will the ECB announce a 25 bps decrease at the December meeting?,rates,False,2025-12-19 00:40:10+08:00,454,60,454,False,False
+655652,67945,Bank of Japan decreases interest rates after December 2025 meeting?,rates,False,2025-12-19 14:53:13+08:00,712,94,712,False,False
+655653,67945,No change in Bank of Japan's interest rates after December 2025 meeting?,rates,False,2025-12-19 14:53:11+08:00,2438,1171,2438,False,False
+655654,67945,Bank of Japan increases interest rates by 25 bps after December 2025 meeting?,rates,True,2025-12-19 14:53:11+08:00,2242,959,2242,False,False
+655655,67945,Bank of Japan increases interest rates by 50+ bps after December 2025 meeting?,rates,False,2025-12-19 14:53:11+08:00,1565,664,1565,False,False
+664911,72960,Will the Fed Cut–Pause–Pause in the next three decisions (Dec–Jan–Mar)?,rates,True,2026-03-19 05:17:33+08:00,198,13,198,False,False
+664912,72960,Will the Fed Cut–Pause–Cut in the next three decisions (Dec–Jan–Mar)?,rates,False,2026-03-19 05:19:05+08:00,146,14,146,False,False
+664913,72960,Will the Fed Cut–Cut–Pause in the next three decisions (Dec–Jan–Mar)?,rates,False,2026-01-29 07:13:02+08:00,124,3,124,False,False
+664914,72960,Will the Fed Cut–Cut–Cut in the next three decisions (Dec–Jan–Mar)?,rates,False,2026-01-29 07:04:06+08:00,172,1,172,False,False
+664916,72960,Will the Fed Pause–Pause–Cut in the next three decisions (Dec–Jan–Mar)?,rates,False,2025-12-11 06:20:56+08:00,80,1,80,False,False
+664917,72960,Will the Fed Pause–Cut–Pause in the next three decisions (Dec–Jan–Mar)?,rates,False,2025-12-11 06:17:52+08:00,84,0,84,False,False
+664918,72960,Will the Fed Pause–Cut–Cut in the next three decisions (Dec–Jan–Mar)?,rates,False,2025-12-11 06:19:54+08:00,59,1,59,False,False
+669660,75478,Will the Fed decrease interest rates by 50+ bps after the April 2026 meeting?,rates,,2026-04-29 08:00:00+08:00,576,185,0,False,False
+669661,75478,Will the Fed decrease interest rates by 25 bps after the April 2026 meeting?,rates,,2026-04-29 08:00:00+08:00,575,229,0,False,False
+669662,75478,Will there be no change in Fed interest rates after the April 2026 meeting?,rates,,2026-04-29 08:00:00+08:00,500,185,0,False,False
+669663,75478,Will the Fed increase interest rates by 25+ bps after the April 2026 meeting?,rates,,2026-04-29 08:00:00+08:00,508,203,0,False,False
+669784,75510,Will the Bank of Canada announce a 50+ bps decrease at the December meeting?,rates,False,2025-12-11 02:08:38+08:00,51,1,51,False,False
+669785,75510,Will the Bank of Canada announce a 25 bps decrease at the December meeting?,rates,False,2025-12-11 01:59:56+08:00,204,3,204,False,False
+669979,75568,Will the Bank of Canada announce a 50+ bps decrease at the January meeting?,rates,False,2026-01-29 06:50:06+08:00,25,0,25,False,False
+669980,75568,Will the Bank of Canada announce a 25 bps decrease at the January meeting?,rates,False,2026-01-29 06:29:02+08:00,28,1,28,False,False
+669987,75573,Bank of England decreases interest rates by 50+ bps after December 2025 meeting?,rates,False,2025-12-18 23:30:03+08:00,245,30,245,False,False
+669988,75573,Bank of England decreases interest rates by 25 bps after December 2025 meeting?,rates,True,2025-12-18 23:12:05+08:00,408,68,408,False,False
+669989,75573,No change in Bank of England's interest rates after December 2025 meeting?,rates,False,2025-12-18 23:30:03+08:00,171,21,171,False,False
+669990,75573,Bank of England increases interest rates after December 2025 meeting?,rates,False,2025-12-18 23:11:05+08:00,97,0,97,False,False
+669991,75574,Bank of England decreases interest rates by 50+ bps after February 2026 meeting?,rates,False,2026-02-05 23:09:29+08:00,29,1,29,False,False
+669992,75574,Bank of England decreases interest rates by 25 bps after February 2026 meeting?,rates,False,2026-02-05 23:06:23+08:00,45,0,45,False,False
+669993,75574,No change in Bank of England's interest rates after February 2026 meeting?,rates,True,2026-02-05 23:06:23+08:00,47,0,47,False,False
+669994,75574,Bank of England increases interest rates after February 2026 meeting?,rates,False,2026-02-05 23:08:25+08:00,20,1,20,False,False
+669998,75575,Bank of Japan decreases interest rates after January 2026 meeting?,rates,False,2026-01-23 14:38:36+08:00,257,51,257,False,False
+669999,75575,No change in Bank of Japan's interest rates after January 2026 meeting?,rates,True,2026-01-23 14:38:36+08:00,310,46,310,False,False
+670000,75575,Bank of Japan increases interest rates by 25 bps after January 2026 meeting?,rates,False,2026-01-23 14:33:26+08:00,208,29,208,False,False
+670001,75575,Bank of Japan increases interest rates by 50+ bps after January 2026 meeting?,rates,False,2026-01-23 14:38:36+08:00,182,23,182,False,False
+677147,79124,Fed emergency rate cut before 2027?,rates,,2026-12-31 08:00:00+08:00,50,2,0,False,False
+678116,79654,Will the ECB announce a 50+ bps decrease at the February 2026 meeting?,rates,False,2026-02-06 00:30:47+08:00,163,16,163,False,False
+678117,79654,Will the ECB announce a 25 bps decrease at the February 2026 meeting?,rates,False,2026-02-06 00:31:47+08:00,251,30,251,False,False
+705688,91091,Will the December 2025 FOMC decision result in a 25bp cut with ≤2 dissents?,rates,False,2025-12-11 06:25:54+08:00,35,3,35,False,False
+705689,91091,Will the December 2025 FOMC decision result in a 25bp cut with >2 dissents?,rates,True,2025-12-11 06:28:02+08:00,73,1,73,False,False
+906972,101772,Will the Fed decrease interest rates by 50+ bps after the June 2026 meeting?,rates,,2026-06-17 08:00:00+08:00,189,64,0,False,False
+906973,101772,Will the Fed decrease interest rates by 25 bps after the June 2026 meeting?,rates,,2026-06-17 08:00:00+08:00,154,66,0,False,False
+906974,101772,Will there be no change in Fed interest rates after the June 2026 meeting?,rates,,2026-06-17 08:00:00+08:00,198,96,0,False,False
+906975,101772,Will the Fed increase interest rates by 25 bps after the June 2026 meeting?,rates,,2026-06-17 08:00:00+08:00,151,86,0,False,False
+906976,101772,Will the Fed increase interest rates by 50+ bps after the June 2026 meeting?,rates,,2026-06-17 08:00:00+08:00,112,55,0,False,False
+908713,101936,Fed rate hike in 2026?,rates,,2026-12-09 08:00:00+08:00,61,6,0,False,False
+949492,106884,Fed rate cut by January 2026 meeting?,rates,False,2026-01-29 08:18:06+08:00,107,35,107,False,False
+949493,106884,Fed rate cut by March 2026 meeting?,rates,False,2026-03-19 04:18:03+08:00,90,16,90,False,False
+949494,106884,Fed rate cut by April 2026 meeting?,rates,,2026-04-29 08:00:00+08:00,74,15,0,False,False
+949495,106884,Fed rate cut by June 2026 meeting?,rates,,2026-06-17 08:00:00+08:00,57,29,0,False,False
+950061,106928,Will the Fed Cut–Pause–Pause in the next three decisions (Jan–Mar–Apr)?,rates,False,2026-01-29 07:01:04+08:00,50,0,50,False,False
+950062,106928,Will the Fed Cut–Pause–Cut in the next three decisions (Jan–Mar–Apr)?,rates,False,2026-01-29 07:02:04+08:00,54,0,54,False,False
+950063,106928,Will the Fed Cut–Cut–Pause in the next three decisions (Jan–Mar–Apr)?,rates,False,2026-01-29 07:02:02+08:00,38,0,38,False,False
+950064,106928,Will the Fed Cut–Cut–Cut in the next three decisions (Jan–Mar–Apr)?,rates,False,2026-01-29 07:02:06+08:00,53,0,53,False,False
+950066,106928,Will the Fed Pause–Pause–Cut in the next three decisions (Jan–Mar–Apr)?,rates,,2026-04-29 08:00:00+08:00,28,10,0,False,False
+950067,106928,Will the Fed Pause–Cut–Pause in the next three decisions (Jan–Mar–Apr)?,rates,False,2026-03-19 05:23:21+08:00,24,0,24,False,False
+950068,106928,Will the Fed Pause–Cut–Cut in the next three decisions (Jan–Mar–Apr)?,rates,False,2026-03-19 05:21:11+08:00,30,13,30,False,False
+964467,110017,Bank of England decreases interest rates by 50+ bps after March 2026 meeting?,rates,False,2026-03-19 23:29:51+08:00,10,0,10,False,False
+964468,110017,Bank of England decreases interest rates by 25 bps after March 2026 meeting?,rates,False,2026-03-19 23:29:53+08:00,32,4,32,False,False
+964469,110017,No change in Bank of England's interest rates after March 2026 meeting?,rates,True,2026-03-19 23:29:49+08:00,40,3,40,False,False
+964470,110017,Bank of England increases interest rates after March 2026 meeting?,rates,False,2026-03-19 23:31:57+08:00,17,0,17,False,False
+964475,110022,Will the ECB announce a 50+ bps decrease at the March 2026 meeting?,rates,False,2026-03-20 01:06:07+08:00,25,5,25,False,False
+964476,110022,Will the ECB announce a 25 bps decrease at the March 2026 meeting?,rates,False,2026-03-20 01:04:13+08:00,62,13,62,False,False
+965310,110173,"Will ""Interest Rate"" be said during the next episode of the All-In Podcast?",rates,True,2025-12-20 14:01:14+08:00,0,0,0,False,False
+991021,116025,Bank of Japan decreases interest rates after March 2026 meeting?,rates,False,2026-03-19 14:50:11+08:00,85,14,85,False,False
+991022,116025,No change in Bank of Japan's interest rates after March 2026 meeting?,rates,True,2026-03-19 14:38:55+08:00,183,58,183,False,False
+991023,116025,Bank of Japan increases interest rates by 25 bps after March 2026 meeting?,rates,False,2026-03-19 14:50:09+08:00,149,11,149,False,False
+991024,116025,Bank of Japan increases interest rates by 50+ bps after March 2026 meeting?,rates,False,2026-03-19 14:51:05+08:00,106,6,106,False,False
+994558,117452,"Will ""Interest Rate"" be said during the next episode of the All-In podcast?",rates,False,2026-01-02 09:19:01+08:00,4,0,4,False,False
+999095,118455,ECB rate hike in 2026?,rates,,2026-12-31 08:00:00+08:00,28,4,0,False,False
+999108,118468,ECB rate cut in 2026?,rates,,2026-12-31 08:00:00+08:00,15,0,0,False,False
+1004697,119548,Swiss National Bank decreases policy rate after March Meeting?,rates,False,2026-03-19 20:09:41+08:00,4,0,4,False,False
+1004698,119548,No change in Swiss National Bank policy rate after March Meeting?,rates,True,2026-03-19 20:06:49+08:00,12,0,12,False,False
+1004699,119548,Swiss National Bank increases policy rate after March Meeting?,rates,False,2026-03-19 20:07:45+08:00,3,0,3,False,False
+1005024,119641,Will the Bank of Canada announce a 50+ bps decrease at the March meeting?,rates,False,2026-03-19 01:41:53+08:00,10,0,10,False,False
+1005025,119641,Will the Bank of Canada announce a 25 bps decrease at the March meeting?,rates,False,2026-03-19 01:41:53+08:00,21,1,21,False,False
+1006629,119905,Will the Reserve Bank of Australia decrease the target for the cash rate after the February Meeting?,rates,False,2026-02-03 15:28:20+08:00,24,4,24,False,False
+1006630,119905,Will the Reserve Bank of Australia make no change to the target for the cash rate after the February Meeting?,rates,False,2026-02-03 15:47:16+08:00,41,7,41,False,False
+1006631,119905,Will the Reserve Bank of Australia increase the target for the cash rate after the February Meeting?,rates,True,2026-02-03 15:45:14+08:00,42,6,42,False,False
+1006826,119916,Will the Reserve Bank of Australia decrease the target for the cash rate after the March Meeting?,rates,False,2026-03-17 15:33:25+08:00,7,0,7,False,False
+1006829,119916,Will the Reserve Bank of Australia make no change to the target for the cash rate after the March Meeting?,rates,False,2026-03-17 15:34:31+08:00,21,1,21,False,False
+1006831,119916,Will the Reserve Bank of Australia increase the target for the cash rate after the March Meeting?,rates,True,2026-03-17 15:35:29+08:00,7,0,7,False,False
+1006940,119970,Will the Bank of Korea decrease the base rate after the January Meeting?,rates,False,2026-01-15 12:38:12+08:00,21,2,21,False,False
+1006941,119970,Will the Bank of Korea make no change to the base rate after the January Meeting?,rates,True,2026-01-15 13:30:44+08:00,23,0,23,False,False
+1006942,119970,Will the Bank of Korea increase the base rate after the January Meeting?,rates,False,2026-01-15 12:38:12+08:00,34,6,34,False,False
+1007020,119979,Will the Bank of Korea decrease the base rate after the February Meeting?,rates,False,2026-02-26 13:35:42+08:00,3,0,3,False,False
+1007021,119979,Will the Bank of Korea make no change to the base rate after the February Meeting?,rates,True,2026-02-26 13:31:42+08:00,4,0,4,False,False
+1007022,119979,Will the Bank of Korea increase the base rate after the February Meeting?,rates,False,2026-02-26 13:36:42+08:00,0,0,0,False,False
+1114932,145453,"Will ""Interest Rate"" be said during the next episode of the All-In Podcast?",rates,True,2026-01-11 09:34:06+08:00,3,0,3,False,False
+1116334,145814,Will the Bank of Israel decrease the Bank of Israel Interest Rate after the February decision?,rates,False,2026-02-24 01:21:22+08:00,80,20,80,False,False
+1116335,145814,Will the Bank of Israel make no change to the Bank of Israel Interest Rate after the February decision?,rates,True,2026-02-24 01:21:24+08:00,71,13,71,False,False
+1116336,145814,Will the Bank of Israel increase the Bank of Israel Interest Rate after the February decision?,rates,False,2026-02-24 01:21:22+08:00,64,11,64,False,False
+1116538,145833,Will the Bank of Israel decrease the Bank of Israel Interest Rate after the March decision?,rates,False,2026-03-31 00:23:53+08:00,0,0,0,False,False
+1116539,145833,Will the Bank of Israel make no change to the Bank of Israel Interest Rate after the March decision?,rates,True,2026-03-31 00:23:51+08:00,4,0,4,False,False
+1116540,145833,Will the Bank of Israel increase the Bank of Israel Interest Rate after the March decision?,rates,False,2026-03-31 00:24:33+08:00,0,0,0,False,False
+1168133,159954,Will the upper bound of the target federal funds rate be 2.25% at the end of 2026?,rates,,2026-12-09 08:00:00+08:00,13,0,0,False,False
+1168134,159954,Will the upper bound of the target federal funds rate be 2.5% at the end of 2026?,rates,,2026-12-09 08:00:00+08:00,17,0,0,False,False
+1168135,159954,Will the upper bound of the target federal funds rate be 2.75% at the end of 2026?,rates,,2026-12-09 08:00:00+08:00,12,0,0,False,False
+1168136,159954,Will the upper bound of the target federal funds rate be 3.0% at the end of 2026?,rates,,2026-12-09 08:00:00+08:00,16,3,0,False,False
+1168137,159954,Will the upper bound of the target federal funds rate be 3.25% at the end of 2026?,rates,,2026-12-09 08:00:00+08:00,31,4,0,False,False
+1168138,159954,Will the upper bound of the target federal funds rate be 3.5% at the end of 2026?,rates,,2026-12-09 08:00:00+08:00,29,0,0,False,False
+1168139,159954,Will the upper bound of the target federal funds rate be 3.75% at the end of 2026?,rates,,2026-12-09 08:00:00+08:00,35,4,0,False,False
+1168140,159954,Will the upper bound of the target federal funds rate be 4.0% at the end of 2026?,rates,,2026-12-09 08:00:00+08:00,126,62,0,False,False
+1168141,159954,Will the upper bound of the target federal funds rate be 4.25% at the end of 2026?,rates,,2026-12-09 08:00:00+08:00,24,2,0,False,False
+1168142,159954,Will the upper bound of the target federal funds rate be ≥ 4.5% at the end of 2026?,rates,,2026-12-09 08:00:00+08:00,77,24,0,False,False
+1168832,159954,Will the upper bound of the target federal funds rate be ≤1.0% at the end of 2026?,rates,,2026-12-09 08:00:00+08:00,34,4,0,False,False
+1168833,159954,Will the upper bound of the target federal funds rate be 1.25% at the end of 2026?,rates,,2026-12-09 08:00:00+08:00,14,1,0,False,False
+1168834,159954,Will the upper bound of the target federal funds rate be 1.5% at the end of 2026?,rates,,2026-12-09 08:00:00+08:00,16,1,0,False,False
+1168843,159954,Will the upper bound of the target federal funds rate be 1.75% at the end of 2026?,rates,,2026-12-09 08:00:00+08:00,16,2,0,False,False
+1168844,159954,Will the upper bound of the target federal funds rate be 2.0% at the end of 2026?,rates,,2026-12-09 08:00:00+08:00,13,1,0,False,False
+1179305,162306,Will the January 2026 FOMC decision result in a 25bp cut with <2 dissents?,rates,False,2026-01-29 07:15:08+08:00,0,0,0,False,False
+1179306,162306,Will the January 2026 FOMC decision result in a 25bp cut with ≥2 dissents?,rates,False,2026-01-29 07:04:08+08:00,0,0,0,False,False
+1194726,166807,Will the Bank of Korea decrease the base rate after the April Meeting?,rates,,2026-04-10 08:00:00+08:00,0,0,0,False,False
+1194731,166807,Will the Bank of Korea make no change to the base rate after the April Meeting?,rates,,2026-04-10 08:00:00+08:00,3,0,0,False,False
+1194732,166807,Will the Bank of Korea increase the base rate after the April Meeting?,rates,,2026-04-10 08:00:00+08:00,0,0,0,False,False
+1227344,176745,Will Kevin Warsh be confirmed as Fed Chair and will rates hit 2.5% or lower in 2026?,rates,,2026-12-31 08:00:00+08:00,6,0,0,False,False
+1227345,176745,Will Kevin Warsh be confirmed as Fed Chair and will rates stay above 2.5% in 2026?,rates,,2026-12-31 08:00:00+08:00,6,0,0,False,False
+1227346,176745,Will Kevin Hassett be confirmed as Fed Chair and will rates hit 2.5% or lower in 2026?,rates,,2026-12-31 08:00:00+08:00,3,0,0,False,False
+1227347,176745,Will Kevin Hassett be confirmed as Fed Chair and will rates stay above 2.5% in 2026?,rates,,2026-12-31 08:00:00+08:00,1,0,0,False,False
+1227348,176745,Will Rick Rieder be confirmed as Fed Chair and will rates hit 2.5% or lower in 2026?,rates,,2026-12-31 08:00:00+08:00,1,1,0,False,False
+1227349,176745,Will Rick Rieder be confirmed as Fed Chair and will rates stay above 2.5% in 2026?,rates,,2026-12-31 08:00:00+08:00,3,0,0,False,False
+1227350,176745,Will Christopher Waller be confirmed as Fed Chair and will rates hit 2.5% or lower in 2026?,rates,,2026-12-31 08:00:00+08:00,0,0,0,False,False
+1227351,176745,Will Christopher Waller be confirmed as Fed Chair and will rates stay above 2.5% in 2026?,rates,,2026-12-31 08:00:00+08:00,1,0,0,False,False
+1227352,176745,Will something else than the listed options occur in respect to Fed Chair confirmation and rates?,rates,,2026-12-31 08:00:00+08:00,2,0,0,False,False
+1249979,183525,Bank of Japan decreases interest rates after the April 2026 meeting?,rates,,2026-04-28 08:00:00+08:00,22,3,0,False,False
+1249980,183525,No change in Bank of Japan’s interest rates after the April 2026 meeting?,rates,,2026-04-28 08:00:00+08:00,27,2,0,False,False
+1249981,183525,Bank of Japan increases interest rates by 25 bps after the April 2026 meeting?,rates,,2026-04-28 08:00:00+08:00,48,4,0,False,False
+1249982,183525,Bank of Japan increases interest rates by 50+ bps after the April 2026 meeting?,rates,,2026-04-28 08:00:00+08:00,20,1,0,False,False
+1285876,191796,Will the Bank of Canada announce a 50+ bps decrease at the April meeting?,rates,,2026-04-29 08:00:00+08:00,3,0,0,False,False
+1285877,191796,Will the Bank of Canada announce a 25 bps decrease at the April meeting?,rates,,2026-04-29 08:00:00+08:00,5,0,0,False,False
+1288243,192082,Will the Fed Cut–Pause–Pause in the next three decisions (Mar–Apr–Jun)?,rates,False,2026-03-19 05:23:19+08:00,5,0,5,False,False
+1288244,192082,Will the Fed Cut–Pause–Cut in the next three decisions (Mar–Apr–Jun)?,rates,False,2026-03-19 05:23:15+08:00,1,0,1,False,False
+1288245,192082,Will the Fed Cut–Cut–Pause in the next three decisions (Mar–Apr–Jun)?,rates,False,2026-03-19 05:23:19+08:00,4,0,4,False,False
+1288246,192082,Will the Fed Cut–Cut–Cut in the next three decisions (Mar–Apr–Jun)?,rates,False,2026-03-19 05:22:17+08:00,7,0,7,False,False
+1288248,192082,Will the Fed Pause–Pause–Cut in the next three decisions (Mar–Apr–Jun)?,rates,,2026-06-17 08:00:00+08:00,11,1,0,False,False
+1288249,192082,Will the Fed Pause–Cut–Pause in the next three decisions (Mar–Apr–Jun)?,rates,,2026-06-17 08:00:00+08:00,7,3,0,False,False
+1288250,192082,Will the Fed Pause–Cut–Cut in the next three decisions (Mar–Apr–Jun)?,rates,,2026-06-17 08:00:00+08:00,4,0,0,False,False
+1322295,196976,Fed cuts 25 bps in March Odds >15% by February 13?,rates,True,2026-02-06 03:29:05+08:00,1,0,1,False,False
+1326426,197597,Will the Reserve Bank of Australia decrease the target for the cash rate after the May Meeting?,rates,,2026-05-05 08:00:00+08:00,13,0,0,False,False
+1326427,197597,Will the Reserve Bank of Australia make no change to the target for the cash rate after the May Meeting?,rates,,2026-05-05 08:00:00+08:00,8,3,0,False,False
+1326428,197597,Will the Reserve Bank of Australia increase the target for the cash rate after the May Meeting?,rates,,2026-05-05 08:00:00+08:00,4,0,0,False,False
+1341259,199583,Will the ECB announce a 50+ bps decrease at the April 2026 meeting?,rates,,2026-04-30 08:00:00+08:00,3,0,0,False,False
+1341260,199583,Will the ECB announce a 25 bps decrease at the April 2026 meeting?,rates,,2026-04-30 08:00:00+08:00,8,0,0,False,False
+1346086,200549,Bank of England decreases interest rates by 50+ bps after April 2026 meeting?,rates,,2026-04-30 08:00:00+08:00,8,0,0,False,False
+1346087,200549,Bank of England decreases interest rates by 25 bps after April 2026 meeting?,rates,,2026-04-30 08:00:00+08:00,4,0,0,False,False
+1346088,200549,No change in Bank of England’s interest rates after April 2026 meeting?,rates,,2026-04-30 08:00:00+08:00,3,0,0,False,False
+1346089,200549,Bank of England increases interest rates after April 2026 meeting?,rates,,2026-04-30 08:00:00+08:00,7,0,0,False,False
+1420730,226135,Will the Bank of Israel decrease the Bank of Israel Interest Rate after the May decision?,rates,,2026-05-25 08:00:00+08:00,1,0,0,False,False
+1420731,226135,Will the Bank of Israel make no change to the Bank of Israel Interest Rate after the May decision?,rates,,2026-05-25 08:00:00+08:00,0,0,0,False,False
+1420732,226135,Will the Bank of Israel increase the Bank of Israel Interest Rate after the May decision?,rates,,2026-05-25 08:00:00+08:00,1,0,0,False,False
+1439536,106884,Fed rate cut by July 2026 meeting?,rates,,2026-06-17 08:00:00+08:00,0,0,0,False,False
+1439549,106884,Fed rate cut by September 2026 meeting?,rates,,2026-06-17 08:00:00+08:00,0,0,0,False,False
+1439550,106884,Fed rate cut by October 2026 meeting?,rates,,2026-06-17 08:00:00+08:00,1,0,0,False,False
+1439555,106884,Fed rate cut by December 2026 meeting?,rates,,2026-06-17 08:00:00+08:00,11,0,0,False,False
+1440813,231170,Bank of England rate hike in 2026?,rates,,2026-12-31 08:00:00+08:00,0,0,0,False,False
+1448044,232652,Will the Bank of Korea decrease the base rate after the May Meeting?,rates,,2026-05-28 08:00:00+08:00,0,0,0,False,False
+1448045,232652,Will the Bank of Korea make no change to the base rate after the May Meeting?,rates,,2026-05-28 08:00:00+08:00,2,0,0,False,False
+1448046,232652,Will the Bank of Korea increase the base rate after the May Meeting?,rates,,2026-05-28 08:00:00+08:00,0,0,0,False,False
+1494827,244423,Will the Fed cut rates before Kevin Warsh is confirmed as Fed Chair?,rates,,2026-10-31 08:00:00+08:00,0,0,0,False,False
+1559608,261337,Bank of Canada Rate Hike in 2026?,rates,,2026-12-31 08:00:00+08:00,0,0,0,False,False
+1653965,287166,Bank of England decreases interest rates by 50+ bps after June 2026 meeting?,rates,,2026-06-18 08:00:00+08:00,0,0,0,False,False
+1653966,287166,Bank of England decreases interest rates by 25 bps after June 2026 meeting?,rates,,2026-06-18 08:00:00+08:00,0,0,0,False,False
+1653967,287166,No change in Bank of England’s interest rates after June 2026 meeting?,rates,,2026-06-18 08:00:00+08:00,0,0,0,False,False
+1653968,287166,Bank of England increases interest rates by 25 bps after June 2026 meeting?,rates,,2026-06-18 08:00:00+08:00,0,0,0,False,False
+1654189,287195,Bank of Japan decreases interest rates after the June 2026 meeting?,rates,,2026-06-16 08:00:00+08:00,0,0,0,False,False
+1654192,287195,No change in Bank of Japan’s interest rates after the June 2026 meeting?,rates,,2026-06-16 08:00:00+08:00,0,0,0,False,False
+1654195,287195,Bank of Japan increases interest rates by 25 bps after the June 2026 meeting?,rates,,2026-06-16 08:00:00+08:00,0,0,0,False,False
+1654196,287195,Bank of Japan increases interest rates by 50+ bps after the June 2026 meeting?,rates,,2026-06-16 08:00:00+08:00,0,0,0,False,False
+1654346,287227,Will the ECB announce a 50+ bps decrease at the June 2026 meeting?,rates,,2026-06-11 08:00:00+08:00,0,0,0,False,False
+1654347,287227,Will the ECB announce a 25 bps decrease at the June 2026 meeting?,rates,,2026-06-11 08:00:00+08:00,0,0,0,False,False
+1654349,287227,Will the ECB announce a 25 bps increase at the June 2026 meeting?,rates,,2026-06-11 08:00:00+08:00,0,0,0,False,False
+1654716,287342,Will the Reserve Bank of Australia decrease the target for the cash rate after the June Meeting?,rates,,2026-06-16 08:00:00+08:00,0,0,0,False,False
+1654717,287342,Will the Reserve Bank of Australia make no change to the target for the cash rate after the June Meeting?,rates,,2026-06-16 08:00:00+08:00,0,0,0,False,False
+1654718,287342,Will the Reserve Bank of Australia increase the target for the cash rate after the June Meeting?,rates,,2026-06-16 08:00:00+08:00,0,0,0,False,False
+1654956,287395,Will the Fed decrease interest rates by 50+ bps after the July 2026 meeting?,rates,,2026-07-29 08:00:00+08:00,0,0,0,False,False
+1654957,287395,Will the Fed decrease interest rates by 25 bps after the July 2026 meeting?,rates,,2026-07-29 08:00:00+08:00,0,0,0,False,False
+1654958,287395,Will there be no change in Fed interest rates after the July 2026 meeting?,rates,,2026-07-29 08:00:00+08:00,0,0,0,False,False
+1654959,287395,Will the Fed increase interest rates by 25 bps after the July 2026 meeting?,rates,,2026-07-29 08:00:00+08:00,0,0,0,False,False
+1654960,287395,Will the Fed increase interest rates by 50+ bps after the July 2026 meeting?,rates,,2026-07-29 08:00:00+08:00,0,0,0,False,False
+1656763,287227,Will the ECB announce a 50+ bps increase at the June 2026 meeting?,rates,,2026-06-11 08:00:00+08:00,0,0,0,False,False
+1697030,301499,Will the Fed Cut–Pause–Pause in the next three decisions (Apr–Jun–Jul)?,rates,,2026-07-29 08:00:00+08:00,0,0,0,False,False
+1697031,301499,Will the Fed Cut–Pause–Cut in the next three decisions (Apr–Jun–Jul)?,rates,,2026-07-29 08:00:00+08:00,0,0,0,False,False
+1697032,301499,Will the Fed Cut–Cut–Pause in the next three decisions (Apr–Jun–Jul)?,rates,,2026-07-29 08:00:00+08:00,0,0,0,False,False
+1697033,301499,Will the Fed Cut–Cut–Cut in the next three decisions (Apr–Jun–Jul)?,rates,,2026-07-29 08:00:00+08:00,0,0,0,False,False
+1697035,301499,Will the Fed Pause–Pause–Cut in the next three decisions (Apr–Jun–Jul)?,rates,,2026-07-29 08:00:00+08:00,0,0,0,False,False
+1697036,301499,Will the Fed Pause–Cut–Pause in the next three decisions (Apr–Jun–Jul)?,rates,,2026-07-29 08:00:00+08:00,0,0,0,False,False
+1697037,301499,Will the Fed Pause–Cut–Cut in the next three decisions (Apr–Jun–Jul)?,rates,,2026-07-29 08:00:00+08:00,0,0,0,False,False
+1697084,301523,Will the Bank of Canada announce a 50+ bps decrease at the June meeting?,rates,,2026-06-10 08:00:00+08:00,0,0,0,False,False
+1697085,301523,Will the Bank of Canada announce a 25 bps decrease at the June meeting?,rates,,2026-06-10 08:00:00+08:00,0,0,0,False,False
+1710206,287166,Bank of England increases interest rates by 50+ bps after June 2026 meeting?,rates,,2026-06-18 08:00:00+08:00,0,0,0,False,False
+1795635,326352,Will the Bank of Israel decrease the Bank of Israel Interest Rate after the July decision?,rates,,2026-07-06 08:00:00+08:00,0,0,0,False,False
+1795636,326352,Will the Bank of Israel make no change to the Bank of Israel Interest Rate after the July decision?,rates,,2026-07-06 08:00:00+08:00,0,0,0,False,False
+1795637,326352,Will the Bank of Israel increase the Bank of Israel Interest Rate after the July decision?,rates,,2026-07-06 08:00:00+08:00,0,0,0,False,False

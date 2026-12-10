@@ -393,12 +393,18 @@ Async: use `AsyncMarketLens`, every method has an async counterpart. See also [P
 | [`backtest_basic.py`](examples/backtest_basic.py) | Spread-timing strategy on a rolling series |
 | [`backtest_limit_orders.py`](examples/backtest_limit_orders.py) | Market-making with CLOB queue position simulation |
 | [`backtest_surface.py`](examples/backtest_surface.py) | Surface mispricing with spot-distance filtering |
+| [`backtest_svcca.py`](examples/backtest_svcca.py) | Research-only, settlement-verified structural arbitrage replay ([method and limits](docs/SVCCA.md)) |
+
 | [`backtest_portfolio.py`](examples/backtest_portfolio.py) | Multi-series portfolio with shared capital |
 | [`backtest_alpha.py`](examples/backtest_alpha.py) | Signal-level momentum tilt with target weights |
 | [`execution_cost.py`](examples/execution_cost.py) | Book depth, spread, impact and slippage |
 | [`microstructure.py`](examples/microstructure.py) | Feature matrix: does imbalance predict outcome? |
 | [`implied_surfaces.py`](examples/implied_surfaces.py) | Survival, density, and barrier surfaces |
 | [`event_strikes.py`](examples/event_strikes.py) | Structured product walk with live surface fitting |
+
+The separate, read-only [Kalshi historical research track](docs/KALSHI_RESEARCH.md) audits free public event-contract history and keeps pricing studies, conditional execution scenarios, and forward book observations distinct. It does not require a Marketlens API key.
+
+The [Winning-Trader DNA research track](docs/WINNING_TRADER_DNA.md) uses a pinned, free Polymarket trade dataset to compare actual maker fills with later prices and test a fixed 2023–24 behavior rule on 2025 and 2026 Q1 fills. It separates reconstructed wallet P&L, historical fill markouts, and the unproven ability of a new participant to obtain those fills.
 
 ## License
 

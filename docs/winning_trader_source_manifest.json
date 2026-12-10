@@ -1,0 +1,1358 @@
+{
+  "repository": "vgregoire/polymarket-users",
+  "revision": "91ddb961b090de18fd79e79edd8fa15f36ca11b9",
+  "dataset_version": "v1.2",
+  "license": "CC-BY-4.0",
+  "sample_salt": "marketlens-winning-trader-dna-v1",
+  "sample_rule": "sha256(salt:ISO-date) first 4 bytes mod 7 == 0",
+  "sample_start": "2023-01-01",
+  "sample_end": "2026-03-29",
+  "requested_years": [
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "planned_paths": [
+    "markets.parquet",
+    "events.parquet",
+    "pnl_change_monthly.parquet",
+    "user_pnl_summary.parquet",
+    "trades/year=2023/month=01/day=27/data.parquet",
+    "trades/year=2023/month=01/day=28/data.parquet",
+    "trades/year=2023/month=02/day=10/data.parquet",
+    "trades/year=2023/month=02/day=13/data.parquet",
+    "trades/year=2023/month=02/day=20/data.parquet",
+    "trades/year=2023/month=03/day=01/data.parquet",
+    "trades/year=2023/month=03/day=03/data.parquet",
+    "trades/year=2023/month=03/day=12/data.parquet",
+    "trades/year=2023/month=03/day=17/data.parquet",
+    "trades/year=2023/month=03/day=31/data.parquet",
+    "trades/year=2023/month=04/day=03/data.parquet",
+    "trades/year=2023/month=04/day=04/data.parquet",
+    "trades/year=2023/month=04/day=07/data.parquet",
+    "trades/year=2023/month=04/day=20/data.parquet",
+    "trades/year=2023/month=04/day=30/data.parquet",
+    "trades/year=2023/month=05/day=03/data.parquet",
+    "trades/year=2023/month=05/day=05/data.parquet",
+    "trades/year=2023/month=05/day=16/data.parquet",
+    "trades/year=2023/month=05/day=27/data.parquet",
+    "trades/year=2023/month=06/day=13/data.parquet",
+    "trades/year=2023/month=07/day=01/data.parquet",
+    "trades/year=2023/month=07/day=08/data.parquet",
+    "trades/year=2023/month=07/day=10/data.parquet",
+    "trades/year=2023/month=07/day=12/data.parquet",
+    "trades/year=2023/month=07/day=27/data.parquet",
+    "trades/year=2023/month=07/day=30/data.parquet",
+    "trades/year=2023/month=08/day=01/data.parquet",
+    "trades/year=2023/month=08/day=12/data.parquet",
+    "trades/year=2023/month=08/day=16/data.parquet",
+    "trades/year=2023/month=08/day=17/data.parquet",
+    "trades/year=2023/month=08/day=18/data.parquet",
+    "trades/year=2023/month=08/day=22/data.parquet",
+    "trades/year=2023/month=09/day=05/data.parquet",
+    "trades/year=2023/month=09/day=17/data.parquet",
+    "trades/year=2023/month=09/day=20/data.parquet",
+    "trades/year=2023/month=09/day=25/data.parquet",
+    "trades/year=2023/month=10/day=02/data.parquet",
+    "trades/year=2023/month=10/day=07/data.parquet",
+    "trades/year=2023/month=11/day=01/data.parquet",
+    "trades/year=2023/month=11/day=02/data.parquet",
+    "trades/year=2023/month=11/day=03/data.parquet",
+    "trades/year=2023/month=11/day=15/data.parquet",
+    "trades/year=2023/month=11/day=19/data.parquet",
+    "trades/year=2023/month=11/day=23/data.parquet",
+    "trades/year=2023/month=12/day=02/data.parquet",
+    "trades/year=2023/month=12/day=06/data.parquet",
+    "trades/year=2023/month=12/day=31/data.parquet",
+    "trades/year=2024/month=01/day=07/data.parquet",
+    "trades/year=2024/month=01/day=15/data.parquet",
+    "trades/year=2024/month=01/day=29/data.parquet",
+    "trades/year=2024/month=01/day=31/data.parquet",
+    "trades/year=2024/month=02/day=05/data.parquet",
+    "trades/year=2024/month=02/day=06/data.parquet",
+    "trades/year=2024/month=02/day=12/data.parquet",
+    "trades/year=2024/month=02/day=14/data.parquet",
+    "trades/year=2024/month=02/day=17/data.parquet",
+    "trades/year=2024/month=03/day=03/data.parquet",
+    "trades/year=2024/month=03/day=15/data.parquet",
+    "trades/year=2024/month=03/day=17/data.parquet",
+    "trades/year=2024/month=03/day=22/data.parquet",
+    "trades/year=2024/month=04/day=05/data.parquet",
+    "trades/year=2024/month=04/day=08/data.parquet",
+    "trades/year=2024/month=04/day=15/data.parquet",
+    "trades/year=2024/month=04/day=16/data.parquet",
+    "trades/year=2024/month=05/day=05/data.parquet",
+    "trades/year=2024/month=05/day=08/data.parquet",
+    "trades/year=2024/month=05/day=11/data.parquet",
+    "trades/year=2024/month=05/day=13/data.parquet",
+    "trades/year=2024/month=05/day=16/data.parquet",
+    "trades/year=2024/month=05/day=30/data.parquet",
+    "trades/year=2024/month=06/day=04/data.parquet",
+    "trades/year=2024/month=06/day=14/data.parquet",
+    "trades/year=2024/month=06/day=25/data.parquet",
+    "trades/year=2024/month=07/day=02/data.parquet",
+    "trades/year=2024/month=07/day=06/data.parquet",
+    "trades/year=2024/month=07/day=07/data.parquet",
+    "trades/year=2024/month=07/day=14/data.parquet",
+    "trades/year=2024/month=07/day=17/data.parquet",
+    "trades/year=2024/month=08/day=09/data.parquet",
+    "trades/year=2024/month=08/day=18/data.parquet",
+    "trades/year=2024/month=08/day=23/data.parquet",
+    "trades/year=2024/month=09/day=06/data.parquet",
+    "trades/year=2024/month=09/day=15/data.parquet",
+    "trades/year=2024/month=09/day=18/data.parquet",
+    "trades/year=2024/month=09/day=24/data.parquet",
+    "trades/year=2024/month=10/day=03/data.parquet",
+    "trades/year=2024/month=10/day=05/data.parquet",
+    "trades/year=2024/month=10/day=15/data.parquet",
+    "trades/year=2024/month=10/day=20/data.parquet",
+    "trades/year=2024/month=10/day=21/data.parquet",
+    "trades/year=2024/month=10/day=26/data.parquet",
+    "trades/year=2024/month=10/day=31/data.parquet",
+    "trades/year=2024/month=11/day=08/data.parquet",
+    "trades/year=2024/month=11/day=15/data.parquet",
+    "trades/year=2024/month=12/day=31/data.parquet",
+    "trades/year=2025/month=01/day=24/data.parquet",
+    "trades/year=2025/month=02/day=06/data.parquet",
+    "trades/year=2025/month=02/day=08/data.parquet",
+    "trades/year=2025/month=02/day=12/data.parquet",
+    "trades/year=2025/month=02/day=17/data.parquet",
+    "trades/year=2025/month=04/day=01/data.parquet",
+    "trades/year=2025/month=04/day=11/data.parquet",
+    "trades/year=2025/month=04/day=13/data.parquet",
+    "trades/year=2025/month=05/day=12/data.parquet",
+    "trades/year=2025/month=05/day=18/data.parquet",
+    "trades/year=2025/month=05/day=21/data.parquet",
+    "trades/year=2025/month=05/day=25/data.parquet",
+    "trades/year=2025/month=05/day=26/data.parquet",
+    "trades/year=2025/month=05/day=28/data.parquet",
+    "trades/year=2025/month=05/day=31/data.parquet",
+    "trades/year=2025/month=06/day=01/data.parquet",
+    "trades/year=2025/month=06/day=23/data.parquet",
+    "trades/year=2025/month=06/day=28/data.parquet",
+    "trades/year=2025/month=06/day=29/data.parquet",
+    "trades/year=2025/month=07/day=05/data.parquet",
+    "trades/year=2025/month=07/day=13/data.parquet",
+    "trades/year=2025/month=07/day=24/data.parquet",
+    "trades/year=2025/month=07/day=26/data.parquet",
+    "trades/year=2025/month=08/day=05/data.parquet",
+    "trades/year=2025/month=08/day=21/data.parquet",
+    "trades/year=2025/month=08/day=24/data.parquet",
+    "trades/year=2025/month=08/day=31/data.parquet",
+    "trades/year=2025/month=09/day=06/data.parquet",
+    "trades/year=2025/month=09/day=09/data.parquet",
+    "trades/year=2025/month=09/day=18/data.parquet",
+    "trades/year=2025/month=09/day=25/data.parquet",
+    "trades/year=2025/month=10/day=10/data.parquet",
+    "trades/year=2025/month=10/day=13/data.parquet",
+    "trades/year=2025/month=10/day=16/data.parquet",
+    "trades/year=2025/month=10/day=22/data.parquet",
+    "trades/year=2025/month=10/day=26/data.parquet",
+    "trades/year=2025/month=10/day=31/data.parquet",
+    "trades/year=2025/month=11/day=02/data.parquet",
+    "trades/year=2025/month=11/day=03/data.parquet",
+    "trades/year=2025/month=11/day=05/data.parquet",
+    "trades/year=2025/month=11/day=12/data.parquet",
+    "trades/year=2025/month=11/day=13/data.parquet",
+    "trades/year=2025/month=11/day=18/data.parquet",
+    "trades/year=2025/month=11/day=19/data.parquet",
+    "trades/year=2025/month=11/day=30/data.parquet",
+    "trades/year=2025/month=12/day=07/data.parquet",
+    "trades/year=2025/month=12/day=08/data.parquet",
+    "trades/year=2025/month=12/day=09/data.parquet",
+    "trades/year=2025/month=12/day=13/data.parquet",
+    "trades/year=2025/month=12/day=14/data.parquet",
+    "trades/year=2025/month=12/day=17/data.parquet",
+    "trades/year=2025/month=12/day=23/data.parquet",
+    "trades/year=2025/month=12/day=27/data.parquet",
+    "trades/year=2026/month=01/day=01/data.parquet",
+    "trades/year=2026/month=01/day=03/data.parquet",
+    "trades/year=2026/month=01/day=10/data.parquet",
+    "trades/year=2026/month=01/day=11/data.parquet",
+    "trades/year=2026/month=01/day=12/data.parquet",
+    "trades/year=2026/month=01/day=23/data.parquet",
+    "trades/year=2026/month=01/day=31/data.parquet",
+    "trades/year=2026/month=02/day=04/data.parquet",
+    "trades/year=2026/month=02/day=08/data.parquet",
+    "trades/year=2026/month=02/day=11/data.parquet",
+    "trades/year=2026/month=02/day=15/data.parquet",
+    "trades/year=2026/month=02/day=18/data.parquet",
+    "trades/year=2026/month=02/day=21/data.parquet",
+    "trades/year=2026/month=02/day=27/data.parquet",
+    "trades/year=2026/month=03/day=18/data.parquet"
+  ],
+  "files": [
+    {
+      "path": "events.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/events.parquet",
+      "bytes": 7581274,
+      "sha256": "634dc8f45bd88d8d742d9d8bdf564fbe98b0d7b4b004283fd3103a2e72882dce",
+      "reused": false
+    },
+    {
+      "path": "markets.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/markets.parquet",
+      "bytes": 22591844,
+      "sha256": "ca0a8438097fa830a2f94025e46196f4ff7a803656419e041f5c86c081c4a723",
+      "reused": false
+    },
+    {
+      "path": "pnl_change_monthly.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/pnl_change_monthly.parquet",
+      "bytes": 155558740,
+      "sha256": "094fdd721af6ba51c7ddcb29348626bf5890a54ac141158e3b7617f0a69ebc74",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=01/day=27/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=01/day=27/data.parquet",
+      "bytes": 20037,
+      "sha256": "c7271c40ffa4f6b6f6451c253f63b2c7e5330cdaaacb98bd8f7da9a253306f2b",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=01/day=28/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=01/day=28/data.parquet",
+      "bytes": 14243,
+      "sha256": "101fe6880c26890c0bcd71de923a6bb2db92eefbb42c7917a9d04632a37e3c8f",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=02/day=10/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=02/day=10/data.parquet",
+      "bytes": 25374,
+      "sha256": "3c3cad67fb003ae1fed3ffbca60e5581025b8c25467f8b37547afbf0c7e4deea",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=02/day=13/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=02/day=13/data.parquet",
+      "bytes": 25301,
+      "sha256": "495be9379db1eb4bcf38b68a098a953d46ff0f95523061e7424f4f36852fd750",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=02/day=20/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=02/day=20/data.parquet",
+      "bytes": 19608,
+      "sha256": "c991f87813e55aba050c9a130678af5df7cc07137e2036c174cbb5630f3624b2",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=03/day=01/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=03/day=01/data.parquet",
+      "bytes": 25981,
+      "sha256": "afe60c788a054444448be0b7d2c7f35f803365e7b2cc47c3026259cd5ed5270c",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=03/day=03/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=03/day=03/data.parquet",
+      "bytes": 30151,
+      "sha256": "3822e38df3ac138279dae95c34990bc1ffe9608bcb0cc954121396246f682944",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=03/day=12/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=03/day=12/data.parquet",
+      "bytes": 42925,
+      "sha256": "a7849d1beaf56aa326277f87828a9798b4f56a4215043e4ca415befa2de2fa90",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=03/day=17/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=03/day=17/data.parquet",
+      "bytes": 54135,
+      "sha256": "cb94483fa81fccd5901f0fb9652ae38e877e71188e20e357ec806ac6fd738f99",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=03/day=31/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=03/day=31/data.parquet",
+      "bytes": 65616,
+      "sha256": "f5012ed076a4a116ae9cf455da793081fafc54d79ac92f7823fd828346190605",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=04/day=03/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=04/day=03/data.parquet",
+      "bytes": 46134,
+      "sha256": "7ddf1f9507ef73629fd75d5a1b75a354f7f1f22beaa0807b52f653b71919af91",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=04/day=04/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=04/day=04/data.parquet",
+      "bytes": 47471,
+      "sha256": "29486458784165c1af565eae240ad454549dbc3a50377e7996d403568399a8de",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=04/day=07/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=04/day=07/data.parquet",
+      "bytes": 29825,
+      "sha256": "a9385f342f733872c170dbe381bf93cb2f60e2698b4055157999aaa0821f2910",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=04/day=20/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=04/day=20/data.parquet",
+      "bytes": 26037,
+      "sha256": "cc541f6f403b172f75fbb172c6e82b11ecbc6e004fad0bf77720f18029b56dc4",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=04/day=30/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=04/day=30/data.parquet",
+      "bytes": 20298,
+      "sha256": "c0ef3986e5cf0ed28505a4c1d98e1528b15053e20cf851a08c66c5832c54f3b0",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=05/day=03/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=05/day=03/data.parquet",
+      "bytes": 24818,
+      "sha256": "d3f07f20ecf6a5de30c1772ac6cbac4c8e3cdb020dfa4e2e484313ec77ca406c",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=05/day=05/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=05/day=05/data.parquet",
+      "bytes": 22008,
+      "sha256": "a005830f7e3e80a9381c6bb70b59818e06cf982aff3630999e86046293f61332",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=05/day=16/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=05/day=16/data.parquet",
+      "bytes": 30450,
+      "sha256": "7d3d66b8a0a1576247c151162e799e7e8b79c48492400f71384c150f983eab6f",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=05/day=27/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=05/day=27/data.parquet",
+      "bytes": 29907,
+      "sha256": "e65fcaf6469c8785c2fe7f3a837ec4e989867e7cc03e073b396474870b405146",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=06/day=13/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=06/day=13/data.parquet",
+      "bytes": 27627,
+      "sha256": "f860a599719becdfaa2b0a7be2e1d48dc3c38ea9b918d1d17d5d019cd3b34672",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=07/day=01/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=07/day=01/data.parquet",
+      "bytes": 29653,
+      "sha256": "42713318189e26dbf95cd7780f93085e4e947ea65ccec8cfa7daa02e1aa101be",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=07/day=08/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=07/day=08/data.parquet",
+      "bytes": 26449,
+      "sha256": "308af568aa498d86a1cd0e94b7b6fd59e745bf373422796e54dd050ab025407e",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=07/day=10/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=07/day=10/data.parquet",
+      "bytes": 28163,
+      "sha256": "5c1ea1e21aa71a5b7048e53d1ad2b229342deba9545ca0f23eaaabdd0d6688c0",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=07/day=12/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=07/day=12/data.parquet",
+      "bytes": 33603,
+      "sha256": "1ba256fc40df3e8d64d7a2f86bded7373df8e7977e08a982518ecd4431251c4d",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=07/day=27/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=07/day=27/data.parquet",
+      "bytes": 46904,
+      "sha256": "f1213ce092917a09621cbddbca3ec23a51de60518dc44046ac4d2dcc9c635423",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=07/day=30/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=07/day=30/data.parquet",
+      "bytes": 31535,
+      "sha256": "b92a267fa3efc89912e5469396bdf5822818ad96718ffcf6c9cbbe7a432f4cb3",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=08/day=01/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=08/day=01/data.parquet",
+      "bytes": 78179,
+      "sha256": "417881d07bb3daa2e521c578a7fcd76a271bffc77a1ef0ab88cb5800e93b9f01",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=08/day=12/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=08/day=12/data.parquet",
+      "bytes": 39250,
+      "sha256": "902bb0383f8bf2c2acd8ae1cf4b2fbb0f05e9f0a2db60fb3ba1afc5ac2583e13",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=08/day=16/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=08/day=16/data.parquet",
+      "bytes": 78358,
+      "sha256": "6479d7220143becc5f5be582e776affd9394eeda7a9d8d18e10c6be2d2623920",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=08/day=17/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=08/day=17/data.parquet",
+      "bytes": 47372,
+      "sha256": "8c54c0cc656f70c6058b17979821f466a14315cd41d3d948e60f5fc840dc4255",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=08/day=18/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=08/day=18/data.parquet",
+      "bytes": 46723,
+      "sha256": "0e7cbead896650671d78369b37aebe970be210d2fbfa41e1605e72c28e78ddd5",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=08/day=22/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=08/day=22/data.parquet",
+      "bytes": 48297,
+      "sha256": "1b3b33d4be16c5504dc97d50e95dc383813499531e0f0bffb987c3f5ffaa4181",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=09/day=05/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=09/day=05/data.parquet",
+      "bytes": 31725,
+      "sha256": "04cc8531f650d8a8a8e8774c45258e28bc94485c2641083bd4615de4603ae437",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=09/day=17/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=09/day=17/data.parquet",
+      "bytes": 30532,
+      "sha256": "20b08a3e359a8d104201bfd67e6f2dfaf556671553f009c32181124fefb33ee0",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=09/day=20/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=09/day=20/data.parquet",
+      "bytes": 48870,
+      "sha256": "81cca01a8601b1a8bcaa560e875563e8df334c57c19cfed5af00b8d783a2d769",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=09/day=25/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=09/day=25/data.parquet",
+      "bytes": 29774,
+      "sha256": "6e3abb73003a98319ac28792350c487aadb4cad83cdc9886489a386c84968909",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=10/day=02/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=10/day=02/data.parquet",
+      "bytes": 35194,
+      "sha256": "4a0152d4388970bc6bdd6a3dbcb76cabc85a6fd03a6a440a01583495a16a9a20",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=10/day=07/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=10/day=07/data.parquet",
+      "bytes": 34842,
+      "sha256": "ef8fe5074f129b03f722b2a3d5f853777f94b31c25092a213eb41f6d89773c46",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=11/day=01/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=11/day=01/data.parquet",
+      "bytes": 57124,
+      "sha256": "1c534ad1ddcb344a19517271665ea171da9fb1efa3731f9ad253c7d610fd44cc",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=11/day=02/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=11/day=02/data.parquet",
+      "bytes": 50993,
+      "sha256": "63c6be90717d78a86e80b0fb70c6d1f74e72ed88566f3ade762101d9782719e9",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=11/day=03/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=11/day=03/data.parquet",
+      "bytes": 52341,
+      "sha256": "470aa46a6a5629a35c47394db2422fa8a7a7d9250b753a8d8bc46a1e07abf132",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=11/day=15/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=11/day=15/data.parquet",
+      "bytes": 56778,
+      "sha256": "2d38044ed24e13847b1b3c71b994799481cbb3e02cf4a4d0b8ea337c85a05e73",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=11/day=19/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=11/day=19/data.parquet",
+      "bytes": 83151,
+      "sha256": "d3afb79ca7c2fa4bf0c161bbc7b447ae136788d4460fc69edba0850afc55ab9e",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=11/day=23/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=11/day=23/data.parquet",
+      "bytes": 47568,
+      "sha256": "acf99e04b8a5224dfb27a339abfeb6ff7576003673b5f15c6f09a1446ab127cc",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=12/day=02/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=12/day=02/data.parquet",
+      "bytes": 46322,
+      "sha256": "f02f042d793d8d6fbb621f74069c296b53254b8465b9987283bf1f1a3bba5b8e",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=12/day=06/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=12/day=06/data.parquet",
+      "bytes": 61971,
+      "sha256": "8d710fa33258d73a88c0d931b81a10efe761a7265b019b6b1e8c5def65e948b7",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2023/month=12/day=31/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2023/month=12/day=31/data.parquet",
+      "bytes": 40825,
+      "sha256": "4bf9cc8111c3ab52f2e27d5329a77a3d671fdad0b8aca03069cb0e28a0c0f680",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=01/day=07/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=01/day=07/data.parquet",
+      "bytes": 112584,
+      "sha256": "e06d4d76a0657b4657b149228e0af8fd77b5f7a5ffcab5097b9bc1b004349ef8",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=01/day=15/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=01/day=15/data.parquet",
+      "bytes": 109342,
+      "sha256": "7d38340e71b9ecd9d67d4d149eb4912eae35d724f471736f25f5dafe14e4fbee",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=01/day=29/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=01/day=29/data.parquet",
+      "bytes": 87740,
+      "sha256": "c01bccd1865b9842bf62bbb46cda3b9e8a290f9557ad506366d3e021c140e3e6",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=01/day=31/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=01/day=31/data.parquet",
+      "bytes": 118955,
+      "sha256": "38a9d139224016413258cc2b2d06d96cfdd8d2278c4ecf59b0d132d897bdee7e",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=02/day=05/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=02/day=05/data.parquet",
+      "bytes": 95812,
+      "sha256": "ff5a516b62b72612c962ddd5d7b78485bce9c27bfb4af772b6ac8cc1545c4d18",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=02/day=06/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=02/day=06/data.parquet",
+      "bytes": 86627,
+      "sha256": "390da2ba7284e679f2b4bbac6dd9c287f9575ee6eaa86b1cd5000e89bbca49ae",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=02/day=12/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=02/day=12/data.parquet",
+      "bytes": 227299,
+      "sha256": "c5e00fca0b6ca23c2f9c03ed3fc4d2a741f1ab2807fea0110b9d36d08c11786c",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=02/day=14/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=02/day=14/data.parquet",
+      "bytes": 137640,
+      "sha256": "a92cac3484a705a10cf97c8674510f18b6a54616ff802ba5c1690abf5365ab76",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=02/day=17/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=02/day=17/data.parquet",
+      "bytes": 102187,
+      "sha256": "e1009379478a4ed63db1df26f82c80254e845cf72151532839b841d2f7b24de2",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=03/day=03/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=03/day=03/data.parquet",
+      "bytes": 142529,
+      "sha256": "113de74751d48bb4b14ab7f068f533253964930648393268aa32d81e80d7fc7b",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=03/day=15/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=03/day=15/data.parquet",
+      "bytes": 98862,
+      "sha256": "f162517826c305f8b6a400aae103a663f2e15cfa78330996e3fc9995ee7baa28",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=03/day=17/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=03/day=17/data.parquet",
+      "bytes": 94823,
+      "sha256": "d627a4f58b7e1c722b6f181d00b30e2ad0574cc3aeeb2acbdb9fd2d66a89471c",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=03/day=22/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=03/day=22/data.parquet",
+      "bytes": 113480,
+      "sha256": "e25fb3f7977addd7df92ec816985c00fa7ea7b5f3440262583e3d853fde9a7d3",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=04/day=05/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=04/day=05/data.parquet",
+      "bytes": 108911,
+      "sha256": "08ac41e75725e5b0c195c73434ac382ef9406b5725241fdd4769cb03c4d3fd47",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=04/day=08/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=04/day=08/data.parquet",
+      "bytes": 104911,
+      "sha256": "039cf3eee6b629bf58fb810465ff2f06fcca4ba2507cb23ddb781bed9076ae90",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=04/day=15/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=04/day=15/data.parquet",
+      "bytes": 98134,
+      "sha256": "1e5126361b831dd7c8d81ed207ec9ef90b320c18183fd20bda60d129d2d231f7",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=04/day=16/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=04/day=16/data.parquet",
+      "bytes": 107046,
+      "sha256": "1f95c88be430ec330a42d7d6f8945055bf0fa870a72a0a31a8c98771e26f4e14",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=05/day=05/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=05/day=05/data.parquet",
+      "bytes": 105500,
+      "sha256": "7b75f015fd0f0e01261f8d66dde25a76dfa27782699debb99073bba8d26fb407",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=05/day=08/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=05/day=08/data.parquet",
+      "bytes": 116938,
+      "sha256": "65de840e67b28f1dbcfc790dddc7f619bea20b82f1b43cd0e76fa5021efa434c",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=05/day=11/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=05/day=11/data.parquet",
+      "bytes": 129742,
+      "sha256": "b7e1ee9f2afb1451a3bf1c2223f46bbe2f7ac4532fe9baaff7f516982b977a92",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=05/day=13/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=05/day=13/data.parquet",
+      "bytes": 146105,
+      "sha256": "bec2fa7210e87c6cf74708de0053be1ef5d7df771a9ecd1e617613f965490653",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=05/day=16/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=05/day=16/data.parquet",
+      "bytes": 242651,
+      "sha256": "6cbf95a5ecfac3cd3a98241ac645a90199106cc5b5cdb5d7ccb0dd77fd8f7ef4",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=05/day=30/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=05/day=30/data.parquet",
+      "bytes": 605767,
+      "sha256": "6348cd555a392d6dc36fb652b3748a7f3ab761dc28df89cd056dfb62b2080899",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=06/day=04/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=06/day=04/data.parquet",
+      "bytes": 520112,
+      "sha256": "950dca23f042a84e31756ca62d463a5329ac4372dd10bacf78c62ed75c44d3e0",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=06/day=14/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=06/day=14/data.parquet",
+      "bytes": 558000,
+      "sha256": "001f21b79691aecc8d589d24745ef6fd7830d5d7dd36bc481201dd4a115270fe",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=06/day=25/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=06/day=25/data.parquet",
+      "bytes": 716503,
+      "sha256": "6fd08c06631468b4a8aea7359a5fdfceba8f5cbc8c08245b81776a10d15877bc",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=07/day=02/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=07/day=02/data.parquet",
+      "bytes": 1002892,
+      "sha256": "dc5872ef9260ddbebe9559ec470eb13fcb902e90d85cfdaeba74e4f28c6a04f2",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=07/day=06/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=07/day=06/data.parquet",
+      "bytes": 923142,
+      "sha256": "b3ee9650b10cc3ae83c3ef4c80e89b57fa550a3223bba487471838e09eafc068",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=07/day=07/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=07/day=07/data.parquet",
+      "bytes": 726311,
+      "sha256": "537eaab1fad02910ab5a30ad10f69bcfeb0f562a9b5562ed5773f939933d70c9",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=07/day=14/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=07/day=14/data.parquet",
+      "bytes": 1349405,
+      "sha256": "5de1eb0bb1790431b384cf942135809ddf289a438340ba09364ca5a4e5169d80",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=07/day=17/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=07/day=17/data.parquet",
+      "bytes": 1101775,
+      "sha256": "70da19fccb26a6a2fa94408cd963a807f9f725f28b93e139991273581638928b",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=08/day=09/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=08/day=09/data.parquet",
+      "bytes": 1935220,
+      "sha256": "ae83c6c10d940b7357b2de356a362688ce656f1f2481e1736b8cc8a2954f3f5b",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=08/day=18/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=08/day=18/data.parquet",
+      "bytes": 1603067,
+      "sha256": "7467c071ed4284aad3ea1dab2fceeebb1d9f4130ee719d6bf2c05383a470e45b",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=08/day=23/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=08/day=23/data.parquet",
+      "bytes": 3640679,
+      "sha256": "0ae0c5c254d12bfc0eeabd374ed4d2cb3986bccda079e73d6c1ffad367a803fc",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=09/day=06/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=09/day=06/data.parquet",
+      "bytes": 2929992,
+      "sha256": "b5c1e4ca59c4040105f4cdeda67906624737b4d7456dbf7e0ca0469947864cd5",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=09/day=15/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=09/day=15/data.parquet",
+      "bytes": 2714986,
+      "sha256": "0fa1922929c44f458307aa1f4adb3a80ff9585a668af6cf6fbe97550115a591c",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=09/day=18/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=09/day=18/data.parquet",
+      "bytes": 3294228,
+      "sha256": "ff23673b527e55eeeec5f14b439b5698f0161888a80c4dce23c03caab8223512",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=09/day=24/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=09/day=24/data.parquet",
+      "bytes": 4375060,
+      "sha256": "016139d6b78a2b989c7cac8c49520c671cb042d24ba03aaf0d0fe31353184de2",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=10/day=03/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=10/day=03/data.parquet",
+      "bytes": 5384028,
+      "sha256": "d29083d46455e794ad0e6ee570d92e39afd2aa31657053400df82755ace96a57",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=10/day=05/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=10/day=05/data.parquet",
+      "bytes": 5779036,
+      "sha256": "8cb802fef49de326f6778f535aca7076972111c807c76a2c57c9fd4cc094278e",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=10/day=15/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=10/day=15/data.parquet",
+      "bytes": 9109390,
+      "sha256": "334248e57f2a091575a55d64b5f265ac37b4b0eef06bacf0e868ad028b02f19e",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=10/day=20/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=10/day=20/data.parquet",
+      "bytes": 6874147,
+      "sha256": "2d84d2ae3a5bbe249b62044da698825361b75e91f36147a2b44ae43b77ae618b",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=10/day=21/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=10/day=21/data.parquet",
+      "bytes": 11896109,
+      "sha256": "3aaed941f47358483b84ea5ab08f5d29a3c652a169a87db123ab07859f4ee805",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=10/day=26/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=10/day=26/data.parquet",
+      "bytes": 14073428,
+      "sha256": "187d7a4df86f6db8a5d8598c16caf4e5ec7dc7ccd601fb7352aff90eed228b15",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=10/day=31/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=10/day=31/data.parquet",
+      "bytes": 28207495,
+      "sha256": "04b9f0edaae6e8d0bb9b676968989fbe140c11f2781dae666f85d2689db9c354",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=11/day=08/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=11/day=08/data.parquet",
+      "bytes": 8275338,
+      "sha256": "1e703fd6889e96985aa1fa46e0b315a69145d0aacf3cf31c6f9f9c39f3c26d37",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=11/day=15/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=11/day=15/data.parquet",
+      "bytes": 12695577,
+      "sha256": "40014f9519cc99920312c46e7566809f6e33bde417cfe4553daa6793bc4934d7",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2024/month=12/day=31/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2024/month=12/day=31/data.parquet",
+      "bytes": 20176351,
+      "sha256": "d6d3deb4e2081a9422df9f32f53c065ca4755c40b4ff0c4e59046ee605096593",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=01/day=24/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=01/day=24/data.parquet",
+      "bytes": 11563183,
+      "sha256": "34bce33b2c2cd55bcc9b0f74730c34457892385490039bb60d1ac14a2cd0a60c",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=02/day=06/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=02/day=06/data.parquet",
+      "bytes": 9075196,
+      "sha256": "cb30dd57ded7c9e3aad7a3c4e3a389b8c90d1fa8665770eef390c9c94d29f3fe",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=02/day=08/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=02/day=08/data.parquet",
+      "bytes": 9252219,
+      "sha256": "b14ab3fccd7374f8a4ad20a6582b638dc5cb10be1253eb8d3de520cbdd355639",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=02/day=12/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=02/day=12/data.parquet",
+      "bytes": 10743238,
+      "sha256": "f59bdb702576ccafe2574ac4150b199ca00576a3ce1c545815d9ad3f62227687",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=02/day=17/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=02/day=17/data.parquet",
+      "bytes": 7204891,
+      "sha256": "df073be0a785662a3140a5c93ead376312aac4350e72f5de69f3b502fab6f08c",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=04/day=01/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=04/day=01/data.parquet",
+      "bytes": 6805184,
+      "sha256": "043b3befaadd43074c6585f8defe360e4049919a9160db25a2d40c8111c2e0b9",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=04/day=11/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=04/day=11/data.parquet",
+      "bytes": 7658855,
+      "sha256": "8d385e60b9e417d4d6b46c778b4a53f430ab2519462a70ea7527c038efc70d4a",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=04/day=13/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=04/day=13/data.parquet",
+      "bytes": 6495725,
+      "sha256": "a27ebaa55c0901153c299d79f0d98bfbfa52fdc120fec7aa18e4cce10101f640",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=05/day=12/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=05/day=12/data.parquet",
+      "bytes": 8009058,
+      "sha256": "35b9d38fad45d67feee6d99bb94acbf1d931d5707e05783338cc87467b15ce2c",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=05/day=18/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=05/day=18/data.parquet",
+      "bytes": 10075503,
+      "sha256": "37b5a8f0ab807c63b51c1b02768f7e8ceed2ab2e95c7c56efd16f94ce42ffaad",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=05/day=21/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=05/day=21/data.parquet",
+      "bytes": 7940758,
+      "sha256": "bd9cf86384743f351d70ffc01828c2242f16c0af4d47ed57b2d3b041820a07c7",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=05/day=25/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=05/day=25/data.parquet",
+      "bytes": 7376146,
+      "sha256": "9708ef7127367c61bb9219b922234cad38a9ec820fc08fe48f8a884965b70a1e",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=05/day=26/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=05/day=26/data.parquet",
+      "bytes": 7520634,
+      "sha256": "e1fc29a3477383d4b8b9f6f475b2c8df1782ea4864d31a4470c9ae490b9034b6",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=05/day=28/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=05/day=28/data.parquet",
+      "bytes": 6579006,
+      "sha256": "a8769c955cc6580ef8b814703dc1d57489c30ee4d3b583dc1d499d96130ffe68",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=05/day=31/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=05/day=31/data.parquet",
+      "bytes": 6717807,
+      "sha256": "c6494ca443e432ba3e644c74b26028f30eed64800f62f2e419ede76a1299caa1",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=06/day=01/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=06/day=01/data.parquet",
+      "bytes": 8325938,
+      "sha256": "5b2c08009745d8cbeef9609a0436beaaaff0f260b7b9a0d52fc689980e62af6f",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=06/day=23/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=06/day=23/data.parquet",
+      "bytes": 10613100,
+      "sha256": "a27abe7407df719e2783e4134ea210ce98ab0c7932812cad1e28121582af6257",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=06/day=28/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=06/day=28/data.parquet",
+      "bytes": 7873980,
+      "sha256": "3a4c754dd50df0fd09d980f1a7e73cb01c709da0184d72573945f0a5525b2c58",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=06/day=29/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=06/day=29/data.parquet",
+      "bytes": 8066383,
+      "sha256": "c9e0372da527dd0dcef2439870a186bae8af3cb68fe338e96e81689499dac39a",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=07/day=05/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=07/day=05/data.parquet",
+      "bytes": 6397232,
+      "sha256": "6f0e9ce337200deeaf773a16b36e7f6dd7d0f84cb915cf96d95f09e3ad6d8233",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=07/day=13/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=07/day=13/data.parquet",
+      "bytes": 7909989,
+      "sha256": "aa37b6f992fb23eb262ec2b89629d4c068a861cc99891f5ab0842e1871eedea8",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=07/day=24/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=07/day=24/data.parquet",
+      "bytes": 10147559,
+      "sha256": "1f284708b8b413eee3949a50b7691a77ba27188fc761264466877a769b781662",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=07/day=26/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=07/day=26/data.parquet",
+      "bytes": 9093313,
+      "sha256": "ee02c27c2a5bf774baa849104eddc98b2f748a0223cda55b10170ba1dd9b536c",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=08/day=05/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=08/day=05/data.parquet",
+      "bytes": 9339805,
+      "sha256": "5176141be84375e8c6cc07d8549868ab3c64d1862938b57a072396da076f07af",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=08/day=21/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=08/day=21/data.parquet",
+      "bytes": 10117144,
+      "sha256": "70c3685bfd98ff1c754cede82f7dfdb7ab38108882f1bc867baa6adecc1587d4",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=08/day=24/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=08/day=24/data.parquet",
+      "bytes": 9513083,
+      "sha256": "033ce96f54d4e0f34c67c40d6c322714f6af602b55e21fac9c31b3c01079ba07",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=08/day=31/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=08/day=31/data.parquet",
+      "bytes": 8665373,
+      "sha256": "59f0c2d2a2b509dc4d105544ee53c5c0617ca9703135841f46bf10c354a2422d",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=09/day=06/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=09/day=06/data.parquet",
+      "bytes": 8140842,
+      "sha256": "8ee43cdbef186ac0d06765ac31b3782feecb183e4dd2a99f8be069c10a811cad",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=09/day=09/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=09/day=09/data.parquet",
+      "bytes": 9980620,
+      "sha256": "92b3532f6bf81c7deecb8c8c1aaf972a9aa209e0ecf19d5740f9df9ef66183f7",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=09/day=18/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=09/day=18/data.parquet",
+      "bytes": 11471361,
+      "sha256": "659a89bf56c9c2600e4588d95e62f42c5bc96b2c27600f3a9e1230fb1f17ec56",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=09/day=25/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=09/day=25/data.parquet",
+      "bytes": 13405804,
+      "sha256": "53f6ce7b9aec7a870e6114d418a1d3cb720fe956c4be2a55f2a268992823d5d8",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=10/day=10/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=10/day=10/data.parquet",
+      "bytes": 24112638,
+      "sha256": "520b783e0553a7c9a631cfed01dd4287c3fbef5ec1eb733dbc3e65e8eff1e0d9",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=10/day=13/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=10/day=13/data.parquet",
+      "bytes": 21053507,
+      "sha256": "937eee1e18abaac1aad8bc764ed2796709b31e5969d36f671340c8ace0819a3d",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=10/day=16/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=10/day=16/data.parquet",
+      "bytes": 23773441,
+      "sha256": "b24a6b246f9de4d2546ef88cecc67502c05c90de1eae61deb3a30aae47a3fb10",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=10/day=22/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=10/day=22/data.parquet",
+      "bytes": 26921921,
+      "sha256": "fdea1f4129f460042c4fc91862f8fb4448652a24cba2b6df3666efe61e81739b",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=10/day=26/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=10/day=26/data.parquet",
+      "bytes": 30041051,
+      "sha256": "32d8f5818ddfe95dc8fda5fe39c438eaf1625642abdd4216f3ff554c7f8d4236",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=10/day=31/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=10/day=31/data.parquet",
+      "bytes": 37033524,
+      "sha256": "21827b5df69f33d0beed7a024b5b65cc0f355b5a9286ff6619bffcc064b45fa8",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=11/day=02/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=11/day=02/data.parquet",
+      "bytes": 32913976,
+      "sha256": "8b4299947f723eaf278c9fb00d35e9a373a776e2fdfe2ae5704b57d9383df580",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=11/day=03/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=11/day=03/data.parquet",
+      "bytes": 34476982,
+      "sha256": "5d00b1decf12c06694aa2172e1c0af11c01520ed0b3d8ec9585182c2ba21a5f4",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=11/day=05/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=11/day=05/data.parquet",
+      "bytes": 37576997,
+      "sha256": "1075644ade9af9d5a5318c188401f58f3b36ddba2ca7830b80a9d74db0de242c",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=11/day=12/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=11/day=12/data.parquet",
+      "bytes": 40345492,
+      "sha256": "d711d0724953a9529c6b76245ec425494ae64c6e487df7fec76301cbbb762b2b",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=11/day=13/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=11/day=13/data.parquet",
+      "bytes": 43449909,
+      "sha256": "1b1cbc1e76adcdee2b3048578197aec5d6ea2a7a3439e94e46db36eedcef93b9",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=11/day=18/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=11/day=18/data.parquet",
+      "bytes": 38995520,
+      "sha256": "0133c6da7ef43c554c384bd25071974b495a89aa5d93c9e48e681028319b20c8",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=11/day=19/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=11/day=19/data.parquet",
+      "bytes": 38820985,
+      "sha256": "3b6a1ce2354fe3804064ee7c6ccaa8b5a12539540c7405c88039940d0157ef1f",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=11/day=30/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=11/day=30/data.parquet",
+      "bytes": 43879016,
+      "sha256": "579599f0c5bf7cb0707488f55932d03d5ebdb15ac2c8745c28d78dc19cdda699",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=12/day=07/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=12/day=07/data.parquet",
+      "bytes": 54821811,
+      "sha256": "5c574ca397be74a561eab1a094ded54a4949e0d7518b7cf98ad6bbd9b45a6d8a",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=12/day=08/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=12/day=08/data.parquet",
+      "bytes": 57407665,
+      "sha256": "92e3fd19aa783e55db7fec551135210b460d1a6d7ce1bf2320323925de570be4",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=12/day=09/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=12/day=09/data.parquet",
+      "bytes": 59826719,
+      "sha256": "6e4165cd143efa7fd22cc39eec2e7bcc458e3014db3345ff692490a2ee5f292c",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=12/day=13/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=12/day=13/data.parquet",
+      "bytes": 44419813,
+      "sha256": "66b6a38417978c3d21c0ed1afc8e97f7c301f748041a73196a19154fad30dd32",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=12/day=14/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=12/day=14/data.parquet",
+      "bytes": 57408939,
+      "sha256": "995fd69e8ae846442022ed98354a472bff5a45e6ecddf20446415e057e45e6c0",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=12/day=17/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=12/day=17/data.parquet",
+      "bytes": 54882228,
+      "sha256": "902dc7a0076a9f71c4f8e2f94009d53521f16c5ce9a8a6591b9782fffed0f7d0",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=12/day=23/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=12/day=23/data.parquet",
+      "bytes": 68072802,
+      "sha256": "f09bf1c4fc822e89fc1092769a6c5c6a048f533f84d988a6ea77c2684523bea0",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2025/month=12/day=27/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2025/month=12/day=27/data.parquet",
+      "bytes": 64103313,
+      "sha256": "04d590c7b6d5922b220fc5f03a74013530a6181b6fe10c15b5c9974ab17e6238",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2026/month=01/day=01/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2026/month=01/day=01/data.parquet",
+      "bytes": 68607685,
+      "sha256": "fdbf3f3871ef1754e8397ef08c9f2a6f820bf908961728d043f41360d556685b",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2026/month=01/day=03/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2026/month=01/day=03/data.parquet",
+      "bytes": 85256751,
+      "sha256": "48f8e2b0e1960f11d2c60de648b5d8263fe2207a1a0b5d9759e7a4f175fa50e6",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2026/month=01/day=10/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2026/month=01/day=10/data.parquet",
+      "bytes": 97031237,
+      "sha256": "1bc6d6b2ce91af44f3e4b377c474e7023f23298ed4f3e464c31b075805fb5219",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2026/month=01/day=11/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2026/month=01/day=11/data.parquet",
+      "bytes": 96657619,
+      "sha256": "ec84c82a267071aad0390e33d8fffeebeb13fd75fd9820170abb4af16db120ba",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2026/month=01/day=12/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2026/month=01/day=12/data.parquet",
+      "bytes": 109867761,
+      "sha256": "9050c8757966be4d28154699230f937140ce85b1d83696378f42a169fbae0266",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2026/month=01/day=23/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2026/month=01/day=23/data.parquet",
+      "bytes": 113139988,
+      "sha256": "d0360a2a9a86e50b9ca602e1b5315d46ec271a3fd5c6ac9efac1bf331672295f",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2026/month=01/day=31/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2026/month=01/day=31/data.parquet",
+      "bytes": 140829050,
+      "sha256": "14a053d0c4f78b83ec141b839dbb205eaaf20611965a236e672a6d0721baf1c4",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2026/month=02/day=04/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2026/month=02/day=04/data.parquet",
+      "bytes": 138967669,
+      "sha256": "e6892864199d746ac8582150b4784a8adfa1e6375b371e33aa8ed94bb076ff99",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2026/month=02/day=08/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2026/month=02/day=08/data.parquet",
+      "bytes": 144753169,
+      "sha256": "9116f1ccd27b7570cc1c6ca62d904a294848a87747ee94da736b811d040912d9",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2026/month=02/day=11/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2026/month=02/day=11/data.parquet",
+      "bytes": 158684906,
+      "sha256": "8cccc3ada63092c99fc69f120e4099a5191a3891439f95b250c24bf3846966aa",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2026/month=02/day=15/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2026/month=02/day=15/data.parquet",
+      "bytes": 210300594,
+      "sha256": "4fefb9d5fdc7be690e34f1342fbbc948b7175e37564a33e3ef1b056f5f23cdee",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2026/month=02/day=18/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2026/month=02/day=18/data.parquet",
+      "bytes": 207921269,
+      "sha256": "4a151fd9705e041a7a0e187d566664658f2dcacbc9fc565d1d8d40ca1e6872a0",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2026/month=02/day=21/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2026/month=02/day=21/data.parquet",
+      "bytes": 184973668,
+      "sha256": "0545bd3226b740838cc1595bf8a7a08345ccea692f3524b4541d37a285bc9a08",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2026/month=02/day=27/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2026/month=02/day=27/data.parquet",
+      "bytes": 246122079,
+      "sha256": "231ae54139f445dde3f7110128a8341cd413f6846b468561c4b8263c300b34d5",
+      "reused": false
+    },
+    {
+      "path": "trades/year=2026/month=03/day=18/data.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/trades/year=2026/month=03/day=18/data.parquet",
+      "bytes": 276073484,
+      "sha256": "97b211638910f686971de0fa99d7a6a51cbfa150e7549e5f3d45b94fc04e511a",
+      "reused": false
+    },
+    {
+      "path": "user_pnl_summary.parquet",
+      "url": "https://huggingface.co/datasets/vgregoire/polymarket-users/resolve/91ddb961b090de18fd79e79edd8fa15f36ca11b9/user_pnl_summary.parquet",
+      "bytes": 421485454,
+      "sha256": "7216489a5703950eb2acead857f7db4a9bdbd0857771660cc3e9ba1274ebf616",
+      "reused": false
+    }
+  ],
+  "complete": true,
+  "full_sample_user_features_used": false
+}

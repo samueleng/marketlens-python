@@ -2,6 +2,8 @@
 
 Online research reviewed 10 December 2026 (Asia/Singapore). **This is a research agenda, not a profitable algorithm claim.** The corrected MarketLens replay has 54,095 missing signal-quote rows out of 54,228 (99.755%); its six quote-eligible, frozen-limit Fed entries all lose. The 133 quoted market–horizon rows share underlying events and cannot support a claim of consistency.
 
+**SGX launch-stage venue constraint:** SGX's [Titan portal](https://www.sgx.com/titan-dt-dc-portal) lists a password-required REO newsletter. [Trading Technologies](https://tradingtechnologies.com/support-updates/eex-support-for-fok-orders-hkex-data-center-failover-test-2026-and-more/) says the proposed Q1 2027 contracts would initially be registered only as Negotiated Large Trades through Titan OTC, with screen trading planned later, subject to approval. The order-book experiments below apply to **Kalshi now**, or to SGX only if screen trading and data later exist. A launch-stage SGX test instead needs firm negotiated quotes, size and access; none are in the current historical data.
+
 ## Rank by economic mechanism and testability
 
 | Research lead | Why it could work | Evidence and main obstacle | Next falsifiable test |

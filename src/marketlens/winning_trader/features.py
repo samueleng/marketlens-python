@@ -14,6 +14,48 @@ def _literal(path: Path) -> str:
     return "'" + path.resolve().as_posix().replace("'", "''") + "'"
 
 
+def _cache_expected(source: Path, *, fill_modulus: int, shard_modulus: int,
+                    shard_index: int, kind: str) -> dict:
+    """Bind derived features to their source, transformation, and parameters."""
+    return {
+        "schema": "winning-trader-features-cache-v2",
+        "source_sha256": _hash_file(source),
+        "transform_sha256": _hash_file(Path(__file__)),
+        "fill_modulus": fill_modulus,
+        "shard_modulus": shard_modulus,
+        "shard_index": shard_index,
+        "kind": kind,
+    }
+
+
+def _cache_meta(target: Path) -> Path:
+    return target.with_name(target.name + ".meta.json")
+
+
+def _cached(target: Path, expected: dict) -> bool:
+    metadata = _cache_meta(target)
+    if not target.is_file() or not metadata.is_file():
+        return False
+    try:
+        actual = json.loads(metadata.read_text(encoding="utf-8"))
+        return (actual.get("source") == expected
+                and actual.get("output_size") == target.stat().st_size
+                and actual.get("output_sha256") == _hash_file(target))
+    except (OSError, ValueError, TypeError, KeyError):
+        return False
+
+
+def _write_cache_meta(target: Path, expected: dict) -> None:
+    metadata = _cache_meta(target)
+    temporary = metadata.with_name(metadata.name + ".part")
+    record = {"source": expected,
+              "output_size": target.stat().st_size,
+              "output_sha256": _hash_file(target)}
+    temporary.write_text(json.dumps(record, sort_keys=True, indent=2) + "\n",
+                         encoding="utf-8")
+    temporary.replace(metadata)
+
+
 def planned_trade_paths(root: Path) -> list[str]:
     manifest = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
     if (manifest.get("revision") != REVISION or manifest.get("sample_salt") != SAMPLE_SALT
@@ -39,7 +81,10 @@ def build_day(source: Path, target: Path, *, fill_modulus: int = 1,
     if fill_modulus < 1 or shard_modulus < 1 or not 0 <= shard_index < shard_modulus:
         raise ValueError("invalid fill or token shard")
     target.parent.mkdir(parents=True, exist_ok=True)
-    if target.exists():
+    expected = _cache_expected(source, fill_modulus=fill_modulus,
+                               shard_modulus=shard_modulus,
+                               shard_index=shard_index, kind="day")
+    if _cached(target, expected):
         return {"source": str(source), "feature_file": str(target), "reused": True}
     temp = target.with_name(f"{target.stem}.part-{os.getpid()}.parquet")
     db = duckdb.connect()
@@ -103,6 +148,7 @@ def build_day(source: Path, target: Path, *, fill_modulus: int = 1,
         # DuckDB keeps the COPY handle open until the connection closes on Windows.
         db.close()
         temp.replace(target)
+        _write_cache_meta(target, expected)
         return {"source": str(source), "feature_file": str(target), "rows": rows,
                 "fill_modulus": fill_modulus, "shard_modulus": shard_modulus,
                 "shard_index": shard_index, "reused": False}
@@ -118,7 +164,9 @@ def build_day(source: Path, target: Path, *, fill_modulus: int = 1,
 def build_sharded_day(source: Path, target: Path, *, fill_modulus: int,
                       shards: int = 8) -> dict:
     """Keep each token entirely within a shard, preserving its time windows."""
-    if target.is_file():
+    expected = _cache_expected(source, fill_modulus=fill_modulus,
+                               shard_modulus=shards, shard_index=-1, kind="merged")
+    if _cached(target, expected):
         return {"source": str(source), "feature_file": str(target), "reused": True,
                 "shards": shards}
     pieces = []
@@ -135,6 +183,7 @@ def build_sharded_day(source: Path, target: Path, *, fill_modulus: int,
         rows = db.execute(f"SELECT count(*) FROM read_parquet({_literal(temp)})").fetchone()[0]
         db.close()
         temp.replace(target)
+        _write_cache_meta(target, expected)
         return {"source": str(source), "feature_file": str(target),
                 "rows": rows,
                 "fill_modulus": fill_modulus, "shards": shards, "reused": False}

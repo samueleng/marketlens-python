@@ -196,10 +196,11 @@ def build_sharded_day(source: Path, target: Path, *, fill_modulus: int,
             temp.unlink()
 
 
-def verify_derived_cache(root: str | Path, output: str | Path) -> None:
+def verify_derived_cache(root: str | Path, output: str | Path, *,
+                         paths: list[str] | None = None) -> None:
     """Reject stale or missing feature outputs before reading research results."""
     root, output = Path(root), Path(output)
-    for relative in planned_trade_paths(root):
+    for relative in (paths if paths is not None else planned_trade_paths(root)):
         source = root / relative
         year = int(Path(relative).parts[1].split("=")[1])
         fill_modulus = 8 if year == 2026 else 1

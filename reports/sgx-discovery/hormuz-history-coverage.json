@@ -1,0 +1,188 @@
+{
+  "series_id": 11301,
+  "closed_as_of_utc": "2026-12-10T00:00:00+00:00",
+  "closed_events": 12,
+  "distinct_description_hashes": 11,
+  "eligible_markets": 74,
+  "horizons_days": [
+    7,
+    1
+  ],
+  "raw_sha256": "983136e25eb411741f17407d89dcfcdb8fb858a0db7e93c66b2ff9cb9bad10f5",
+  "raw_path": "output\\sgx-discovery\\hormuz-history\\hormuz-history-raw.json",
+  "historical_order_book_depth_in_this_api": false,
+  "executability_verified": false,
+  "forecast_edge_tested": false,
+  "horizon_7d": {
+    "markets": 74,
+    "any_price_point": 63,
+    "observed_within_24h": 63,
+    "events_with_any_price": 11,
+    "events_with_fresh_price": 11,
+    "indicative_market_score": {
+      "events_scored": 10,
+      "mean_multiclass_brier": 0.163186,
+      "mean_log_loss": 0.379118,
+      "events": [
+        {
+          "event_slug": "avg-of-ships-transiting-strait-of-hormuz-end-of-april",
+          "market_count": 7,
+          "raw_price_sum": 1.107,
+          "winner_normalized_price": 0.406504,
+          "multiclass_brier": 0.448829,
+          "log_loss": 0.900161
+        },
+        {
+          "event_slug": "avg-of-ships-transiting-strait-of-hormuz-end-of-june",
+          "market_count": 5,
+          "raw_price_sum": 0.9775,
+          "winner_normalized_price": 0.337596,
+          "multiclass_brier": 0.617118,
+          "log_loss": 1.085906
+        },
+        {
+          "event_slug": "avg-of-ships-transiting-strait-of-hormuz-end-of-march",
+          "market_count": 7,
+          "raw_price_sum": 1.013,
+          "winner_normalized_price": 0.572557,
+          "multiclass_brier": 0.227616,
+          "log_loss": 0.557643
+        },
+        {
+          "event_slug": "avg-of-ships-transiting-strait-of-hormuz-end-of-may",
+          "market_count": 5,
+          "raw_price_sum": 0.9825,
+          "winner_normalized_price": 0.80916,
+          "multiclass_brier": 0.055193,
+          "log_loss": 0.211758
+        },
+        {
+          "event_slug": "avg-of-ships-transiting-strait-of-hormuz-on-april-3",
+          "market_count": 7,
+          "raw_price_sum": 1.1035,
+          "winner_normalized_price": 0.661531,
+          "multiclass_brier": 0.135618,
+          "log_loss": 0.413198
+        },
+        {
+          "event_slug": "avgpt-of-ships-transiting-strait-of-hormuz-end-of-august",
+          "market_count": 5,
+          "raw_price_sum": 1.0045,
+          "winner_normalized_price": 0.956197,
+          "multiclass_brier": 0.003005,
+          "log_loss": 0.044791
+        },
+        {
+          "event_slug": "avgpt-of-ships-transiting-strait-of-hormuz-end-of-july-20260626153158273",
+          "market_count": 5,
+          "raw_price_sum": 1.008,
+          "winner_normalized_price": 0.923115,
+          "multiclass_brier": 0.009203,
+          "log_loss": 0.080001
+        },
+        {
+          "event_slug": "avgpt-of-ships-transiting-strait-of-hormuz-end-of-november",
+          "market_count": 7,
+          "raw_price_sum": 1.0225,
+          "winner_normalized_price": 0.875306,
+          "multiclass_brier": 0.022252,
+          "log_loss": 0.133182
+        },
+        {
+          "event_slug": "avgpt-of-ships-transiting-strait-of-hormuz-end-of-october",
+          "market_count": 7,
+          "raw_price_sum": 1.0175,
+          "winner_normalized_price": 0.928747,
+          "multiclass_brier": 0.00674,
+          "log_loss": 0.073919
+        },
+        {
+          "event_slug": "avgpt-of-ships-transiting-strait-of-hormuz-end-of-september",
+          "market_count": 7,
+          "raw_price_sum": 1.023,
+          "winner_normalized_price": 0.747801,
+          "multiclass_brier": 0.106286,
+          "log_loss": 0.290619
+        }
+      ]
+    }
+  },
+  "horizon_1d": {
+    "markets": 74,
+    "any_price_point": 70,
+    "observed_within_24h": 58,
+    "events_with_any_price": 12,
+    "events_with_fresh_price": 12,
+    "indicative_market_score": {
+      "events_scored": 8,
+      "mean_multiclass_brier": 0.063405,
+      "mean_log_loss": 0.15273,
+      "events": [
+        {
+          "event_slug": "avg-of-ships-transiting-strait-of-hormuz-end-of-april",
+          "market_count": 7,
+          "raw_price_sum": 1.0,
+          "winner_normalized_price": 0.91,
+          "multiclass_brier": 0.014525,
+          "log_loss": 0.094311
+        },
+        {
+          "event_slug": "avg-of-ships-transiting-strait-of-hormuz-end-of-june",
+          "market_count": 5,
+          "raw_price_sum": 1.0025,
+          "winner_normalized_price": 0.758105,
+          "multiclass_brier": 0.081584,
+          "log_loss": 0.276934
+        },
+        {
+          "event_slug": "avg-of-ships-transiting-strait-of-hormuz-end-of-may",
+          "market_count": 5,
+          "raw_price_sum": 0.994,
+          "winner_normalized_price": 0.890342,
+          "multiclass_brier": 0.018134,
+          "log_loss": 0.11615
+        },
+        {
+          "event_slug": "avgpt-of-ships-transiting-strait-of-hormuz-end-of-august",
+          "market_count": 5,
+          "raw_price_sum": 0.993,
+          "winner_normalized_price": 0.99144,
+          "multiclass_brier": 0.000109,
+          "log_loss": 0.008597
+        },
+        {
+          "event_slug": "avgpt-of-ships-transiting-strait-of-hormuz-end-of-july-20260626153158273",
+          "market_count": 5,
+          "raw_price_sum": 0.9885,
+          "winner_normalized_price": 0.98432,
+          "multiclass_brier": 0.000341,
+          "log_loss": 0.015805
+        },
+        {
+          "event_slug": "avgpt-of-ships-transiting-strait-of-hormuz-end-of-november",
+          "market_count": 7,
+          "raw_price_sum": 1.007,
+          "winner_normalized_price": 0.980139,
+          "multiclass_brier": 0.000471,
+          "log_loss": 0.020061
+        },
+        {
+          "event_slug": "avgpt-of-ships-transiting-strait-of-hormuz-end-of-october",
+          "market_count": 7,
+          "raw_price_sum": 1.0105,
+          "winner_normalized_price": 0.940129,
+          "multiclass_brier": 0.00459,
+          "log_loss": 0.061739
+        },
+        {
+          "event_slug": "avgpt-of-ships-transiting-strait-of-hormuz-end-of-september",
+          "market_count": 7,
+          "raw_price_sum": 1.0215,
+          "winner_normalized_price": 0.533529,
+          "multiclass_brier": 0.387485,
+          "log_loss": 0.628242
+        }
+      ]
+    }
+  }
+}

@@ -16,6 +16,8 @@ The [wider niche complete-set sweep](NICHE_COMPLETE_SET_SWEEP.md) demonstrates t
 
 The fee-free geopolitics slice produced no positive complete-set basket. More directly relevant to the user's SGX theme, an [active 31 January 2027 Hormuz PortWatch threshold event](HORMUZ_THRESHOLD_PARITY.md) has six nested thresholds and 12 earlier settled series events. A live five-share screen found no positive YES-lower/NO-higher hedge in 15 pairs; the best gross margin was −28¢. The next mathematical model should target **Hormuz 7-day transit calls**, not Malacca daily counts, while respecting the PortWatch chart's rounding, publication and revision rules. The exact SGX contract and firm negotiated quotes remain unverified.
 
+The [Hormuz historical-coverage audit](HORMUZ_HISTORY_COVERAGE.md) confirms that Polymarket's newer point-in-time price API supplies a recently observed pre-event price for **63/74** resolved binary markets at seven days and **58/74** at one day. A complete indicative benchmark exists for 10 and eight events respectively. This is a better starting point for a contract-matched forecast comparison, but the price API gives no historical ask/depth, the 2026 rules changed, and PortWatch publication vintages remain unverified. There is still no executable Hormuz edge.
+
 ## Rank by economic mechanism and testability
 
 | Research lead | Why it could work | Evidence and main obstacle | Next falsifiable test |

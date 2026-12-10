@@ -16,7 +16,7 @@ A [January 2027 Fed cross-venue payoff screen](FED_CROSS_VENUE_PARITY.md) mapped
 
 A [stratified niche multi-outcome screen](NICHE_COMPLETE_SET_SWEEP.md) checked 50 events and 341 live YES books. One football event displayed a **1¢ gross funded-sell margin**, but the current sports taker-fee formula makes it **−2.2695¢ per share before conversion costs**; even the maximum published taker rebate leaves a negative margin. It is a concrete NO TRADE example, not a profitable algorithm.
 
-A separate fee-free geopolitics slice had six qualifying event groups and no gross-positive complete-set basket. A directly relevant [Strait of Hormuz transit-call threshold screen](HORMUZ_THRESHOLD_PARITY.md) found **zero** positive nested-threshold hedges across 15 pairs at five-share depth. The active January 2027 Polymarket contract and its IMF PortWatch source create a better contract-matched freight research target than the prior Malacca proxy, but no price advantage or SGX trade has been shown.
+A separate fee-free geopolitics slice had six qualifying event groups and no gross-positive complete-set basket. A directly relevant [Strait of Hormuz transit-call threshold screen](HORMUZ_THRESHOLD_PARITY.md) found **zero** positive nested-threshold hedges across 15 pairs at five-share depth. A subsequent [historical coverage audit](HORMUZ_HISTORY_COVERAGE.md) found 12 settled 2026 events and recently observed pre-event prices for 63/74 markets at seven days and 58/74 at one day. These enable an indicative forecast benchmark, but no historical execution or SGX trade has been shown.
 
 ## SGX venue status changes the experiment
 

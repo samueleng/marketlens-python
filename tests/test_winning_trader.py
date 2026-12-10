@@ -128,7 +128,7 @@ def test_chronological_feature_inventory_fails_on_missing_day(tmp_path):
                 "files": [{"path": p, "bytes": 0,
                            "sha256": hashlib.sha256(b"").hexdigest()} for p in paths]}
     (tmp_path / "source" / "manifest.json").write_text(json.dumps(manifest))
-    with pytest.raises(ValueError, match="missing feature file"):
+    with pytest.raises(ValueError, match="missing/stale derived features"):
         _feature_files(tmp_path / "source", tmp_path / "output")
     (tmp_path / "source" / trade).write_bytes(b"changed")
     with pytest.raises(ValueError, match="checksum mismatch"):

@@ -1,0 +1,984 @@
+{
+  "source": {
+    "fred_series": "DFEDTARU",
+    "fred_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU&cosd=2021-01-01&coed=2026-12-10",
+    "retrieved_utc_date": "2026-12-10",
+    "rate_csv_sha256": "bb84109216d7c6259313ea545c4ef4232a05d8cb8d3ac7d757f55c10a156893c",
+    "rate_dates": [
+      "2021-01-01",
+      "2026-12-09"
+    ],
+    "kalshi_sqlite_sha256": "48462debf459633410784eda9786b057d5966c18c75d718e8fa5a4cb7aa88b40"
+  },
+  "formula": "P(Y|Z)=qtmath.bayes_posterior(P(Y),P(Z|Y),P(Z|not Y)); Jeffreys Beta(0.5,0.5) smoothing and 5th/95th conditional beta bounds",
+  "specification": {
+    "horizons": [
+      [
+        "24h",
+        86400,
+        1800
+      ],
+      [
+        "6h",
+        21600,
+        900
+      ],
+      [
+        "1h",
+        3600,
+        600
+      ],
+      [
+        "15m",
+        900,
+        300
+      ]
+    ],
+    "min_training_events": 12,
+    "entry_delay_s": 60,
+    "max_entry_gap_s": 300,
+    "slippage_usd_per_contract": 0.01,
+    "max_signal_spread": 0.1,
+    "size": 10,
+    "starting_cash_usd": 1000,
+    "one_funded_position_per_event": true,
+    "signal_time_decision": "freeze side and inclusive maximum entry price from the completed signal quote and model; later quote can only satisfy or fail the limit",
+    "event_selection": "first qualifying signal in chronological order, even if its later entry quote is missing or over limit; no same-event retry"
+  },
+  "status_counts": [
+    {
+      "series": "KXFED",
+      "year": 2024,
+      "horizon": "15m",
+      "status": "conditional_quote_within_limit",
+      "markets": 1,
+      "independent_events": 1
+    },
+    {
+      "series": "KXFED",
+      "year": 2024,
+      "horizon": "15m",
+      "status": "missing_signal_quote",
+      "markets": 61,
+      "independent_events": 8
+    },
+    {
+      "series": "KXFED",
+      "year": 2024,
+      "horizon": "1h",
+      "status": "conditional_quote_within_limit",
+      "markets": 1,
+      "independent_events": 1
+    },
+    {
+      "series": "KXFED",
+      "year": 2024,
+      "horizon": "1h",
+      "status": "missing_signal_quote",
+      "markets": 60,
+      "independent_events": 8
+    },
+    {
+      "series": "KXFED",
+      "year": 2024,
+      "horizon": "1h",
+      "status": "no_signal_time_edge",
+      "markets": 1,
+      "independent_events": 1
+    },
+    {
+      "series": "KXFED",
+      "year": 2024,
+      "horizon": "24h",
+      "status": "missing_signal_quote",
+      "markets": 60,
+      "independent_events": 8
+    },
+    {
+      "series": "KXFED",
+      "year": 2024,
+      "horizon": "24h",
+      "status": "no_signal_time_edge",
+      "markets": 2,
+      "independent_events": 2
+    },
+    {
+      "series": "KXFED",
+      "year": 2024,
+      "horizon": "6h",
+      "status": "conditional_quote_within_limit",
+      "markets": 1,
+      "independent_events": 1
+    },
+    {
+      "series": "KXFED",
+      "year": 2024,
+      "horizon": "6h",
+      "status": "missing_signal_quote",
+      "markets": 59,
+      "independent_events": 8
+    },
+    {
+      "series": "KXFED",
+      "year": 2024,
+      "horizon": "6h",
+      "status": "no_signal_time_edge",
+      "markets": 2,
+      "independent_events": 2
+    },
+    {
+      "series": "KXFED",
+      "year": 2025,
+      "horizon": "15m",
+      "status": "conditional_quote_within_limit",
+      "markets": 3,
+      "independent_events": 3
+    },
+    {
+      "series": "KXFED",
+      "year": 2025,
+      "horizon": "15m",
+      "status": "missing_signal_quote",
+      "markets": 82,
+      "independent_events": 8
+    },
+    {
+      "series": "KXFED",
+      "year": 2025,
+      "horizon": "15m",
+      "status": "no_signal_time_edge",
+      "markets": 2,
+      "independent_events": 2
+    },
+    {
+      "series": "KXFED",
+      "year": 2025,
+      "horizon": "1h",
+      "status": "missing_independent_entry_quote",
+      "markets": 2,
+      "independent_events": 2
+    },
+    {
+      "series": "KXFED",
+      "year": 2025,
+      "horizon": "1h",
+      "status": "missing_signal_quote",
+      "markets": 82,
+      "independent_events": 8
+    },
+    {
+      "series": "KXFED",
+      "year": 2025,
+      "horizon": "1h",
+      "status": "no_signal_time_edge",
+      "markets": 3,
+      "independent_events": 3
+    },
+    {
+      "series": "KXFED",
+      "year": 2025,
+      "horizon": "24h",
+      "status": "conditional_quote_within_limit",
+      "markets": 1,
+      "independent_events": 1
+    },
+    {
+      "series": "KXFED",
+      "year": 2025,
+      "horizon": "24h",
+      "status": "missing_independent_entry_quote",
+      "markets": 1,
+      "independent_events": 1
+    },
+    {
+      "series": "KXFED",
+      "year": 2025,
+      "horizon": "24h",
+      "status": "missing_signal_quote",
+      "markets": 79,
+      "independent_events": 8
+    },
+    {
+      "series": "KXFED",
+      "year": 2025,
+      "horizon": "24h",
+      "status": "no_signal_time_edge",
+      "markets": 6,
+      "independent_events": 6
+    },
+    {
+      "series": "KXFED",
+      "year": 2025,
+      "horizon": "6h",
+      "status": "conditional_quote_within_limit",
+      "markets": 2,
+      "independent_events": 2
+    },
+    {
+      "series": "KXFED",
+      "year": 2025,
+      "horizon": "6h",
+      "status": "missing_signal_quote",
+      "markets": 80,
+      "independent_events": 8
+    },
+    {
+      "series": "KXFED",
+      "year": 2025,
+      "horizon": "6h",
+      "status": "no_signal_time_edge",
+      "markets": 5,
+      "independent_events": 5
+    },
+    {
+      "series": "KXFED",
+      "year": 2026,
+      "horizon": "15m",
+      "status": "conditional_quote_within_limit",
+      "markets": 1,
+      "independent_events": 1
+    },
+    {
+      "series": "KXFED",
+      "year": 2026,
+      "horizon": "15m",
+      "status": "entry_above_frozen_limit",
+      "markets": 1,
+      "independent_events": 1
+    },
+    {
+      "series": "KXFED",
+      "year": 2026,
+      "horizon": "15m",
+      "status": "missing_signal_quote",
+      "markets": 74,
+      "independent_events": 7
+    },
+    {
+      "series": "KXFED",
+      "year": 2026,
+      "horizon": "15m",
+      "status": "no_signal_time_edge",
+      "markets": 1,
+      "independent_events": 1
+    },
+    {
+      "series": "KXFED",
+      "year": 2026,
+      "horizon": "1h",
+      "status": "conditional_quote_within_limit",
+      "markets": 2,
+      "independent_events": 2
+    },
+    {
+      "series": "KXFED",
+      "year": 2026,
+      "horizon": "1h",
+      "status": "missing_signal_quote",
+      "markets": 74,
+      "independent_events": 7
+    },
+    {
+      "series": "KXFED",
+      "year": 2026,
+      "horizon": "1h",
+      "status": "no_signal_time_edge",
+      "markets": 1,
+      "independent_events": 1
+    },
+    {
+      "series": "KXFED",
+      "year": 2026,
+      "horizon": "24h",
+      "status": "conditional_quote_within_limit",
+      "markets": 3,
+      "independent_events": 3
+    },
+    {
+      "series": "KXFED",
+      "year": 2026,
+      "horizon": "24h",
+      "status": "missing_independent_entry_quote",
+      "markets": 1,
+      "independent_events": 1
+    },
+    {
+      "series": "KXFED",
+      "year": 2026,
+      "horizon": "24h",
+      "status": "missing_signal_quote",
+      "markets": 72,
+      "independent_events": 7
+    },
+    {
+      "series": "KXFED",
+      "year": 2026,
+      "horizon": "24h",
+      "status": "no_signal_time_edge",
+      "markets": 1,
+      "independent_events": 1
+    },
+    {
+      "series": "KXFED",
+      "year": 2026,
+      "horizon": "6h",
+      "status": "conditional_quote_within_limit",
+      "markets": 1,
+      "independent_events": 1
+    },
+    {
+      "series": "KXFED",
+      "year": 2026,
+      "horizon": "6h",
+      "status": "entry_above_frozen_limit",
+      "markets": 1,
+      "independent_events": 1
+    },
+    {
+      "series": "KXFED",
+      "year": 2026,
+      "horizon": "6h",
+      "status": "missing_signal_quote",
+      "markets": 74,
+      "independent_events": 7
+    },
+    {
+      "series": "KXFED",
+      "year": 2026,
+      "horizon": "6h",
+      "status": "no_signal_time_edge",
+      "markets": 1,
+      "independent_events": 1
+    },
+    {
+      "series": "KXWTI",
+      "year": 2024,
+      "horizon": "15m",
+      "status": "missing_signal_quote",
+      "markets": 3097,
+      "independent_events": 207
+    },
+    {
+      "series": "KXWTI",
+      "year": 2024,
+      "horizon": "1h",
+      "status": "missing_signal_quote",
+      "markets": 3097,
+      "independent_events": 207
+    },
+    {
+      "series": "KXWTI",
+      "year": 2024,
+      "horizon": "24h",
+      "status": "missing_signal_quote",
+      "markets": 3097,
+      "independent_events": 207
+    },
+    {
+      "series": "KXWTI",
+      "year": 2024,
+      "horizon": "6h",
+      "status": "missing_signal_quote",
+      "markets": 3097,
+      "independent_events": 207
+    },
+    {
+      "series": "KXWTI",
+      "year": 2025,
+      "horizon": "15m",
+      "status": "missing_signal_quote",
+      "markets": 3399,
+      "independent_events": 227
+    },
+    {
+      "series": "KXWTI",
+      "year": 2025,
+      "horizon": "15m",
+      "status": "oil_no_contract_matched_fair_value",
+      "markets": 5,
+      "independent_events": 3
+    },
+    {
+      "series": "KXWTI",
+      "year": 2025,
+      "horizon": "15m",
+      "status": "spread_over_10c",
+      "markets": 1,
+      "independent_events": 1
+    },
+    {
+      "series": "KXWTI",
+      "year": 2025,
+      "horizon": "1h",
+      "status": "missing_signal_quote",
+      "markets": 3399,
+      "independent_events": 227
+    },
+    {
+      "series": "KXWTI",
+      "year": 2025,
+      "horizon": "1h",
+      "status": "oil_no_contract_matched_fair_value",
+      "markets": 6,
+      "independent_events": 1
+    },
+    {
+      "series": "KXWTI",
+      "year": 2025,
+      "horizon": "24h",
+      "status": "missing_signal_quote",
+      "markets": 3403,
+      "independent_events": 227
+    },
+    {
+      "series": "KXWTI",
+      "year": 2025,
+      "horizon": "24h",
+      "status": "oil_no_contract_matched_fair_value",
+      "markets": 1,
+      "independent_events": 1
+    },
+    {
+      "series": "KXWTI",
+      "year": 2025,
+      "horizon": "24h",
+      "status": "spread_over_10c",
+      "markets": 1,
+      "independent_events": 1
+    },
+    {
+      "series": "KXWTI",
+      "year": 2025,
+      "horizon": "6h",
+      "status": "missing_signal_quote",
+      "markets": 3403,
+      "independent_events": 227
+    },
+    {
+      "series": "KXWTI",
+      "year": 2025,
+      "horizon": "6h",
+      "status": "oil_no_contract_matched_fair_value",
+      "markets": 2,
+      "independent_events": 1
+    },
+    {
+      "series": "KXWTI",
+      "year": 2026,
+      "horizon": "15m",
+      "status": "missing_signal_quote",
+      "markets": 4974,
+      "independent_events": 193
+    },
+    {
+      "series": "KXWTI",
+      "year": 2026,
+      "horizon": "15m",
+      "status": "oil_no_contract_matched_fair_value",
+      "markets": 2,
+      "independent_events": 1
+    },
+    {
+      "series": "KXWTI",
+      "year": 2026,
+      "horizon": "1h",
+      "status": "missing_signal_quote",
+      "markets": 4971,
+      "independent_events": 193
+    },
+    {
+      "series": "KXWTI",
+      "year": 2026,
+      "horizon": "1h",
+      "status": "oil_no_contract_matched_fair_value",
+      "markets": 5,
+      "independent_events": 1
+    },
+    {
+      "series": "KXWTI",
+      "year": 2026,
+      "horizon": "24h",
+      "status": "missing_signal_quote",
+      "markets": 4954,
+      "independent_events": 193
+    },
+    {
+      "series": "KXWTI",
+      "year": 2026,
+      "horizon": "24h",
+      "status": "oil_no_contract_matched_fair_value",
+      "markets": 16,
+      "independent_events": 1
+    },
+    {
+      "series": "KXWTI",
+      "year": 2026,
+      "horizon": "24h",
+      "status": "spread_over_10c",
+      "markets": 6,
+      "independent_events": 1
+    },
+    {
+      "series": "KXWTI",
+      "year": 2026,
+      "horizon": "6h",
+      "status": "missing_signal_quote",
+      "markets": 4960,
+      "independent_events": 193
+    },
+    {
+      "series": "KXWTI",
+      "year": 2026,
+      "horizon": "6h",
+      "status": "oil_no_contract_matched_fair_value",
+      "markets": 14,
+      "independent_events": 1
+    },
+    {
+      "series": "KXWTI",
+      "year": 2026,
+      "horizon": "6h",
+      "status": "spread_over_10c",
+      "markets": 2,
+      "independent_events": 1
+    },
+    {
+      "series": "KXWTIW",
+      "year": 2024,
+      "horizon": "15m",
+      "status": "missing_signal_quote",
+      "markets": 705,
+      "independent_events": 47
+    },
+    {
+      "series": "KXWTIW",
+      "year": 2024,
+      "horizon": "1h",
+      "status": "missing_signal_quote",
+      "markets": 705,
+      "independent_events": 47
+    },
+    {
+      "series": "KXWTIW",
+      "year": 2024,
+      "horizon": "24h",
+      "status": "missing_signal_quote",
+      "markets": 705,
+      "independent_events": 47
+    },
+    {
+      "series": "KXWTIW",
+      "year": 2024,
+      "horizon": "6h",
+      "status": "missing_signal_quote",
+      "markets": 705,
+      "independent_events": 47
+    },
+    {
+      "series": "KXWTIW",
+      "year": 2025,
+      "horizon": "15m",
+      "status": "missing_signal_quote",
+      "markets": 163,
+      "independent_events": 11
+    },
+    {
+      "series": "KXWTIW",
+      "year": 2025,
+      "horizon": "15m",
+      "status": "oil_no_contract_matched_fair_value",
+      "markets": 2,
+      "independent_events": 1
+    },
+    {
+      "series": "KXWTIW",
+      "year": 2025,
+      "horizon": "1h",
+      "status": "missing_signal_quote",
+      "markets": 162,
+      "independent_events": 11
+    },
+    {
+      "series": "KXWTIW",
+      "year": 2025,
+      "horizon": "1h",
+      "status": "oil_no_contract_matched_fair_value",
+      "markets": 2,
+      "independent_events": 1
+    },
+    {
+      "series": "KXWTIW",
+      "year": 2025,
+      "horizon": "1h",
+      "status": "spread_over_10c",
+      "markets": 1,
+      "independent_events": 1
+    },
+    {
+      "series": "KXWTIW",
+      "year": 2025,
+      "horizon": "24h",
+      "status": "missing_signal_quote",
+      "markets": 152,
+      "independent_events": 11
+    },
+    {
+      "series": "KXWTIW",
+      "year": 2025,
+      "horizon": "24h",
+      "status": "oil_no_contract_matched_fair_value",
+      "markets": 13,
+      "independent_events": 4
+    },
+    {
+      "series": "KXWTIW",
+      "year": 2025,
+      "horizon": "6h",
+      "status": "missing_signal_quote",
+      "markets": 158,
+      "independent_events": 11
+    },
+    {
+      "series": "KXWTIW",
+      "year": 2025,
+      "horizon": "6h",
+      "status": "oil_no_contract_matched_fair_value",
+      "markets": 3,
+      "independent_events": 2
+    },
+    {
+      "series": "KXWTIW",
+      "year": 2025,
+      "horizon": "6h",
+      "status": "spread_over_10c",
+      "markets": 4,
+      "independent_events": 1
+    },
+    {
+      "series": "KXWTIW",
+      "year": 2026,
+      "horizon": "15m",
+      "status": "missing_signal_quote",
+      "markets": 983,
+      "independent_events": 49
+    },
+    {
+      "series": "KXWTIW",
+      "year": 2026,
+      "horizon": "1h",
+      "status": "missing_signal_quote",
+      "markets": 983,
+      "independent_events": 49
+    },
+    {
+      "series": "KXWTIW",
+      "year": 2026,
+      "horizon": "24h",
+      "status": "missing_signal_quote",
+      "markets": 983,
+      "independent_events": 49
+    },
+    {
+      "series": "KXWTIW",
+      "year": 2026,
+      "horizon": "6h",
+      "status": "missing_signal_quote",
+      "markets": 983,
+      "independent_events": 49
+    }
+  ],
+  "scan_rows": 54228,
+  "conditional_trades": 6,
+  "first_planned_event_decisions": 9,
+  "first_plan_status_counts": {
+    "conditional_quote_within_limit": 6,
+    "missing_independent_entry_quote": 3
+  },
+  "conditional_pnl_usd": -10.12,
+  "independent_traded_events": 6,
+  "forecast_benchmarks": [
+    {
+      "year": 2024,
+      "horizon": "24h",
+      "independent_events": 2,
+      "model_brier": 0.125346,
+      "market_mid_brier": 0.000313,
+      "model_minus_market_brier_ci95_event_bootstrap": [
+        0.000468,
+        0.2496
+      ]
+    },
+    {
+      "year": 2024,
+      "horizon": "6h",
+      "independent_events": 3,
+      "model_brier": 0.421816,
+      "market_mid_brier": 0.060492,
+      "model_minus_market_brier_ci95_event_bootstrap": [
+        0.062275,
+        0.772323
+      ]
+    },
+    {
+      "year": 2024,
+      "horizon": "1h",
+      "independent_events": 2,
+      "model_brier": 0.507724,
+      "market_mid_brier": 0.189425,
+      "model_minus_market_brier_ci95_event_bootstrap": [
+        0.061875,
+        0.574723
+      ]
+    },
+    {
+      "year": 2024,
+      "horizon": "15m",
+      "independent_events": 1,
+      "model_brier": 0.952948,
+      "market_mid_brier": 0.3136,
+      "model_minus_market_brier_ci95_event_bootstrap": [
+        0.639348,
+        0.639348
+      ]
+    },
+    {
+      "year": 2025,
+      "horizon": "24h",
+      "independent_events": 6,
+      "model_brier": 0.167555,
+      "market_mid_brier": 0.000525,
+      "model_minus_market_brier_ci95_event_bootstrap": [
+        0.005381,
+        0.459865
+      ]
+    },
+    {
+      "year": 2025,
+      "horizon": "6h",
+      "independent_events": 6,
+      "model_brier": 0.188388,
+      "market_mid_brier": 0.000638,
+      "model_minus_market_brier_ci95_event_bootstrap": [
+        0.01751,
+        0.473747
+      ]
+    },
+    {
+      "year": 2025,
+      "horizon": "1h",
+      "independent_events": 4,
+      "model_brier": 0.246526,
+      "market_mid_brier": 0.000525,
+      "model_minus_market_brier_ci95_event_bootstrap": [
+        0.003655,
+        0.666409
+      ]
+    },
+    {
+      "year": 2025,
+      "horizon": "15m",
+      "independent_events": 3,
+      "model_brier": 0.327399,
+      "market_mid_brier": 0.000625,
+      "model_minus_market_brier_ci95_event_bootstrap": [
+        0.003628,
+        0.887319
+      ]
+    },
+    {
+      "year": 2026,
+      "horizon": "24h",
+      "independent_events": 4,
+      "model_brier": 0.314428,
+      "market_mid_brier": 0.016269,
+      "model_minus_market_brier_ci95_event_bootstrap": [
+        0.124541,
+        0.471778
+      ]
+    },
+    {
+      "year": 2026,
+      "horizon": "6h",
+      "independent_events": 3,
+      "model_brier": 0.231738,
+      "market_mid_brier": 0.025492,
+      "model_minus_market_brier_ci95_event_bootstrap": [
+        0.091719,
+        0.377457
+      ]
+    },
+    {
+      "year": 2026,
+      "horizon": "1h",
+      "independent_events": 3,
+      "model_brier": 0.231738,
+      "market_mid_brier": 0.028742,
+      "model_minus_market_brier_ci95_event_bootstrap": [
+        0.076719,
+        0.381282
+      ]
+    },
+    {
+      "year": 2026,
+      "horizon": "15m",
+      "independent_events": 3,
+      "model_brier": 0.231738,
+      "market_mid_brier": 0.031092,
+      "model_minus_market_brier_ci95_event_bootstrap": [
+        0.076719,
+        0.374657
+      ]
+    }
+  ],
+  "event_level_trade_metrics": [
+    {
+      "year": 2024,
+      "independent_events": 1,
+      "conditional_net_pnl_usd": -4.68,
+      "committed_usd_sum": 4.68,
+      "conditional_return_on_committed": -1.0,
+      "realized_max_drawdown_fraction_of_starting_cash": 0.00468,
+      "mean_holding_days": 0.836
+    },
+    {
+      "year": 2025,
+      "independent_events": 2,
+      "conditional_net_pnl_usd": -0.66,
+      "committed_usd_sum": 0.66,
+      "conditional_return_on_committed": -1.0,
+      "realized_max_drawdown_fraction_of_starting_cash": 0.00066,
+      "mean_holding_days": 0.515
+    },
+    {
+      "year": 2026,
+      "independent_events": 3,
+      "conditional_net_pnl_usd": -4.78,
+      "committed_usd_sum": 4.78,
+      "conditional_return_on_committed": -1.0,
+      "realized_max_drawdown_fraction_of_starting_cash": 0.00478,
+      "mean_holding_days": 1.01
+    }
+  ],
+  "same_signal_cost_latency_stress": [
+    {
+      "size": 1,
+      "delay_s": 60,
+      "slippage_usd_per_contract": 0.0,
+      "selected_events": 6,
+      "entry_quote_available": 6,
+      "conditional_pnl_on_available_usd": -0.98,
+      "unavailable_events_treated_as_no_trade": 0
+    },
+    {
+      "size": 1,
+      "delay_s": 60,
+      "slippage_usd_per_contract": 0.01,
+      "selected_events": 6,
+      "entry_quote_available": 6,
+      "conditional_pnl_on_available_usd": -1.04,
+      "unavailable_events_treated_as_no_trade": 0
+    },
+    {
+      "size": 1,
+      "delay_s": 60,
+      "slippage_usd_per_contract": 0.03,
+      "selected_events": 6,
+      "entry_quote_available": 0,
+      "conditional_pnl_on_available_usd": 0.0,
+      "unavailable_events_treated_as_no_trade": 6
+    },
+    {
+      "size": 1,
+      "delay_s": 180,
+      "slippage_usd_per_contract": 0.0,
+      "selected_events": 6,
+      "entry_quote_available": 4,
+      "conditional_pnl_on_available_usd": -0.49,
+      "unavailable_events_treated_as_no_trade": 2
+    },
+    {
+      "size": 1,
+      "delay_s": 180,
+      "slippage_usd_per_contract": 0.01,
+      "selected_events": 6,
+      "entry_quote_available": 4,
+      "conditional_pnl_on_available_usd": -0.53,
+      "unavailable_events_treated_as_no_trade": 2
+    },
+    {
+      "size": 1,
+      "delay_s": 180,
+      "slippage_usd_per_contract": 0.03,
+      "selected_events": 6,
+      "entry_quote_available": 0,
+      "conditional_pnl_on_available_usd": 0.0,
+      "unavailable_events_treated_as_no_trade": 6
+    },
+    {
+      "size": 10,
+      "delay_s": 60,
+      "slippage_usd_per_contract": 0.0,
+      "selected_events": 6,
+      "entry_quote_available": 6,
+      "conditional_pnl_on_available_usd": -9.48,
+      "unavailable_events_treated_as_no_trade": 0
+    },
+    {
+      "size": 10,
+      "delay_s": 60,
+      "slippage_usd_per_contract": 0.01,
+      "selected_events": 6,
+      "entry_quote_available": 6,
+      "conditional_pnl_on_available_usd": -10.12,
+      "unavailable_events_treated_as_no_trade": 0
+    },
+    {
+      "size": 10,
+      "delay_s": 60,
+      "slippage_usd_per_contract": 0.03,
+      "selected_events": 6,
+      "entry_quote_available": 0,
+      "conditional_pnl_on_available_usd": 0.0,
+      "unavailable_events_treated_as_no_trade": 6
+    },
+    {
+      "size": 10,
+      "delay_s": 180,
+      "slippage_usd_per_contract": 0.0,
+      "selected_events": 6,
+      "entry_quote_available": 4,
+      "conditional_pnl_on_available_usd": -4.68,
+      "unavailable_events_treated_as_no_trade": 2
+    },
+    {
+      "size": 10,
+      "delay_s": 180,
+      "slippage_usd_per_contract": 0.01,
+      "selected_events": 6,
+      "entry_quote_available": 4,
+      "conditional_pnl_on_available_usd": -5.11,
+      "unavailable_events_treated_as_no_trade": 2
+    },
+    {
+      "size": 10,
+      "delay_s": 180,
+      "slippage_usd_per_contract": 0.03,
+      "selected_events": 6,
+      "entry_quote_available": 0,
+      "conditional_pnl_on_available_usd": 0.0,
+      "unavailable_events_treated_as_no_trade": 6
+    }
+  ],
+  "multiple_testing": {
+    "distinct_predeclared_horizons": 4,
+    "bonferroni_familywise_alpha_0_05": 0.0125,
+    "positive_confirmatory_tests": 0,
+    "note": "Horizon samples overlap and both years were previously inspected; no confirmatory p-value or deflated Sharpe is claimed"
+  },
+  "execution_proven": false,
+  "historical_fee_version_verified": false,
+  "historical_rules_verified": false,
+  "sgx_transfer_verified": false,
+  "holdout_status": "exploratory: 2025 and 2026 were inspected before this model",
+  "selection_status": "conditional quotes only; no depth or confirmed fills"
+}

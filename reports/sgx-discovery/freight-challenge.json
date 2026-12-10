@@ -1,0 +1,225 @@
+{
+  "threshold": 232,
+  "training_dates": [
+    "2019-01-01",
+    "2024-12-31"
+  ],
+  "assumed_publication_lag_days": 14,
+  "training_count_diagnostics": {
+    "acf_lag_1": 0.7956684930785299,
+    "acf_lag_15": 0.7485262492654491,
+    "adf_lags_7_descriptive_only": {
+      "stat": -3.051743991775518,
+      "crit": {
+        "1%": -3.43,
+        "5%": -2.86,
+        "10%": -2.57
+      },
+      "stationary_5pct": true
+    }
+  },
+  "scores": [
+    {
+      "year": 2025,
+      "model": "rolling_empirical",
+      "days": 365,
+      "threshold": 232,
+      "brier": 0.23976,
+      "gain_vs_rolling56_ci95_month_blocks": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "year": 2025,
+      "model": "rolling_28",
+      "days": 365,
+      "threshold": 232,
+      "brier": 0.243802,
+      "gain_vs_rolling56_ci95_month_blocks": [
+        -0.009555675970185072,
+        0.0021102156456892875
+      ]
+    },
+    {
+      "year": 2025,
+      "model": "rolling_90",
+      "days": 365,
+      "threshold": 232,
+      "brier": 0.240936,
+      "gain_vs_rolling56_ci95_month_blocks": [
+        -0.007395315952657875,
+        0.004907409055624367
+      ]
+    },
+    {
+      "year": 2025,
+      "model": "rolling_180",
+      "days": 365,
+      "threshold": 232,
+      "brier": 0.246636,
+      "gain_vs_rolling56_ci95_month_blocks": [
+        -0.014915065155453721,
+        0.0021022316389237034
+      ]
+    },
+    {
+      "year": 2025,
+      "model": "seasonal_empirical",
+      "days": 365,
+      "threshold": 232,
+      "brier": 0.454424,
+      "gain_vs_rolling56_ci95_month_blocks": [
+        -0.27981852129920903,
+        -0.14663092218450186
+      ]
+    },
+    {
+      "year": 2025,
+      "model": "rolling_poisson",
+      "days": 365,
+      "threshold": 232,
+      "brier": 0.241755,
+      "gain_vs_rolling56_ci95_month_blocks": [
+        -0.005076578450897896,
+        0.0009709327965270827
+      ]
+    },
+    {
+      "year": 2025,
+      "model": "rolling_negative_binomial",
+      "days": 365,
+      "threshold": 232,
+      "brier": 0.240101,
+      "gain_vs_rolling56_ci95_month_blocks": [
+        -0.0038189074186577516,
+        0.003283959927350118
+      ]
+    },
+    {
+      "year": 2025,
+      "model": "lagged_last_indicator",
+      "days": 365,
+      "threshold": 232,
+      "brier": 0.457534,
+      "gain_vs_rolling56_ci95_month_blocks": [
+        -0.27873280869761635,
+        -0.1546390678872651
+      ]
+    },
+    {
+      "year": 2025,
+      "model": "lagged_bayes",
+      "days": 365,
+      "threshold": 232,
+      "brier": 0.410898,
+      "gain_vs_rolling56_ci95_month_blocks": [
+        -0.22804910661451702,
+        -0.11195133007020022
+      ]
+    },
+    {
+      "year": 2026,
+      "model": "rolling_empirical",
+      "days": 340,
+      "threshold": 232,
+      "brier": 0.238149,
+      "gain_vs_rolling56_ci95_month_blocks": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "year": 2026,
+      "model": "rolling_28",
+      "days": 340,
+      "threshold": 232,
+      "brier": 0.230663,
+      "gain_vs_rolling56_ci95_month_blocks": [
+        -0.007239605545350766,
+        0.022326630584896468
+      ]
+    },
+    {
+      "year": 2026,
+      "model": "rolling_90",
+      "days": 340,
+      "threshold": 232,
+      "brier": 0.238038,
+      "gain_vs_rolling56_ci95_month_blocks": [
+        -0.01549310362793487,
+        0.016915100569129225
+      ]
+    },
+    {
+      "year": 2026,
+      "model": "rolling_180",
+      "days": 340,
+      "threshold": 232,
+      "brier": 0.244678,
+      "gain_vs_rolling56_ci95_month_blocks": [
+        -0.04114700745740466,
+        0.026785404517501585
+      ]
+    },
+    {
+      "year": 2026,
+      "model": "seasonal_empirical",
+      "days": 340,
+      "threshold": 232,
+      "brier": 0.264482,
+      "gain_vs_rolling56_ci95_month_blocks": [
+        -0.11457426850827704,
+        0.05390648722860556
+      ]
+    },
+    {
+      "year": 2026,
+      "model": "rolling_poisson",
+      "days": 340,
+      "threshold": 232,
+      "brier": 0.235911,
+      "gain_vs_rolling56_ci95_month_blocks": [
+        -0.008421973105927004,
+        0.018964774946370062
+      ]
+    },
+    {
+      "year": 2026,
+      "model": "rolling_negative_binomial",
+      "days": 340,
+      "threshold": 232,
+      "brier": 0.233951,
+      "gain_vs_rolling56_ci95_month_blocks": [
+        -0.003990469109840719,
+        0.017239639437178666
+      ]
+    },
+    {
+      "year": 2026,
+      "model": "lagged_last_indicator",
+      "days": 340,
+      "threshold": 232,
+      "brier": 0.397059,
+      "gain_vs_rolling56_ci95_month_blocks": [
+        -0.18352424020059996,
+        -0.11002252586496095
+      ]
+    },
+    {
+      "year": 2026,
+      "model": "lagged_bayes",
+      "days": 340,
+      "threshold": 232,
+      "brier": 0.266548,
+      "gain_vs_rolling56_ci95_month_blocks": [
+        -0.10364434857705626,
+        0.04674825422095791
+      ]
+    }
+  ],
+  "publication_vintages_verified": false,
+  "matched_market_prices": false,
+  "trading_pnl_available": false,
+  "holdout_status": "exploratory: both test years inspected previously"
+}

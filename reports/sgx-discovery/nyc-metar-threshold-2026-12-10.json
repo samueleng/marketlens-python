@@ -1,0 +1,40 @@
+{
+  "event_day": "2026-12-10",
+  "slug": "highest-temperature-in-nyc-on-december-10-2026",
+  "metar_received_at": "2026-12-10T07:13:26.347806+00:00",
+  "books_received_at": "2026-12-10T07:13:26.669586+00:00",
+  "qualified_routine_observations": 2,
+  "last_observation_utc": "2026-12-10T06:51:00+00:00",
+  "observed_max_rounded_f": 44,
+  "impossible_yes_brackets_at_capture": 2,
+  "screened_no_asks_with_full_size": 0,
+  "screened_funded_yes_bid_sides_with_full_size": 0,
+  "rows": [
+    {
+      "bracket": "Will the highest temperature in New York City be 41\u00b0F or below on December 10?",
+      "no_token": "1019118670241036386318413142942293178005951193365528560551674305710657634305",
+      "no_ask_levels": 0,
+      "yes_bid_levels": 0,
+      "no_book_timestamp_ms": "1796886780706",
+      "yes_book_timestamp_ms": "1796886780706",
+      "size": "5",
+      "displayed_no_ask_cost_per_share": null,
+      "gross_margin_before_fees_per_share": null,
+      "funded_split_sell_yes_proceeds_per_share": null
+    },
+    {
+      "bracket": "Will the highest temperature in New York City be between 42-43\u00b0F on December 10?",
+      "no_token": "1019118670241036386318413142942293178005951193365528560551674305710657634561",
+      "no_ask_levels": 0,
+      "yes_bid_levels": 0,
+      "no_book_timestamp_ms": "1796886780813",
+      "yes_book_timestamp_ms": "1796886780813",
+      "size": "5",
+      "displayed_no_ask_cost_per_share": null,
+      "gross_margin_before_fees_per_share": null,
+      "funded_split_sell_yes_proceeds_per_share": null
+    }
+  ],
+  "raw_snapshot_sha256": "abbd6a381a2247f3dd57fdfa30b7c0c1291fc50a308b0e31c7f4b07b02203277",
+  "executable_profit_verified": false
+}

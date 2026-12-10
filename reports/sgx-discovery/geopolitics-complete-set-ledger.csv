@@ -1,0 +1,7 @@
+event_id,slug,outcomes,screened_size,eligible,reason,gross_margin_per_share,cost_per_share,sell_proceeds_per_share,sell_gross_margin_per_share,min_book_timestamp_ms,max_book_timestamp_ms,title,endDate,volume,negRiskAugmented
+1508173,how-long-will-trump-and-xi-shake-hands-at-the-g20,7,5,True,,-0.090,1.090,0.996,-0.004,1796888111008,1796888130060,How long will Trump and Xi shake hands at the G20?,2026-12-16T04:59:00Z,6545.092157,True
+1498283,who-will-represent-russia-at-the-g20-summit,4,5,True,,-0.027,1.027,0.995,-0.005,1796887804467,1796888099134,Who will represent Russia at the G20 Summit?,2026-12-16T04:59:00Z,16046.987694000001,True
+1458394,how-many-us-aircraft-carriers-in-centcom-on-december-31,5,5,True,,-0.024,1.024,0.978,-0.022,1796888076497,1796888128787,How many US aircraft carriers in CENTCOM on December 31?,2027-01-01T04:59:00Z,17770.671172000002,False
+1383709,which-month-will-strait-of-hormuz-traffic-return-to-normal-in-2027,13,5,True,,-1.166,2.166,0.800,-0.200,1796887813742,1796888128123,Which month will Strait of Hormuz traffic return to normal in 2027?,2028-01-01T04:59:00Z,21413.080936,False
+1280274,next-israeli-government-of-seats,7,5,True,,-0.050,1.050,,,1796888082614,1796888131865,Next Israeli government # of seats?,2028-01-01T04:59:00Z,111926.67669100002,False
+73866,how-many-people-will-trump-deport-in-2026-823,10,5,True,,-0.28044,1.28044,0.507,-0.493,1796888127132,1796888130803,How many people will Trump deport in 2026?,2027-03-01T04:59:00Z,136554.168743,False

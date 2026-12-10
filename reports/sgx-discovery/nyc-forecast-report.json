@@ -1,0 +1,32 @@
+{
+  "source_manifest_sha256": "cd2825cab5733b6876dbf99dfc5554cd9e591b6711b1a6323e6e872067b6a93f",
+  "forecast_sha256": "c840d21c9af9ff892e0e75f913a7afe22f20448e982fad1f26c2148f36c1e405",
+  "forecast_model": "Open-Meteo ECMWF IFS 0.25 degree temperature_2m_previous_day3, KLGA coordinates",
+  "signal_rule": "24 hours before NYC local event-day midnight; forecast values predicted 72 hours before each valid hour",
+  "calibration": {
+    "bias_f": 1.9869236198290297,
+    "sigma_f": 4.025346391426717,
+    "train_period": "2025"
+  },
+  "rejected_event_groups": {
+    "unsettled": 1,
+    "outside_study_period": 4
+  },
+  "rejected_details": [],
+  "training": {
+    "events": 340,
+    "mean_multiclass_brier": 0.8864542692496377,
+    "mean_log_loss": 1.9637278485324094,
+    "top_bracket_accuracy": 0.19117647058823528,
+    "all_brackets_open_before_signal": 319
+  },
+  "holdout_2026_q1": {
+    "events": 89,
+    "mean_multiclass_brier": 0.8905142326790595,
+    "mean_log_loss": 2.1033829795375807,
+    "top_bracket_accuracy": 0.2696629213483146,
+    "all_brackets_open_before_signal": 85
+  },
+  "market_price_comparison": null,
+  "executable_profit_verified": false
+}

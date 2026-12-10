@@ -1,0 +1,31 @@
+{
+  "forecast_sha256": "c840d21c9af9ff892e0e75f913a7afe22f20448e982fad1f26c2148f36c1e405",
+  "price_cache_sha256": "07e78ff5849dd216bc113cc735b8b313dd84ac1b820c43659260f18e3bb6e080",
+  "signal": "24 hours before NYC local event-day midnight",
+  "price_selection": "last CLOB historical point no later than signal, at most 2 hours old, all brackets; normalize prices only if sum is 0.85 to 1.15",
+  "training_events_2025": 340,
+  "holdout_events_2026_q1": 89,
+  "price_cache_events": 84,
+  "matched_event_groups": 74,
+  "excluded_event_groups": {
+    "price_sum_outside_0_85_to_1_15": 10,
+    "not_collected_or_not_open": 5
+  },
+  "model_mean_brier": 0.8856029036360308,
+  "market_mean_brier": 0.647939081681869,
+  "model_minus_market_mean_brier": 0.23766382195416172,
+  "paired_event_bootstrap_95pct_exploratory": [
+    0.15963463564292907,
+    0.31819927819585553
+  ],
+  "month_mean_model_minus_market_brier": {
+    "2026-01": 0.16349930826767334,
+    "2026-02": 0.40632427793899595,
+    "2026-03": 0.1513698347208305
+  },
+  "all_complete_price_events_including_bad_price_sums": 84,
+  "all_complete_price_mean_model_minus_market_brier": 0.24365611576323468,
+  "model_top_correct": 21,
+  "market_top_correct": 39,
+  "executable_profit_verified": false
+}

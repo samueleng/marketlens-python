@@ -1,0 +1,49 @@
+{
+  "size_per_leg": "5",
+  "pairs": [
+    {
+      "poly_date": "January 31, 2027",
+      "kalshi_deadline": "February 1, 2027",
+      "kalshi_ticker": "KXHORMUZNORM-26MAR17-B270201",
+      "poly_yes_cost": "0.185",
+      "kalshi_no_cost": "4.9000",
+      "total_cost_per_1_conditional_floor": "1.0170",
+      "gross_margin_per_1_conditional_floor": "-0.0170"
+    },
+    {
+      "poly_date": "March 31, 2027",
+      "kalshi_deadline": "April 1, 2027",
+      "kalshi_ticker": "KXHORMUZNORM-26MAR17-B270401",
+      "poly_yes_cost": "0.5",
+      "kalshi_no_cost": "4.6000",
+      "total_cost_per_1_conditional_floor": "1.0200",
+      "gross_margin_per_1_conditional_floor": "-0.0200"
+    },
+    {
+      "poly_date": "June 30, 2027",
+      "kalshi_deadline": "July 1, 2027",
+      "kalshi_ticker": "KXHORMUZNORM-26MAR17-B270701",
+      "poly_yes_cost": "0.80",
+      "kalshi_no_cost": "4.2500",
+      "total_cost_per_1_conditional_floor": "1.0100",
+      "gross_margin_per_1_conditional_floor": "-0.0100"
+    },
+    {
+      "poly_date": "December 31, 2027",
+      "kalshi_deadline": "January 1, 2028",
+      "kalshi_ticker": "KXHORMUZNORM-26MAR17-B280101",
+      "poly_yes_cost": "1.60",
+      "kalshi_no_cost": "3.4500",
+      "total_cost_per_1_conditional_floor": "1.0100",
+      "gross_margin_per_1_conditional_floor": "-0.0100"
+    }
+  ],
+  "gross_positive_pairs": 0,
+  "all_rule_contingencies_proven_equivalent": false,
+  "fees_included": false,
+  "simultaneous_fills_proven": false,
+  "executable_profit_verified": false,
+  "poly_received_at": "2026-12-10T07:54:11.843610+00:00",
+  "raw_path": "output\\sgx-discovery\\hormuz-cross-venue\\normalization-20261210T075411844124Z.json",
+  "raw_sha256": "21e491ac86f083f08ad25b3e07cdfcbec0f329836081cf408fcc96b1fbdda78c"
+}

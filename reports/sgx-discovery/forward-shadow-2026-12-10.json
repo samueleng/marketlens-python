@@ -1,0 +1,1024 @@
+{
+  "captured_utc_date": "2026-12-10",
+  "source": "Kalshi public REST API",
+  "read_only": true,
+  "orders_sent": 0,
+  "file_sha256_after_capture": "48462debf459633410784eda9786b057d5966c18c75d718e8fa5a4cb7aa88b40",
+  "captures": [
+    {
+      "ticker": "KXFED-27JAN-T4.50",
+      "before_at": "2026-12-10T05:45:28.150572Z",
+      "after_at": "2026-12-10T05:45:29.002058Z",
+      "follow_at": "2026-12-10T05:45:31.818978Z",
+      "network_latency_ms": 859.0,
+      "status": "active",
+      "decision": {
+        "action": "NO_TRADE",
+        "reason": "no point-in-time probability and uncertainty supplied",
+        "intended_price": null,
+        "intended_quantity": 0,
+        "fill_proven": false,
+        "book_unchanged_at_follow_up": true
+      },
+      "responses": {
+        "book": {
+          "url": "https://external-api.kalshi.com/trade-api/v2/markets/KXFED-27JAN-T4.50/orderbook?depth=20",
+          "collected_at": "2026-12-10T05:45:29.002058Z",
+          "status": 200,
+          "sha256": "3ae5d1eee958f37f09a8071a893ab64bf67ba33c8cb90d64ff7b366df7edfd8c",
+          "body": {
+            "orderbook_fp": {
+              "no_dollars": [
+                [
+                  "0.6200",
+                  "84.00"
+                ],
+                [
+                  "0.6300",
+                  "2006.00"
+                ],
+                [
+                  "0.7500",
+                  "100.00"
+                ],
+                [
+                  "0.8000",
+                  "119.00"
+                ],
+                [
+                  "0.8100",
+                  "187.00"
+                ],
+                [
+                  "0.8200",
+                  "36.00"
+                ],
+                [
+                  "0.8300",
+                  "236.00"
+                ],
+                [
+                  "0.8400",
+                  "35.00"
+                ],
+                [
+                  "0.8500",
+                  "35.00"
+                ],
+                [
+                  "0.8600",
+                  "34.00"
+                ],
+                [
+                  "0.8700",
+                  "34.00"
+                ],
+                [
+                  "0.8800",
+                  "234.00"
+                ],
+                [
+                  "0.8900",
+                  "633.00"
+                ],
+                [
+                  "0.9000",
+                  "33.00"
+                ],
+                [
+                  "0.9100",
+                  "32.00"
+                ],
+                [
+                  "0.9200",
+                  "33.00"
+                ],
+                [
+                  "0.9300",
+                  "32.00"
+                ],
+                [
+                  "0.9400",
+                  "231.00"
+                ],
+                [
+                  "0.9500",
+                  "45041.00"
+                ],
+                [
+                  "0.9600",
+                  "45029.00"
+                ]
+              ],
+              "yes_dollars": [
+                [
+                  "0.0100",
+                  "235622.40"
+                ],
+                [
+                  "0.0200",
+                  "200000.00"
+                ],
+                [
+                  "0.0300",
+                  "1000.00"
+                ]
+              ]
+            }
+          }
+        },
+        "market": {
+          "url": "https://external-api.kalshi.com/trade-api/v2/markets/KXFED-27JAN-T4.50",
+          "collected_at": "2026-12-10T05:45:29.272177Z",
+          "status": 200,
+          "sha256": "4ce9f322fc3b6c4074cb2a1e576bec5b83bdb27a9f7c05e2915d20f381ab074f",
+          "body": {
+            "market": {
+              "can_close_early": true,
+              "close_time": "2027-01-27T18:55:00Z",
+              "created_time": "2026-09-18T13:37:20.059899Z",
+              "event_ticker": "KXFED-27JAN",
+              "exchange_index": 0,
+              "expected_expiration_time": "2027-01-27T19:05:00Z",
+              "expiration_value": "",
+              "floor_strike": 4.5,
+              "last_price_dollars": "0.0800",
+              "latest_expiration_time": "2027-02-03T19:05:00Z",
+              "market_type": "binary",
+              "no_ask_dollars": "0.9700",
+              "no_bid_dollars": "0.9600",
+              "no_sub_title": "Above 4.50%",
+              "notional_value_dollars": "1.0000",
+              "occurrence_datetime": "2027-01-27T15:00:00Z",
+              "open_interest_fp": "280.30",
+              "open_time": "2026-09-18T15:00:00Z",
+              "previous_price_dollars": "0.0800",
+              "previous_yes_ask_dollars": "0.1000",
+              "previous_yes_bid_dollars": "0.0300",
+              "price_level_structure": "linear_cent",
+              "price_ranges": [
+                {
+                  "end": "1.0000",
+                  "start": "0.0000",
+                  "step": "0.0100"
+                }
+              ],
+              "result": "",
+              "rules_primary": "If the upper bound of the target federal funds rate published on the Federal Reserve's official website is greater than 4.50% following the Federal Reserve's Jan 27, 2027 meeting, then the market resolves to Yes.",
+              "rules_secondary": "This market will expire the first 2:05 PM ET following the release of a Federal Reserve statement for their Jan 27, 2027 meeting or one week following the last day of that meeting.",
+              "settlement_bounds_type": "default",
+              "settlement_timer_seconds": 300,
+              "status": "active",
+              "strike_type": "greater",
+              "subtitle": "4.50%",
+              "ticker": "KXFED-27JAN-T4.50",
+              "title": "Will the upper bound of the federal funds rate be above 4.50% following the Fed's Jan 27, 2027 meeting?",
+              "updated_time": "2026-11-30T23:33:30.980728Z",
+              "volume_24h_fp": "0.00",
+              "volume_fp": "280.30",
+              "yes_ask_dollars": "0.0400",
+              "yes_ask_size_fp": "45029.00",
+              "yes_bid_dollars": "0.0300",
+              "yes_bid_size_fp": "1000.00",
+              "yes_sub_title": "Above 4.50%"
+            }
+          }
+        },
+        "trades": {
+          "url": "https://external-api.kalshi.com/trade-api/v2/markets/trades?ticker=KXFED-27JAN-T4.50&limit=100",
+          "collected_at": "2026-12-10T05:45:29.545437Z",
+          "status": 200,
+          "sha256": "f5253fe56db948e08cba8895bba86f663658cc631e14d6490a6c550a7650468c",
+          "body": {
+            "cursor": "",
+            "trades": [
+              {
+                "count_fp": "10.00",
+                "created_time": "2026-12-08T05:37:47.964327Z",
+                "is_block_trade": false,
+                "no_price_dollars": "0.9500",
+                "taker_book_side": "bid",
+                "taker_outcome_side": "yes",
+                "taker_side": "yes",
+                "ticker": "KXFED-27JAN-T4.50",
+                "trade_id": "072b6cbc-9ec1-ac0b-b396-c83a01b656ec",
+                "yes_price_dollars": "0.0500"
+              },
+              {
+                "count_fp": "5.00",
+                "created_time": "2026-12-08T05:37:47.964327Z",
+                "is_block_trade": false,
+                "no_price_dollars": "0.9400",
+                "taker_book_side": "bid",
+                "taker_outcome_side": "yes",
+                "taker_side": "yes",
+                "ticker": "KXFED-27JAN-T4.50",
+                "trade_id": "072b1ca4-1491-af81-826d-148b4c3ff507",
+                "yes_price_dollars": "0.0600"
+              },
+              {
+                "count_fp": "18.00",
+                "created_time": "2026-12-08T05:37:47.964327Z",
+                "is_block_trade": false,
+                "no_price_dollars": "0.9600",
+                "taker_book_side": "bid",
+                "taker_outcome_side": "yes",
+                "taker_side": "yes",
+                "ticker": "KXFED-27JAN-T4.50",
+                "trade_id": "072b021d-a371-a615-b49f-d53f722beea2",
+                "yes_price_dollars": "0.0400"
+              },
+              {
+                "count_fp": "18.00",
+                "created_time": "2026-12-08T05:37:47.964327Z",
+                "is_block_trade": false,
+                "no_price_dollars": "0.9300",
+                "taker_book_side": "bid",
+                "taker_outcome_side": "yes",
+                "taker_side": "yes",
+                "ticker": "KXFED-27JAN-T4.50",
+                "trade_id": "072b017d-92d1-af9e-a4c4-2ec2eb821dc7",
+                "yes_price_dollars": "0.0700"
+              },
+              {
+                "count_fp": "17.00",
+                "created_time": "2026-12-08T05:37:47.964327Z",
+                "is_block_trade": false,
+                "no_price_dollars": "0.9500",
+                "taker_book_side": "bid",
+                "taker_outcome_side": "yes",
+                "taker_side": "yes",
+                "ticker": "KXFED-27JAN-T4.50",
+                "trade_id": "072b017d-92d1-ad12-adbd-6e7b7daf68ff",
+                "yes_price_dollars": "0.0500"
+              },
+              {
+                "count_fp": "17.00",
+                "created_time": "2026-12-08T05:37:47.964327Z",
+                "is_block_trade": false,
+                "no_price_dollars": "0.9400",
+                "taker_book_side": "bid",
+                "taker_outcome_side": "yes",
+                "taker_side": "yes",
+                "ticker": "KXFED-27JAN-T4.50",
+                "trade_id": "072b017d-92d1-a1e3-be9d-a162639d8a5e",
+                "yes_price_dollars": "0.0600"
+              },
+              {
+                "count_fp": "10.00",
+                "created_time": "2026-12-08T05:37:47.964327Z",
+                "is_block_trade": false,
+                "no_price_dollars": "0.9700",
+                "taker_book_side": "bid",
+                "taker_outcome_side": "yes",
+                "taker_side": "yes",
+                "ticker": "KXFED-27JAN-T4.50",
+                "trade_id": "072b017a-76c1-a93a-b430-0fe7ce6e381e",
+                "yes_price_dollars": "0.0300"
+              },
+              {
+                "count_fp": "12.00",
+                "created_time": "2026-12-08T05:37:47.964327Z",
+                "is_block_trade": false,
+                "no_price_dollars": "0.9300",
+                "taker_book_side": "bid",
+                "taker_outcome_side": "yes",
+                "taker_side": "yes",
+                "ticker": "KXFED-27JAN-T4.50",
+                "trade_id": "072b017a-2409-a42f-bb22-a7998fe176b8",
+                "yes_price_dollars": "0.0700"
+              },
+              {
+                "count_fp": "10.92",
+                "created_time": "2026-12-08T05:37:47.964327Z",
+                "is_block_trade": false,
+                "no_price_dollars": "0.9200",
+                "taker_book_side": "bid",
+                "taker_outcome_side": "yes",
+                "taker_side": "yes",
+                "ticker": "KXFED-27JAN-T4.50",
+                "trade_id": "072b017a-2409-a3db-b0d0-83010ce4be4f",
+                "yes_price_dollars": "0.0800"
+              },
+              {
+                "count_fp": "12.00",
+                "created_time": "2026-12-08T05:37:47.964327Z",
+                "is_block_trade": false,
+                "no_price_dollars": "0.9400",
+                "taker_book_side": "bid",
+                "taker_outcome_side": "yes",
+                "taker_side": "yes",
+                "ticker": "KXFED-27JAN-T4.50",
+                "trade_id": "072b017a-2409-a1e4-9c3c-98dd5590f426",
+                "yes_price_dollars": "0.0600"
+              },
+              {
+                "count_fp": "12.00",
+                "created_time": "2026-12-08T05:37:47.964327Z",
+                "is_block_trade": false,
+                "no_price_dollars": "0.9500",
+                "taker_book_side": "bid",
+                "taker_outcome_side": "yes",
+                "taker_side": "yes",
+                "ticker": "KXFED-27JAN-T4.50",
+                "trade_id": "072b017a-2409-a1bc-847f-abdf850e6463",
+                "yes_price_dollars": "0.0500"
+              },
+              {
+                "count_fp": "11.00",
+                "created_time": "2026-12-08T05:37:47.964327Z",
+                "is_block_trade": false,
+                "no_price_dollars": "0.9600",
+                "taker_book_side": "bid",
+                "taker_outcome_side": "yes",
+                "taker_side": "yes",
+                "ticker": "KXFED-27JAN-T4.50",
+                "trade_id": "072b017a-2409-a178-a241-50cde31a02f9",
+                "yes_price_dollars": "0.0400"
+              },
+              {
+                "count_fp": "34.46",
+                "created_time": "2026-12-02T20:47:18.419224Z",
+                "is_block_trade": false,
+                "no_price_dollars": "0.8200",
+                "taker_book_side": "bid",
+                "taker_outcome_side": "yes",
+                "taker_side": "yes",
+                "ticker": "KXFED-27JAN-T4.50",
+                "trade_id": "072ad51c-1999-bf34-e085-960772c49cc9",
+                "yes_price_dollars": "0.1800"
+              },
+              {
+                "count_fp": "2.40",
+                "created_time": "2026-12-02T20:47:18.419224Z",
+                "is_block_trade": false,
+                "no_price_dollars": "0.8300",
+                "taker_book_side": "bid",
+                "taker_outcome_side": "yes",
+                "taker_side": "yes",
+                "ticker": "KXFED-27JAN-T4.50",
+                "trade_id": "072ace77-d821-b85a-d6e3-0cc8a124d3e2",
+                "yes_price_dollars": "0.1700"
+              },
+              {
+                "count_fp": "5.55",
+                "created_time": "2026-11-14T13:45:39.516275Z",
+                "is_block_trade": false,
+                "no_price_dollars": "0.8300",
+                "taker_book_side": "bid",
+                "taker_outcome_side": "yes",
+                "taker_side": "yes",
+                "ticker": "KXFED-27JAN-T4.50",
+                "trade_id": "0726b168-e721-bc36-aa79-6915b97753d0",
+                "yes_price_dollars": "0.1700"
+              },
+              {
+                "count_fp": "34.97",
+                "created_time": "2026-10-23T15:54:22.394731Z",
+                "is_block_trade": false,
+                "no_price_dollars": "0.3000",
+                "taker_book_side": "bid",
+                "taker_outcome_side": "yes",
+                "taker_side": "yes",
+                "ticker": "KXFED-27JAN-T4.50",
+                "trade_id": "0724eea0-0331-97ad-dba5-1e86a3399272",
+                "yes_price_dollars": "0.7000"
+              }
+            ]
+          }
+        },
+        "follow_book": {
+          "url": "https://external-api.kalshi.com/trade-api/v2/markets/KXFED-27JAN-T4.50/orderbook?depth=20",
+          "collected_at": "2026-12-10T05:45:31.818978Z",
+          "status": 200,
+          "sha256": "3ae5d1eee958f37f09a8071a893ab64bf67ba33c8cb90d64ff7b366df7edfd8c",
+          "body": {
+            "orderbook_fp": {
+              "no_dollars": [
+                [
+                  "0.6200",
+                  "84.00"
+                ],
+                [
+                  "0.6300",
+                  "2006.00"
+                ],
+                [
+                  "0.7500",
+                  "100.00"
+                ],
+                [
+                  "0.8000",
+                  "119.00"
+                ],
+                [
+                  "0.8100",
+                  "187.00"
+                ],
+                [
+                  "0.8200",
+                  "36.00"
+                ],
+                [
+                  "0.8300",
+                  "236.00"
+                ],
+                [
+                  "0.8400",
+                  "35.00"
+                ],
+                [
+                  "0.8500",
+                  "35.00"
+                ],
+                [
+                  "0.8600",
+                  "34.00"
+                ],
+                [
+                  "0.8700",
+                  "34.00"
+                ],
+                [
+                  "0.8800",
+                  "234.00"
+                ],
+                [
+                  "0.8900",
+                  "633.00"
+                ],
+                [
+                  "0.9000",
+                  "33.00"
+                ],
+                [
+                  "0.9100",
+                  "32.00"
+                ],
+                [
+                  "0.9200",
+                  "33.00"
+                ],
+                [
+                  "0.9300",
+                  "32.00"
+                ],
+                [
+                  "0.9400",
+                  "231.00"
+                ],
+                [
+                  "0.9500",
+                  "45041.00"
+                ],
+                [
+                  "0.9600",
+                  "45029.00"
+                ]
+              ],
+              "yes_dollars": [
+                [
+                  "0.0100",
+                  "235622.40"
+                ],
+                [
+                  "0.0200",
+                  "200000.00"
+                ],
+                [
+                  "0.0300",
+                  "1000.00"
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "best_quotes": {
+        "yes_ask_ladder": [
+          [
+            0.04,
+            45029.0
+          ],
+          [
+            0.05,
+            45041.0
+          ],
+          [
+            0.06,
+            231.0
+          ],
+          [
+            0.07,
+            32.0
+          ],
+          [
+            0.08,
+            33.0
+          ],
+          [
+            0.09,
+            32.0
+          ],
+          [
+            0.1,
+            33.0
+          ],
+          [
+            0.11,
+            633.0
+          ],
+          [
+            0.12,
+            234.0
+          ],
+          [
+            0.13,
+            34.0
+          ],
+          [
+            0.14,
+            34.0
+          ],
+          [
+            0.15,
+            35.0
+          ],
+          [
+            0.16,
+            35.0
+          ],
+          [
+            0.17,
+            236.0
+          ],
+          [
+            0.18,
+            36.0
+          ],
+          [
+            0.19,
+            187.0
+          ],
+          [
+            0.2,
+            119.0
+          ],
+          [
+            0.25,
+            100.0
+          ],
+          [
+            0.37,
+            2006.0
+          ],
+          [
+            0.38,
+            84.0
+          ]
+        ],
+        "no_ask_ladder": [
+          [
+            0.97,
+            1000.0
+          ],
+          [
+            0.98,
+            200000.0
+          ],
+          [
+            0.99,
+            235622.4
+          ]
+        ],
+        "yes_bid": 0.03,
+        "no_bid": 0.96
+      },
+      "haircut_10_contract_walk": {
+        "yes": {
+          "requested": 10,
+          "displayed_supported_quantity": 10,
+          "unavailable_quantity": 0.0,
+          "weighted_ask": 0.05,
+          "levels": [
+            {
+              "price": 0.05,
+              "quantity": 10
+            }
+          ],
+          "fill_proven": false
+        },
+        "no": {
+          "requested": 10,
+          "displayed_supported_quantity": 10,
+          "unavailable_quantity": 0.0,
+          "weighted_ask": 0.9800000000000001,
+          "levels": [
+            {
+              "price": 0.98,
+              "quantity": 10
+            }
+          ],
+          "fill_proven": false
+        }
+      }
+    },
+    {
+      "ticker": "KXWTI-26DEC1114-T81.99",
+      "before_at": "2026-12-10T05:45:36.591201Z",
+      "after_at": "2026-12-10T05:45:37.429313Z",
+      "follow_at": "2026-12-10T05:45:40.244352Z",
+      "network_latency_ms": 828.0,
+      "status": "active",
+      "decision": {
+        "action": "NO_TRADE",
+        "reason": "no point-in-time probability and uncertainty supplied",
+        "intended_price": null,
+        "intended_quantity": 0,
+        "fill_proven": false,
+        "book_unchanged_at_follow_up": true
+      },
+      "responses": {
+        "book": {
+          "url": "https://external-api.kalshi.com/trade-api/v2/markets/KXWTI-26DEC1114-T81.99/orderbook?depth=20",
+          "collected_at": "2026-12-10T05:45:37.429313Z",
+          "status": 200,
+          "sha256": "dce02dd7c3d79b29e1e4db9290626d236abef5484ef8239569089ecb2a3ac194",
+          "body": {
+            "orderbook_fp": {
+              "no_dollars": [
+                [
+                  "0.0100",
+                  "7500.00"
+                ],
+                [
+                  "0.0200",
+                  "2500.00"
+                ],
+                [
+                  "0.0900",
+                  "1500.00"
+                ],
+                [
+                  "0.1000",
+                  "30.00"
+                ],
+                [
+                  "0.1100",
+                  "2216.00"
+                ],
+                [
+                  "0.1200",
+                  "107.00"
+                ],
+                [
+                  "0.1300",
+                  "20.00"
+                ],
+                [
+                  "0.1500",
+                  "30.00"
+                ],
+                [
+                  "0.4400",
+                  "1000.00"
+                ],
+                [
+                  "0.4600",
+                  "18.00"
+                ],
+                [
+                  "0.4900",
+                  "500.00"
+                ]
+              ],
+              "yes_dollars": [
+                [
+                  "0.0100",
+                  "57500.00"
+                ],
+                [
+                  "0.0200",
+                  "2500.00"
+                ],
+                [
+                  "0.0900",
+                  "1500.00"
+                ],
+                [
+                  "0.1000",
+                  "810.00"
+                ],
+                [
+                  "0.1100",
+                  "90.00"
+                ],
+                [
+                  "0.1500",
+                  "30.00"
+                ],
+                [
+                  "0.4500",
+                  "1015.00"
+                ],
+                [
+                  "0.4700",
+                  "500.00"
+                ],
+                [
+                  "0.4800",
+                  "2.00"
+                ]
+              ]
+            }
+          }
+        },
+        "market": {
+          "url": "https://external-api.kalshi.com/trade-api/v2/markets/KXWTI-26DEC1114-T81.99",
+          "collected_at": "2026-12-10T05:45:37.707988Z",
+          "status": 200,
+          "sha256": "46f590ebd8994b69e8351290721376341060eda29da714f76bcf075ca812045a",
+          "body": {
+            "market": {
+              "can_close_early": true,
+              "close_time": "2026-12-11T19:30:00Z",
+              "created_time": "2026-12-10T00:00:22.161572Z",
+              "custom_strike": {
+                "front_month_contract": "WBS 27F-ICE",
+                "round_digits": "2",
+                "strike_date": "2026-12-11T14:30:00-05:00"
+              },
+              "event_ticker": "KXWTI-26DEC1114",
+              "exchange_index": 2,
+              "expected_expiration_time": "2026-12-11T19:30:00Z",
+              "expiration_value": "",
+              "floor_strike": 81.99,
+              "last_price_dollars": "0.0000",
+              "latest_expiration_time": "2026-12-18T20:30:00Z",
+              "market_type": "binary",
+              "no_ask_dollars": "0.5200",
+              "no_bid_dollars": "0.4900",
+              "no_sub_title": "Above $81.99",
+              "notional_value_dollars": "1.0000",
+              "occurrence_datetime": "2026-12-11T19:30:00Z",
+              "open_interest_fp": "0.00",
+              "open_time": "2026-12-10T00:30:00Z",
+              "previous_price_dollars": "0.0000",
+              "previous_yes_ask_dollars": "0.0000",
+              "previous_yes_bid_dollars": "0.0000",
+              "price_level_structure": "linear_cent",
+              "price_ranges": [
+                {
+                  "end": "1.0000",
+                  "start": "0.0000",
+                  "step": "0.0100"
+                }
+              ],
+              "result": "",
+              "rules_primary": "If the daily settlement price for WTI crude oil(January 2027 contract) on December 11, 2026 is above 81.99 USD/Bbl, then the market resolves to Yes.",
+              "rules_secondary": "Settlement is based on the nearest listed contract month, rolling forward to the next contract 2 business days before the current contract's last trading day. For example, if the May 2026 contract's last trading day is April 28, the active month switches from May \u2192 June 2 business days prior to the expiry date.\n\nThe settlement contract and corresponding month represent standard exchange symbology where contracts are named after their delivery month, not their expiration date.\n\nThe settlement value is rounded to the nearest 2 decimal places. If no data is published by the specified source agency for the specified time, then the most recently available published data will be used to resolve the market.",
+              "settlement_bounds_type": "default",
+              "settlement_timer_seconds": 3600,
+              "status": "active",
+              "strike_type": "greater",
+              "ticker": "KXWTI-26DEC1114-T81.99",
+              "title": "Will the WTI crude oil settlement price be above 81.99 USD/Bbl on Dec 11, 2026?",
+              "updated_time": "2026-12-10T00:30:01.108205Z",
+              "volume_24h_fp": "0.00",
+              "volume_fp": "0.00",
+              "yes_ask_dollars": "0.5100",
+              "yes_ask_size_fp": "500.00",
+              "yes_bid_dollars": "0.4800",
+              "yes_bid_size_fp": "2.00",
+              "yes_sub_title": "Above $81.99"
+            }
+          }
+        },
+        "trades": {
+          "url": "https://external-api.kalshi.com/trade-api/v2/markets/trades?ticker=KXWTI-26DEC1114-T81.99&limit=100",
+          "collected_at": "2026-12-10T05:45:37.976121Z",
+          "status": 200,
+          "sha256": "ce91679332b1b83d2574366e4cc72f6d41bf656ccc2fa9cf574ee4f9ac6809e7",
+          "body": {
+            "cursor": "",
+            "trades": []
+          }
+        },
+        "follow_book": {
+          "url": "https://external-api.kalshi.com/trade-api/v2/markets/KXWTI-26DEC1114-T81.99/orderbook?depth=20",
+          "collected_at": "2026-12-10T05:45:40.244352Z",
+          "status": 200,
+          "sha256": "dce02dd7c3d79b29e1e4db9290626d236abef5484ef8239569089ecb2a3ac194",
+          "body": {
+            "orderbook_fp": {
+              "no_dollars": [
+                [
+                  "0.0100",
+                  "7500.00"
+                ],
+                [
+                  "0.0200",
+                  "2500.00"
+                ],
+                [
+                  "0.0900",
+                  "1500.00"
+                ],
+                [
+                  "0.1000",
+                  "30.00"
+                ],
+                [
+                  "0.1100",
+                  "2216.00"
+                ],
+                [
+                  "0.1200",
+                  "107.00"
+                ],
+                [
+                  "0.1300",
+                  "20.00"
+                ],
+                [
+                  "0.1500",
+                  "30.00"
+                ],
+                [
+                  "0.4400",
+                  "1000.00"
+                ],
+                [
+                  "0.4600",
+                  "18.00"
+                ],
+                [
+                  "0.4900",
+                  "500.00"
+                ]
+              ],
+              "yes_dollars": [
+                [
+                  "0.0100",
+                  "57500.00"
+                ],
+                [
+                  "0.0200",
+                  "2500.00"
+                ],
+                [
+                  "0.0900",
+                  "1500.00"
+                ],
+                [
+                  "0.1000",
+                  "810.00"
+                ],
+                [
+                  "0.1100",
+                  "90.00"
+                ],
+                [
+                  "0.1500",
+                  "30.00"
+                ],
+                [
+                  "0.4500",
+                  "1015.00"
+                ],
+                [
+                  "0.4700",
+                  "500.00"
+                ],
+                [
+                  "0.4800",
+                  "2.00"
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "best_quotes": {
+        "yes_ask_ladder": [
+          [
+            0.51,
+            500.0
+          ],
+          [
+            0.54,
+            18.0
+          ],
+          [
+            0.56,
+            1000.0
+          ],
+          [
+            0.85,
+            30.0
+          ],
+          [
+            0.87,
+            20.0
+          ],
+          [
+            0.88,
+            107.0
+          ],
+          [
+            0.89,
+            2216.0
+          ],
+          [
+            0.9,
+            30.0
+          ],
+          [
+            0.91,
+            1500.0
+          ],
+          [
+            0.98,
+            2500.0
+          ],
+          [
+            0.99,
+            7500.0
+          ]
+        ],
+        "no_ask_ladder": [
+          [
+            0.52,
+            2.0
+          ],
+          [
+            0.53,
+            500.0
+          ],
+          [
+            0.55,
+            1015.0
+          ],
+          [
+            0.85,
+            30.0
+          ],
+          [
+            0.89,
+            90.0
+          ],
+          [
+            0.9,
+            810.0
+          ],
+          [
+            0.91,
+            1500.0
+          ],
+          [
+            0.98,
+            2500.0
+          ],
+          [
+            0.99,
+            57500.0
+          ]
+        ],
+        "yes_bid": 0.48,
+        "no_bid": 0.49
+      },
+      "haircut_10_contract_walk": {
+        "yes": {
+          "requested": 10,
+          "displayed_supported_quantity": 10,
+          "unavailable_quantity": 0.0,
+          "weighted_ask": 0.52,
+          "levels": [
+            {
+              "price": 0.52,
+              "quantity": 10
+            }
+          ],
+          "fill_proven": false
+        },
+        "no": {
+          "requested": 10,
+          "displayed_supported_quantity": 10.0,
+          "unavailable_quantity": 0.0,
+          "weighted_ask": 0.5385,
+          "levels": [
+            {
+              "price": 0.53,
+              "quantity": 1.5
+            },
+            {
+              "price": 0.54,
+              "quantity": 8.5
+            }
+          ],
+          "fill_proven": false
+        }
+      }
+    }
+  ]
+}

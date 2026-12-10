@@ -54,7 +54,7 @@ def _combine(rows: dict, year: int, category: str, selected: bool) -> list[float
     """Aggregate original fill groups without deleting unmarked outcomes."""
     out = _empty()
     for key, nums in rows.items():
-        y, cat, _event, _side, _price, _tenor, chosen = key
+        y, cat, _event, _token, _side, _price, _tenor, chosen = key
         if y == year and chosen == selected and (category == "ALL" or cat == category):
             for i, n in enumerate(nums):
                 out[i] += n
@@ -90,10 +90,10 @@ def _event_matched(rows: dict, year: int, category: str, measure: str,
     matched_strata = 0
     matched_each = 0.0
     groups: dict[tuple, dict[bool, list[float]]] = defaultdict(dict)
-    for (y, cat, event, side, price, tenor, selected), nums in rows.items():
+    for (y, cat, event, token, side, price, tenor, selected), nums in rows.items():
         if y == year and (category == "ALL" or cat == category):
-            groups[(cat, event, side, price, tenor)][selected] = nums
-    for (_cat, event, _side, _price, _tenor), cohorts in groups.items():
+            groups[(cat, event, token, side, price, tenor)][selected] = nums
+    for (_cat, event, _token, _side, _price, _tenor), cohorts in groups.items():
         selected = cohorts.get(True)
         rejected = cohorts.get(False)
         if not selected or not rejected:
@@ -121,7 +121,7 @@ def _event_matched(rows: dict, year: int, category: str, measure: str,
     return {
         "comparison": "selected minus rejected actual maker fills",
         "measure": measure,
-        "matching": "same event, maker side, token price band, time-to-close band, category",
+        "matching": "same exact token, event, maker side, price band, time-to-close band, category",
         "min_observed_each_stratum": min_each,
         "matched_strata": matched_strata,
         "matched_independent_event_groups": n_events,
@@ -187,6 +187,7 @@ def run_validation(data_dir: str | Path, output_dir: str | Path) -> dict:
                         coalesce(cast(f.event_id AS VARCHAR),
                                  cast(f.market_id AS VARCHAR)) AS event_key,
                         coalesce(cast(f.category AS VARCHAR),'unknown') AS category,
+                        cast(f.prediction_id AS VARCHAR) AS token_key,
                         cast(f.maker_sign AS INTEGER) AS maker_sign,
                         CASE WHEN f.price<0.10 THEN '00-10c'
                              WHEN f.price<0.50 THEN '10-50c'
@@ -204,7 +205,7 @@ def run_validation(data_dir: str | Path, output_dir: str | Path) -> dict:
                     FROM read_parquet({_literal(feature)},hive_partitioning=false) f
                     LEFT JOIN market_closes m ON CAST(f.market_id AS VARCHAR)=m.mid
                 )
-                SELECT event_key,category,maker_sign,price_band,expiry_band,selected,
+                SELECT event_key,category,token_key,maker_sign,price_band,expiry_band,selected,
                     count(*) AS fills,
                     count(markout_1h) AS marked,
                     coalesce(sum(markout_1h),0) AS markout_sum,
@@ -213,9 +214,9 @@ def run_validation(data_dir: str | Path, output_dir: str | Path) -> dict:
                     coalesce(sum(CASE WHEN payoff IS NOT NULL THEN quantity ELSE 0 END),0) AS settled_shares,
                     coalesce(sum(CASE WHEN payoff IS NOT NULL THEN payoff*quantity ELSE 0 END),0) AS share_weighted_payoff
                 FROM scored
-                GROUP BY 1,2,3,4,5,6"""
-                for event, cat, sign, band, tenor, chosen, *stats in db.execute(query).fetchall():
-                    key = (year, cat, event or "unknown", int(sign), band, tenor, bool(chosen))
+                GROUP BY 1,2,3,4,5,6,7"""
+                for event, cat, token, sign, band, tenor, chosen, *stats in db.execute(query).fetchall():
+                    key = (year, cat, event or "unknown", str(token), int(sign), band, tenor, bool(chosen))
                     for index, value in enumerate(stats):
                         rows[key][index] += float(value or 0)
                 if i % 10 == 0 or i == len(files[year]):

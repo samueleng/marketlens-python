@@ -404,6 +404,8 @@ Async: use `AsyncMarketLens`, every method has an async counterpart. See also [P
 
 The separate, read-only [Kalshi historical research track](docs/KALSHI_RESEARCH.md) audits free public event-contract history and keeps pricing studies, conditional execution scenarios, and forward book observations distinct. It does not require a Marketlens API key.
 
+The [Winning-Trader DNA research track](docs/WINNING_TRADER_DNA.md) uses a pinned, free Polymarket trade dataset to compare actual maker fills with later prices and test a fixed 2023–24 behavior rule on 2025 and 2026 Q1 fills. It separates reconstructed wallet P&L, historical fill markouts, and the unproven ability of a new participant to obtain those fills.
+
 ## License
 
 MIT

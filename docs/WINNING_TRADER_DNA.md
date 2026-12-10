@@ -61,7 +61,7 @@ The one-hour markout improvement is conditional on a later observed trade; it
 must not be used as a standalone trading-profit estimate. The extra reviewer
 command evaluates **every recorded sampled fill with a known settlement**, even
 if there is no later one-hour trade, and compares *selected* against *rejected*
-fills within the same event, category, maker buy/sell direction, 0–10/10–50/
+fills within the same exact token and event, category, maker buy/sell direction, 0–10/10–50/
 50–90/90–100¢ executed price band and time-to-close band. It reports
 descriptive event-level confidence intervals only when both groups exist.
 
@@ -95,7 +95,7 @@ Inspect `output/winning-trader-study/validation-report.json`, especially:
 - The selected versus rejected **unconditional** standalone settlement payoff
   (gross; excludes fees, inventory and any unrealized quote that never filled).
 - How many of *all* fills received a valid one-hour markout in each category/year.
-- The same-event / same-side / same-price-band / same-time-to-close matched
+- The same-token / same-event / same-side / same-price-band / same-time-to-close matched
   comparison, plus the number of usable independent event groups.
 - The `Finance` row, whose automatically classified markets are not a verified
   proxy for SGX's actual future contract specification.

@@ -19,6 +19,8 @@ def main() -> None:
     features.add_argument("--output", default="output/winning-trader-study")
     study = sub.add_parser("study", help="run chronological wallet and maker-fill validation")
     study.add_argument("--output", default="output/winning-trader-study")
+    validation = sub.add_parser("validate", help="evaluate unconditional and event-matched holdout evidence")
+    validation.add_argument("--output", default="output/winning-trader-study")
     args = parser.parse_args()
     if args.command == "collect":
         result = collect(args.data, years=tuple(args.years),
@@ -31,6 +33,9 @@ def main() -> None:
     elif args.command == "study":
         from .study import run
         print(json.dumps(run(args.data, args.output), indent=2))
+    elif args.command == "validate":
+        from .validation import run_validation
+        print(json.dumps(run_validation(args.data, args.output), indent=2))
 
 
 if __name__ == "__main__":

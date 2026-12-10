@@ -20,6 +20,8 @@ A separate fee-free geopolitics slice had six qualifying event groups and no gro
 
 A [Kalshi–Polymarket Hormuz normalization screen](HORMUZ_CROSS_VENUE_NORMALIZATION.md) found four matching-calendar conditional baskets, all **gross-negative by 1–2¢** at five-share depth. The venue rules differ in threshold rounding and timing, so the pairs were not certified as guaranteed hedges.
 
+The [free niche-data audit](NICHE_SOURCE_RESEARCH.md) found a timestamped GitHub mirror of PortWatch data usable as a conservative historical source vintage for five month-end Hormuz signals. A tempting independent live AIS feed did not track PortWatch's contract count on 27 overlapping days, and the new weekly Hormuz contracts had no confirmed official-source threshold at the current capture. This improves the next test design, not the profit finding.
+
 ## SGX venue status changes the experiment
 
 The [SGX Titan portal](https://www.sgx.com/titan-dt-dc-portal) lists a password-required **Real Economic Outcome (REO) Contracts** newsletter dated 6 October 2026. [Trading Technologies' exchange-support notice](https://tradingtechnologies.com/support-updates/eex-support-for-fok-orders-hkex-data-center-failover-test-2026-and-more/) says a Q1 2027 launch is subject to regulatory approval; the contracts are fully collateralized binary premium-paid options and, **at launch, can only be registered as Negotiated Large Trades through Titan OTC**. It says screen trading is intended later. Exact public event definitions, settlement rules, minimum negotiated size, fees, firm quotes and accessible trade history were not found. This is a vendor description, not a final public SGX rulebook.

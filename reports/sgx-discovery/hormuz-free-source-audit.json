@@ -1,0 +1,129 @@
+{
+  "captured_at_utc": "2026-12-10T08:07:34.101349+00:00",
+  "mirror_commits": 29,
+  "mirror_first_commit_utc": "2026-06-13T02:16:54Z",
+  "mirror_latest_commit_utc": "2026-12-09T14:34:03Z",
+  "mirror_latest_data_day": "2026-12-06",
+  "source_vintages_at_7d_signals": [
+    {
+      "event_slug": "avgpt-of-ships-transiting-strait-of-hormuz-end-of-july-20260626153158273",
+      "signal_utc": "2026-07-24T00:00:00+00:00",
+      "source_commit": "ba2f5f8f9ccf52b10f5398d779087c2b4d8fd0a6",
+      "source_commit_utc": "2026-07-21T15:11:51Z",
+      "last_source_day": "2026-07-19",
+      "source_day_age": 5
+    },
+    {
+      "event_slug": "avgpt-of-ships-transiting-strait-of-hormuz-end-of-august",
+      "signal_utc": "2026-08-24T00:00:00+00:00",
+      "source_commit": "2b1923625f9bd842b113d0309e3ae073126578b3",
+      "source_commit_utc": "2026-08-19T14:42:29Z",
+      "last_source_day": "2026-08-16",
+      "source_day_age": 8
+    },
+    {
+      "event_slug": "avgpt-of-ships-transiting-strait-of-hormuz-end-of-september",
+      "signal_utc": "2026-09-23T00:00:00+00:00",
+      "source_commit": "8a4844ee09207ac40c023f8c6e3da01ce653bbcf",
+      "source_commit_utc": "2026-09-16T14:34:29Z",
+      "last_source_day": "2026-09-13",
+      "source_day_age": 10
+    },
+    {
+      "event_slug": "avgpt-of-ships-transiting-strait-of-hormuz-end-of-october",
+      "signal_utc": "2026-10-24T00:00:00+00:00",
+      "source_commit": "c69ab424c31b1fb6cfff799a3ed8b577bae5308b",
+      "source_commit_utc": "2026-10-20T14:36:51Z",
+      "last_source_day": "2026-10-18",
+      "source_day_age": 6
+    },
+    {
+      "event_slug": "avgpt-of-ships-transiting-strait-of-hormuz-end-of-november",
+      "signal_utc": "2026-11-23T00:00:00+00:00",
+      "source_commit": "f7322dda9892c69006d4c09ab8f4a6aaa61e1014",
+      "source_commit_utc": "2026-11-18T14:31:26Z",
+      "last_source_day": "2026-11-15",
+      "source_day_age": 8
+    }
+  ],
+  "ais_vs_portwatch": {
+    "method": "AIS inbound + outbound versus IMF PortWatch n_total by calendar date",
+    "lags": [
+      {
+        "lag_days": -3,
+        "matched_days": 30,
+        "pearson_r": -0.142254,
+        "mean_ais_crossings": 25.066667,
+        "mean_portwatch_calls": 2.366667
+      },
+      {
+        "lag_days": -2,
+        "matched_days": 29,
+        "pearson_r": -0.204963,
+        "mean_ais_crossings": 23.827586,
+        "mean_portwatch_calls": 2.37931
+      },
+      {
+        "lag_days": -1,
+        "matched_days": 28,
+        "pearson_r": 0.281348,
+        "mean_ais_crossings": 23.892857,
+        "mean_portwatch_calls": 2.357143
+      },
+      {
+        "lag_days": 0,
+        "matched_days": 27,
+        "pearson_r": -0.147528,
+        "mean_ais_crossings": 23.592593,
+        "mean_portwatch_calls": 2.222222
+      },
+      {
+        "lag_days": 1,
+        "matched_days": 26,
+        "pearson_r": -0.209052,
+        "mean_ais_crossings": 23.538462,
+        "mean_portwatch_calls": 2.269231
+      },
+      {
+        "lag_days": 2,
+        "matched_days": 25,
+        "pearson_r": 0.188853,
+        "mean_ais_crossings": 23.84,
+        "mean_portwatch_calls": 2.2
+      },
+      {
+        "lag_days": 3,
+        "matched_days": 24,
+        "pearson_r": -0.002679,
+        "mean_ais_crossings": 23.75,
+        "mean_portwatch_calls": 2.25
+      }
+    ],
+    "not_same_contract_measure": true
+  },
+  "weekly_6plus_probe": {
+    "slug": "peak-daily-ship-traffic-through-the-strait-of-hormuz-week-of-december-7",
+    "threshold": "peak daily PortWatch n_total >= 6",
+    "source_latest_day": "2026-12-06",
+    "target_week_starts": "2026-12-07",
+    "source_has_target_week_data": false,
+    "exploratory_rolling_windows": {
+      "28": {
+        "overlapping_weeks": 22,
+        "fraction_peak_at_least_6": 0.363636
+      },
+      "56": {
+        "overlapping_weeks": 50,
+        "fraction_peak_at_least_6": 0.58
+      }
+    },
+    "five_share_yes_ask_per_share": "0.64",
+    "five_share_no_ask_per_share": "0.73",
+    "book_timestamp_ms": "1796890059980",
+    "executable_profit_verified": false
+  },
+  "forecast_edge_tested": false,
+  "executable_profit_verified": false,
+  "raw_path": "output\\sgx-discovery\\hormuz-free-source\\free-source-raw.json",
+  "raw_sha256": "bb859d9a653a62ecdd9ba230e007efd80b491bd27caf1633ce150cf5c269de7f"
+}

@@ -4,6 +4,8 @@ Online research reviewed 10 December 2026 (Asia/Singapore). **This is a research
 
 **SGX launch-stage venue constraint:** SGX's [Titan portal](https://www.sgx.com/titan-dt-dc-portal) lists a password-required REO newsletter. [Trading Technologies](https://tradingtechnologies.com/support-updates/eex-support-for-fok-orders-hkex-data-center-failover-test-2026-and-more/) says the proposed Q1 2027 contracts would initially be registered only as Negotiated Large Trades through Titan OTC, with screen trading planned later, subject to approval. The order-book experiments below apply to **Kalshi now**, or to SGX only if screen trading and data later exist. A launch-stage SGX test instead needs firm negotiated quotes, size and access; none are in the current historical data.
 
+The [live weather complete-set screen](WEATHER_COMPLETE_SET.md) tested a different venue and contract type on 10 December 2026: 79 multi-outcome Polymarket events, five-share depth on each leg, zero gross-positive funded buy or sell baskets. This one cross-section does not prove structural mispricing never occurs, but it gives no reason to promote complete-set arbitrage to a profitable algorithm.
+
 ## Rank by economic mechanism and testability
 
 | Research lead | Why it could work | Evidence and main obstacle | Next falsifiable test |

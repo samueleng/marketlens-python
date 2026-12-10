@@ -7,7 +7,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from .dataset import REVISION
-from .features import _literal, planned_trade_paths
+from .features import _literal, planned_trade_paths, verify_derived_cache
 
 
 FEATURES = (
@@ -19,6 +19,7 @@ FEATURES = (
 
 def _feature_files(data: Path, output: Path) -> dict[int, list[Path]]:
     paths = planned_trade_paths(data)
+    verify_derived_cache(data, output, paths=paths)
     by_year: dict[int, list[Path]] = defaultdict(list)
     for relative in paths:
         file = output / "fills" / relative
